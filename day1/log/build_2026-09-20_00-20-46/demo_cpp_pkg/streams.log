@@ -1,0 +1,40 @@
+[0.579s] Invoking command in '/mnt/e/test02/day1/build/demo_cpp_pkg': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/test02/day1/build/demo_cpp_pkg -- -j24 -l24
+[1.191s] [35m[1mConsolidate compiler generated dependencies of target person[0m
+[1.220s] [35m[1mConsolidate compiler generated dependencies of target writer[0m
+[1.458s] [ 33%] Built target nodybody
+[1.906s] [ 50%] [32mBuilding CXX object CMakeFiles/person.dir/src/person_node.cpp.o[0m
+[1.922s] [ 66%] [32mBuilding CXX object CMakeFiles/writer.dir/src/writer_node.cpp.o[0m
+[4.119s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person_node.cpp:4:7:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kclass PersonNode[m[K’
+[4.120s]     4 | class [01;31m[KPersonNode[m[K : public rclcpp::Node
+[4.121s]       |       [01;31m[K^~~~~~~~~~[m[K
+[4.122s] In file included from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person_node.cpp:2[m[K:
+[4.124s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:3:7:[m[K [01;36m[Knote: [m[Kprevious definition of ‘[01m[Kclass PersonNode[m[K’
+[4.125s]     3 | class [01;36m[KPersonNode[m[K : public rclcpp::Node
+[4.126s]       |       [01;36m[K^~~~~~~~~~[m[K
+[4.142s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.144s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.146s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.147s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.149s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.150s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.152s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.154s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.156s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.158s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.159s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.161s]                  from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:1[m[K:
+[4.163s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:[m[K In member function ‘[01m[Kvoid WriterNode::write()[m[K’:
+[4.164s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:18:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::string PersonNode::name_[m[K’ is private within this context
+[4.166s]    18 |         RCLCPP_INFO(this->get_logger(), "%s is writing a book named %s.", [01;31m[Kname_[m[K.c_str(), bookname.c_str());
+[4.168s]       |                                                                           [01;31m[K^~~~~[m[K
+[4.170s] In file included from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:2[m[K:
+[4.171s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:6:17:[m[K [01;36m[Knote: [m[Kdeclared private here
+[4.173s]     6 |     std::string [01;36m[Kname_[m[K;
+[4.176s]       |                 [01;36m[K^~~~~[m[K
+[4.530s] gmake[2]: *** [CMakeFiles/person.dir/build.make:76: CMakeFiles/person.dir/src/person_node.cpp.o] Error 1
+[4.536s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/person.dir/all] Error 2
+[4.537s] gmake[1]: *** Waiting for unfinished jobs....
+[4.558s] gmake[2]: *** [CMakeFiles/writer.dir/build.make:76: CMakeFiles/writer.dir/src/writer_node.cpp.o] Error 1
+[4.560s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/writer.dir/all] Error 2
+[4.563s] gmake: *** [Makefile:146: all] Error 2
+[4.565s] Invoked command in '/mnt/e/test02/day1/build/demo_cpp_pkg' returned '2': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/test02/day1/build/demo_cpp_pkg -- -j24 -l24

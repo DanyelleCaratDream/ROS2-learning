@@ -1,0 +1,70 @@
+[0.779s] Invoking command in '/mnt/e/practice_ros2/day4/build/status_display': CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/status_interfaces:/mnt/e/practice_ros2/day4/install/status_display:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/practice_ros2/day4/install/status_publisher:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/status_display -- -j24 -l24
+[2.039s] [35m[1mConsolidate compiler generated dependencies of target sys_status_display[0m
+[2.359s] [ 50%] Built target hello_qt
+[2.785s] [ 75%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[11.227s] [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:[m[K In constructor ‘[01m[KSysStatusDisplay::SysStatusDisplay()[m[K’:
+[11.229s] [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:17:35:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSysStatusDisplay::make_shared<QLabel>()[m[K’
+[11.229s]    17 |         label_=[01;31m[Kmake_shared<QLabel>()[m[K;
+[11.232s]       |                [01;31m[K~~~~~~~~~~~~~~~~~~~^~[m[K
+[11.234s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35[m[K,
+[11.235s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+[11.236s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[11.237s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[11.237s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[11.238s]                  from [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:4[m[K:
+[11.239s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {QLabel}][m[K’
+[11.239s]    80 |   [01;36m[KRCLCPP_SMART_PTR_DEFINITIONS[m[K(Node)
+[11.240s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.241s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[11.241s] [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:18:53:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSysStatusDisplay::create_subscription<SystemStatus>(const char [11], SysStatusDisplay::SysStatusDisplay()::<lambda(status_interfaces::msg::SystemStatus_<std::allocator<void> >::SharedPtr)>)[m[K’
+[11.242s]    18 |       sub_=[01;31m[Kthis->create_subscription<SystemStatus>("sys_status",[&](const SystemStatus::SharedPtr msg)->void[m[K
+[11.242s]       |            [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.243s] 
+[11.244s]    19 | [01;31m[K      {[m[K
+[11.244s]       |       [01;31m[K~[m[K                                            
+[11.245s] 
+[11.245s]    20 | [01;31m[K          label_->setText(get_qstr_from_msg(msg));[m[K
+[11.246s]       |           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K 
+[11.247s] 
+[11.247s]    21 | [01;31m[K      })[m[K;
+[11.248s]       |       [01;31m[K~~[m[K                                           
+[11.248s] 
+[11.249s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[11.249s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[11.250s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[11.251s]                  from [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:4[m[K:
+[11.252s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+[11.252s]   219 |   [01;36m[Kcreate_subscription[m[K(
+[11.253s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[11.253s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[11.254s] [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:18:53:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 2 provided
+[11.254s]    18 |       sub_=[01;36m[Kthis->create_subscription<SystemStatus>("sys_status",[&](const SystemStatus::SharedPtr msg)->void[m[K
+[11.255s]       |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.255s] 
+[11.256s]    19 | [01;36m[K      {[m[K
+[11.257s]       |       [01;36m[K~[m[K                                            
+[11.257s] 
+[11.258s]    20 | [01;36m[K          label_->setText(get_qstr_from_msg(msg));[m[K
+[11.258s]       |           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K 
+[11.259s] 
+[11.259s]    21 | [01;36m[K      })[m[K;
+[11.260s]       |       [01;36m[K~~[m[K                                           
+[11.261s] 
+[11.261s] [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:22:68:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSysStatusDisplay::make_shared<SystemStatus>()[m[K’
+[11.262s]    22 | el_->setText(get_qstr_from_msg([01;31m[Kmake_shared<SystemStatus>()[m[K));
+[11.262s]       |                                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[11.263s] 
+[11.264s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35[m[K,
+[11.264s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+[11.265s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[11.265s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[11.266s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[11.268s]                  from [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:4[m[K:
+[11.268s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {status_interfaces::msg::SystemStatus_<std::allocator<void> >}][m[K’
+[11.269s]    80 |   [01;36m[KRCLCPP_SMART_PTR_DEFINITIONS[m[K(Node)
+[11.269s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.270s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[12.007s] gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Error 1
+[12.009s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sys_status_display.dir/all] Error 2
+[12.010s] gmake: *** [Makefile:146: all] Error 2
+[12.011s] Invoked command in '/mnt/e/practice_ros2/day4/build/status_display' returned '2': CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/status_interfaces:/mnt/e/practice_ros2/day4/install/status_display:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/practice_ros2/day4/install/status_publisher:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/status_display -- -j24 -l24

@@ -1,0 +1,187 @@
+[1.410s] Invoking command in '/mnt/e/practice_ros2/day4/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/status_interfaces -- -j24 -l24
+[2.124s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[7.833s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[8.234s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[8.237s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[8.248s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[8.386s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.465s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.537s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[19.943s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[33.741s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[38.860s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[39.667s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[40.452s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[40.454s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[40.455s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[43.852s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[44.966s] -- Added test 'lint_cmake' to check CMake code style
+[45.239s] -- Added test 'xmllint' to check XML markup files
+[45.515s] -- Configuring done
+[50.098s] -- Generating done
+[51.466s] -- Build files have been written to: /mnt/e/practice_ros2/day4/build/status_interfaces
+[51.768s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_generator_c[0m
+[51.823s] [  3%] Built target status_interfaces__cpp
+[51.921s] [  6%] Built target status_interfaces__rs
+[52.050s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_cpp[0m
+[52.066s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_cpp[0m
+[52.126s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[52.685s] [ 15%] Built target status_interfaces__rosidl_generator_c
+[52.919s] [ 25%] Built target status_interfaces__rosidl_typesupport_cpp
+[52.962s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_c[0m
+[52.969s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_c[0m
+[52.992s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_c[0m
+[53.032s] [ 34%] Built target status_interfaces__rosidl_typesupport_introspection_cpp
+[53.150s] [ 43%] Built target ament_cmake_python_copy_status_interfaces
+[53.157s] [ 43%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp
+[53.379s] [ 53%] Built target status_interfaces__rosidl_typesupport_c
+[53.496s] [ 62%] Built target status_interfaces__rosidl_typesupport_introspection_c
+[53.638s] [ 71%] Built target status_interfaces__rosidl_typesupport_fastrtps_c
+[53.972s] [ 71%] Built target status_interfaces
+[54.353s] [ 75%] Built target status_interfaces__py
+[54.585s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_generator_py[0m
+[54.907s] [ 81%] Built target status_interfaces__rosidl_generator_py
+[55.001s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[55.014s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[55.095s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_c__pyext[0m
+[55.608s] [ 87%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[55.630s] [ 93%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext
+[55.728s] [100%] Built target status_interfaces__rosidl_typesupport_c__pyext
+[58.394s] running egg_info
+[58.396s] writing status_interfaces.egg-info/PKG-INFO
+[58.400s] writing dependency_links to status_interfaces.egg-info/dependency_links.txt
+[58.405s] writing top-level names to status_interfaces.egg-info/top_level.txt
+[58.425s] reading manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[58.447s] writing manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[58.600s] [100%] Built target ament_cmake_python_build_status_interfaces_egg
+[58.789s] Invoked command in '/mnt/e/practice_ros2/day4/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/status_interfaces -- -j24 -l24
+[58.921s] Invoking command in '/mnt/e/practice_ros2/day4/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/day4/build/status_interfaces
+[59.029s] -- Install configuration: ""
+[59.049s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces
+[59.060s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces
+[59.077s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[59.099s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[59.128s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c
+[59.150s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h
+[59.171s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h
+[59.192s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h
+[59.211s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h
+[59.229s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h
+[59.245s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/library_path.sh
+[59.265s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/library_path.dsv
+[59.348s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so
+[59.383s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces
+[59.399s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[59.418s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[59.443s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h
+[59.461s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[59.497s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so
+[59.532s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces
+[59.557s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[59.614s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[59.669s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp
+[59.694s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp
+[59.717s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp
+[59.735s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp
+[59.752s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[59.779s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp
+[59.804s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces
+[59.843s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[59.871s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[59.901s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps
+[59.940s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp
+[59.976s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[60.010s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[60.043s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces
+[60.058s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[60.076s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[60.103s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h
+[60.123s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c
+[60.140s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[60.172s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so
+[60.261s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so
+[60.315s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces
+[60.332s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[60.350s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[60.406s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp
+[60.427s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp
+[60.463s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so
+[60.517s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so
+[60.552s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh
+[60.568s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv
+[60.616s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info
+[60.653s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[60.722s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[60.798s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[60.866s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[60.942s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces
+[60.969s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so
+[60.986s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg
+[61.033s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py
+[61.054s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c
+[61.074s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py
+[61.091s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[61.108s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[61.123s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[61.140s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c
+[61.157s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[61.173s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[61.190s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py
+[63.359s] Listing '/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...
+[63.359s] Compiling '/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py'...
+[63.360s] Listing '/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...
+[63.419s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[63.511s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[63.596s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[63.672s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so
+[63.718s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/rust_packages/status_interfaces
+[63.731s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust
+[63.750s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/build.rs
+[63.765s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/Cargo.toml
+[63.779s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src
+[63.802s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src/lib.rs
+[63.820s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src/msg
+[63.848s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src/msg/rmw.rs
+[63.867s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src/msg.rs
+[63.893s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl
+[63.912s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg
+[63.937s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces
+[64.014s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces
+[64.077s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh
+[64.092s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv
+[64.146s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/path.sh
+[64.162s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/path.dsv
+[64.258s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/local_setup.bash
+[64.297s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/local_setup.sh
+[64.324s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/local_setup.zsh
+[64.338s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/local_setup.dsv
+[64.395s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/package.dsv
+[64.452s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces
+[64.500s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake
+[64.577s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake
+[64.624s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[64.648s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[64.685s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake
+[64.723s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[64.748s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[64.785s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[64.808s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[64.847s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake
+[64.870s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[64.915s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[64.939s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[64.981s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake
+[65.004s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[65.042s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake
+[65.066s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[65.082s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake
+[65.099s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[65.115s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[65.134s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[65.149s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[65.167s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[65.183s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[65.199s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake
+[65.212s] -- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake
+[65.231s] -- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/package.xml
+[65.329s] Invoked command in '/mnt/e/practice_ros2/day4/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/day4/build/status_interfaces

@@ -1,0 +1,5 @@
+[31mCMake Error at CMakeLists.txt:20 (install):
+  install does not recognize sub-command TARGET_ARCHIVES_MAY_BE_SHARED_LIBS
+
+[0m
+gmake: *** [Makefile:349: cmake_check_build_system] Error 1

@@ -1,0 +1,19 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o[0m
+[100%] [32m[1mLinking CXX executable hello_qt[0m
+[100%] Built target hello_qt
+-- Install configuration: ""
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/environment/ament_prefix_path.sh
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/environment/path.sh
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/environment/path.dsv
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/local_setup.bash
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/local_setup.sh
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/local_setup.zsh
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/local_setup.dsv
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/package.dsv
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/ament_index/resource_index/packages/status_display
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/package.xml

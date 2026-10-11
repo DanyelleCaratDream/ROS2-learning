@@ -1,0 +1,4 @@
+[console_scripts]
+detect_client = demo_py_pkg.detect_client:main
+detect_srv = demo_py_pkg.detect_srv:main
+

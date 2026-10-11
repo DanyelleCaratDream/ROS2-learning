@@ -1,0 +1,13 @@
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/uninstall.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/demo_cpp_pkg_uninstall.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/human_node_lib.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/node.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/human_node.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/engineer_node.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/test.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/edit_cache.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/rebuild_cache.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/list_install_components.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/install.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/install/local.dir
+/mnt/e/test02/day1/build/demo_cpp_pkg/CMakeFiles/install/strip.dir

@@ -1,0 +1,256 @@
+[0.000000] (-) TimerEvent: {}
+[0.000212] (-) JobUnselected: {'identifier': 'status_interfaces'}
+[0.000620] (-) JobUnselected: {'identifier': 'status_publisher'}
+[0.000859] (status_display) JobQueued: {'identifier': 'status_display', 'dependencies': OrderedDict([('status_interfaces', '/mnt/e/practice_ros2/day4/install/status_interfaces')])}
+[0.001064] (status_display) JobStarted: {'identifier': 'status_display'}
+[0.098888] (-) TimerEvent: {}
+[0.199286] (-) TimerEvent: {}
+[0.299857] (-) TimerEvent: {}
+[0.400285] (-) TimerEvent: {}
+[0.500702] (-) TimerEvent: {}
+[0.601114] (-) TimerEvent: {}
+[0.681547] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'cmake'}
+[0.701259] (-) TimerEvent: {}
+[0.711228] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'build'}
+[0.719365] (status_display) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/day4/build/status_display', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/day4/build/status_display', 'env': OrderedDict([('USER', 'yelle'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/practice_ros2/day4/install/status_interfaces/lib:/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install:/mnt/e/practice_ros2/test01/install:/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/17406_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Yelle/.local/bin:/mnt/c/Users/Yelle/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/local/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/bin:/mnt/c/Users/Yelle/bin:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0:/mnt/c/windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts:/mnt/f/python:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/mnt/f/Git/usr/bin/vendor_perl:/mnt/f/Git/usr/bin/core_perl'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install/status_publisher:/mnt/e/practice_ros2/day4/install/status_display:/mnt/e/practice_ros2/day4/install/status_interfaces:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/mnt/e/practice_ros2/day4/build/status_display'), ('PYTHONPATH', '/mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages:/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages:/mnt/e/practice_ros2/test01/install/pybag/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install/status_interfaces:/mnt/e/practice_ros2/day4/install/status_display:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/practice_ros2/day4/install/status_publisher:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.801394] (-) TimerEvent: {}
+[0.901890] (-) TimerEvent: {}
+[1.007061] (-) TimerEvent: {}
+[1.107498] (-) TimerEvent: {}
+[1.208004] (-) TimerEvent: {}
+[1.309070] (-) TimerEvent: {}
+[1.345381] (status_display) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.409224] (-) TimerEvent: {}
+[1.510351] (-) TimerEvent: {}
+[1.611109] (-) TimerEvent: {}
+[1.711491] (-) TimerEvent: {}
+[1.811905] (-) TimerEvent: {}
+[1.912515] (-) TimerEvent: {}
+[2.012916] (-) TimerEvent: {}
+[2.113293] (-) TimerEvent: {}
+[2.213655] (-) TimerEvent: {}
+[2.314013] (-) TimerEvent: {}
+[2.414695] (-) TimerEvent: {}
+[2.515132] (-) TimerEvent: {}
+[2.615772] (-) TimerEvent: {}
+[2.716717] (-) TimerEvent: {}
+[2.817105] (-) TimerEvent: {}
+[2.917511] (-) TimerEvent: {}
+[3.017885] (-) TimerEvent: {}
+[3.118308] (-) TimerEvent: {}
+[3.218631] (-) TimerEvent: {}
+[3.318980] (-) TimerEvent: {}
+[3.419388] (-) TimerEvent: {}
+[3.519796] (-) TimerEvent: {}
+[3.620386] (-) TimerEvent: {}
+[3.720882] (-) TimerEvent: {}
+[3.821578] (-) TimerEvent: {}
+[3.921955] (-) TimerEvent: {}
+[4.022307] (-) TimerEvent: {}
+[4.122698] (-) TimerEvent: {}
+[4.223005] (-) TimerEvent: {}
+[4.323463] (-) TimerEvent: {}
+[4.423954] (-) TimerEvent: {}
+[4.524409] (-) TimerEvent: {}
+[4.625232] (-) TimerEvent: {}
+[4.726001] (-) TimerEvent: {}
+[4.826672] (-) TimerEvent: {}
+[4.927140] (-) TimerEvent: {}
+[5.027503] (-) TimerEvent: {}
+[5.127878] (-) TimerEvent: {}
+[5.228618] (-) TimerEvent: {}
+[5.329217] (-) TimerEvent: {}
+[5.429721] (-) TimerEvent: {}
+[5.530069] (-) TimerEvent: {}
+[5.630533] (-) TimerEvent: {}
+[5.731173] (-) TimerEvent: {}
+[5.831990] (-) TimerEvent: {}
+[5.932680] (-) TimerEvent: {}
+[6.033562] (-) TimerEvent: {}
+[6.134313] (-) TimerEvent: {}
+[6.235177] (-) TimerEvent: {}
+[6.335756] (-) TimerEvent: {}
+[6.436341] (-) TimerEvent: {}
+[6.544721] (-) TimerEvent: {}
+[6.645680] (-) TimerEvent: {}
+[6.746466] (-) TimerEvent: {}
+[6.848512] (-) TimerEvent: {}
+[6.949332] (-) TimerEvent: {}
+[7.050193] (-) TimerEvent: {}
+[7.150895] (-) TimerEvent: {}
+[7.251314] (-) TimerEvent: {}
+[7.352087] (-) TimerEvent: {}
+[7.454601] (-) TimerEvent: {}
+[7.555736] (-) TimerEvent: {}
+[7.656495] (-) TimerEvent: {}
+[7.757245] (-) TimerEvent: {}
+[7.857737] (-) TimerEvent: {}
+[7.959947] (-) TimerEvent: {}
+[8.061436] (-) TimerEvent: {}
+[8.163388] (-) TimerEvent: {}
+[8.264650] (-) TimerEvent: {}
+[8.365136] (-) TimerEvent: {}
+[8.465691] (-) TimerEvent: {}
+[8.570618] (-) TimerEvent: {}
+[8.656671] (status_display) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[8.670718] (-) TimerEvent: {}
+[8.771392] (-) TimerEvent: {}
+[8.871766] (-) TimerEvent: {}
+[8.972304] (-) TimerEvent: {}
+[9.073686] (-) TimerEvent: {}
+[9.148064] (status_display) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[9.163456] (status_display) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[9.164509] (status_display) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[9.173774] (-) TimerEvent: {}
+[9.224766] (status_display) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.273994] (-) TimerEvent: {}
+[9.359345] (status_display) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.374190] (-) TimerEvent: {}
+[9.474990] (-) TimerEvent: {}
+[9.575511] (-) TimerEvent: {}
+[9.617840] (status_display) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[9.675641] (-) TimerEvent: {}
+[9.678678] (status_display) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[9.765296] (status_display) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[9.775747] (-) TimerEvent: {}
+[9.859702] (status_display) StdoutLine: {'line': b'-- Found status_interfaces: 0.0.0 (/mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake)\n'}
+[9.875879] (-) TimerEvent: {}
+[9.978670] (-) TimerEvent: {}
+[10.079735] (-) TimerEvent: {}
+[10.180580] (-) TimerEvent: {}
+[10.281330] (-) TimerEvent: {}
+[10.382091] (-) TimerEvent: {}
+[10.482959] (-) TimerEvent: {}
+[10.583410] (-) TimerEvent: {}
+[10.684315] (-) TimerEvent: {}
+[10.785230] (-) TimerEvent: {}
+[10.885840] (-) TimerEvent: {}
+[10.986809] (-) TimerEvent: {}
+[11.087553] (-) TimerEvent: {}
+[11.188226] (-) TimerEvent: {}
+[11.288901] (-) TimerEvent: {}
+[11.389655] (-) TimerEvent: {}
+[11.490451] (-) TimerEvent: {}
+[11.591312] (-) TimerEvent: {}
+[11.681450] (status_display) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[11.691417] (-) TimerEvent: {}
+[11.791804] (-) TimerEvent: {}
+[11.892282] (-) TimerEvent: {}
+[11.992940] (-) TimerEvent: {}
+[12.096336] (-) TimerEvent: {}
+[12.196785] (-) TimerEvent: {}
+[12.304821] (-) TimerEvent: {}
+[12.405183] (-) TimerEvent: {}
+[12.505613] (-) TimerEvent: {}
+[12.606018] (-) TimerEvent: {}
+[12.706725] (-) TimerEvent: {}
+[12.807181] (-) TimerEvent: {}
+[12.907617] (-) TimerEvent: {}
+[13.008000] (-) TimerEvent: {}
+[13.108385] (-) TimerEvent: {}
+[13.208837] (-) TimerEvent: {}
+[13.309433] (-) TimerEvent: {}
+[13.409820] (-) TimerEvent: {}
+[13.510259] (-) TimerEvent: {}
+[13.610726] (-) TimerEvent: {}
+[13.711595] (-) TimerEvent: {}
+[13.812072] (-) TimerEvent: {}
+[13.912473] (-) TimerEvent: {}
+[14.012818] (-) TimerEvent: {}
+[14.113233] (-) TimerEvent: {}
+[14.213586] (-) TimerEvent: {}
+[14.313938] (-) TimerEvent: {}
+[14.414296] (-) TimerEvent: {}
+[14.514643] (-) TimerEvent: {}
+[14.615593] (-) TimerEvent: {}
+[14.716016] (-) TimerEvent: {}
+[14.816370] (-) TimerEvent: {}
+[14.916801] (-) TimerEvent: {}
+[15.017189] (-) TimerEvent: {}
+[15.100425] (status_display) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[15.101345] (status_display) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[15.102089] (status_display) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[15.117324] (-) TimerEvent: {}
+[15.195392] (status_display) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[15.217482] (-) TimerEvent: {}
+[15.317956] (-) TimerEvent: {}
+[15.418671] (-) TimerEvent: {}
+[15.507317] (status_display) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[15.508291] (status_display) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[15.518785] (-) TimerEvent: {}
+[15.537817] (status_display) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[15.592054] (status_display) StdoutLine: {'line': b'-- Configuring done\n'}
+[15.619006] (-) TimerEvent: {}
+[15.730966] (-) TimerEvent: {}
+[15.833005] (-) TimerEvent: {}
+[15.933712] (-) TimerEvent: {}
+[16.034504] (-) TimerEvent: {}
+[16.135588] (-) TimerEvent: {}
+[16.236192] (-) TimerEvent: {}
+[16.247370] (status_display) StdoutLine: {'line': b'-- Generating done\n'}
+[16.336440] (-) TimerEvent: {}
+[16.437275] (-) TimerEvent: {}
+[16.538032] (-) TimerEvent: {}
+[16.575509] (status_display) StdoutLine: {'line': b'-- Build files have been written to: /mnt/e/practice_ros2/day4/build/status_display\n'}
+[16.638165] (-) TimerEvent: {}
+[16.738578] (-) TimerEvent: {}
+[16.838921] (-) TimerEvent: {}
+[16.939349] (-) TimerEvent: {}
+[17.039810] (-) TimerEvent: {}
+[17.140428] (-) TimerEvent: {}
+[17.241238] (-) TimerEvent: {}
+[17.341650] (-) TimerEvent: {}
+[17.442184] (-) TimerEvent: {}
+[17.542577] (-) TimerEvent: {}
+[17.583683] (status_display) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target hello_qt\n'}
+[17.642780] (-) TimerEvent: {}
+[17.743429] (-) TimerEvent: {}
+[17.844263] (-) TimerEvent: {}
+[17.944720] (-) TimerEvent: {}
+[18.037582] (status_display) StdoutLine: {'line': b'[100%] Built target hello_qt\n'}
+[18.044827] (-) TimerEvent: {}
+[18.145212] (-) TimerEvent: {}
+[18.246917] (-) TimerEvent: {}
+[18.342433] (status_display) CommandEnded: {'returncode': 0}
+[18.347036] (-) TimerEvent: {}
+[18.372228] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'install'}
+[18.447207] (-) TimerEvent: {}
+[18.552524] (-) TimerEvent: {}
+[18.653025] (-) TimerEvent: {}
+[18.756321] (-) TimerEvent: {}
+[18.857342] (-) TimerEvent: {}
+[18.861333] (status_display) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/e/practice_ros2/day4/build/status_display'], 'cwd': '/mnt/e/practice_ros2/day4/build/status_display', 'env': OrderedDict([('USER', 'yelle'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/practice_ros2/day4/install/status_interfaces/lib:/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install:/mnt/e/practice_ros2/test01/install:/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/17406_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Yelle/.local/bin:/mnt/c/Users/Yelle/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/local/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/bin:/mnt/c/Users/Yelle/bin:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0:/mnt/c/windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts:/mnt/f/python:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/mnt/f/Git/usr/bin/vendor_perl:/mnt/f/Git/usr/bin/core_perl'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install/status_publisher:/mnt/e/practice_ros2/day4/install/status_display:/mnt/e/practice_ros2/day4/install/status_interfaces:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/mnt/e/practice_ros2/day4/build/status_display'), ('PYTHONPATH', '/mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages:/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages:/mnt/e/practice_ros2/test01/install/pybag/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install/status_interfaces:/mnt/e/practice_ros2/day4/install/status_display:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/practice_ros2/day4/install/status_publisher:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[18.957472] (-) TimerEvent: {}
+[19.057912] (-) TimerEvent: {}
+[19.087555] (status_display) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[19.103257] (status_display) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_display/lib/status_display/hello_qt\n'}
+[19.158180] (-) TimerEvent: {}
+[19.188603] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display\n'}
+[19.216379] (status_display) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display\n'}
+[19.258309] (-) TimerEvent: {}
+[19.285716] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/environment/ament_prefix_path.sh\n'}
+[19.303187] (status_display) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/environment/ament_prefix_path.dsv\n'}
+[19.358460] (-) TimerEvent: {}
+[19.370996] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/environment/path.sh\n'}
+[19.388430] (status_display) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/environment/path.dsv\n'}
+[19.444002] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/local_setup.bash\n'}
+[19.458599] (-) TimerEvent: {}
+[19.459363] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/local_setup.sh\n'}
+[19.474488] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/local_setup.zsh\n'}
+[19.489412] (status_display) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/local_setup.dsv\n'}
+[19.538737] (status_display) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/package.dsv\n'}
+[19.558754] (-) TimerEvent: {}
+[19.604366] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/ament_index/resource_index/packages/status_display\n'}
+[19.621952] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/cmake/status_displayConfig.cmake\n'}
+[19.635910] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake\n'}
+[19.654132] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_display/share/status_display/package.xml\n'}
+[19.658839] (-) TimerEvent: {}
+[19.662884] (status_display) CommandEnded: {'returncode': 0}
+[19.758977] (-) TimerEvent: {}
+[19.859355] (-) TimerEvent: {}
+[19.959748] (-) TimerEvent: {}
+[20.062160] (-) TimerEvent: {}
+[20.162556] (-) TimerEvent: {}
+[20.262971] (-) TimerEvent: {}
+[20.287624] (status_display) JobEnded: {'identifier': 'status_display', 'rc': 0}
+[20.296003] (-) EventReactorShutdown: {}

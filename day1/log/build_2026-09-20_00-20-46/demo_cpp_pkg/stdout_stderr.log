@@ -1,0 +1,38 @@
+[35m[1mConsolidate compiler generated dependencies of target person[0m
+[35m[1mConsolidate compiler generated dependencies of target writer[0m
+[ 33%] Built target nodybody
+[ 50%] [32mBuilding CXX object CMakeFiles/person.dir/src/person_node.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/writer.dir/src/writer_node.cpp.o[0m
+[01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person_node.cpp:4:7:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kclass PersonNode[m[K’
+    4 | class [01;31m[KPersonNode[m[K : public rclcpp::Node
+      |       [01;31m[K^~~~~~~~~~[m[K
+In file included from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person_node.cpp:2[m[K:
+[01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:3:7:[m[K [01;36m[Knote: [m[Kprevious definition of ‘[01m[Kclass PersonNode[m[K’
+    3 | class [01;36m[KPersonNode[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:1[m[K:
+[01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:[m[K In member function ‘[01m[Kvoid WriterNode::write()[m[K’:
+[01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:18:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::string PersonNode::name_[m[K’ is private within this context
+   18 |         RCLCPP_INFO(this->get_logger(), "%s is writing a book named %s.", [01;31m[Kname_[m[K.c_str(), bookname.c_str());
+      |                                                                           [01;31m[K^~~~~[m[K
+In file included from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:2[m[K:
+[01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:6:17:[m[K [01;36m[Knote: [m[Kdeclared private here
+    6 |     std::string [01;36m[Kname_[m[K;
+      |                 [01;36m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/person.dir/build.make:76: CMakeFiles/person.dir/src/person_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/person.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/writer.dir/build.make:76: CMakeFiles/writer.dir/src/writer_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/writer.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

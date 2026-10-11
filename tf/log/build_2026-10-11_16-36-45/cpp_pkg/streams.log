@@ -1,0 +1,53 @@
+[1.106s] Invoking command in '/mnt/e/practice_ros2/tf/build/cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24
+[1.857s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[8.528s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[9.012s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[9.025s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[9.055s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[9.230s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[9.308s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.518s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[9.577s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[9.664s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[9.739s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[9.870s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[9.878s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[9.881s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[9.892s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[13.649s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[13.649s] -- Configured cppcheck include dirs: 
+[13.650s] -- Configured cppcheck exclude dirs and/or files: 
+[13.761s] -- Added test 'lint_cmake' to check CMake code style
+[14.052s] -- Added test 'uncrustify' to check C / C++ code style
+[14.053s] -- Configured uncrustify additional arguments: 
+[14.086s] -- Added test 'xmllint' to check XML markup files
+[14.247s] -- Configuring done
+[15.161s] -- Generating done
+[15.897s] -- Build files have been written to: /mnt/e/practice_ros2/tf/build/cpp_pkg
+[16.429s] [35m[1mConsolidate compiler generated dependencies of target static[0m
+[16.944s] [ 25%] [32mBuilding CXX object CMakeFiles/dynamic.dir/src/dynamic.cpp.o[0m
+[18.108s] [ 75%] Built target static
+[21.762s] [100%] [32m[1mLinking CXX executable dynamic[0m
+[23.366s] [100%] Built target dynamic
+[23.501s] Invoked command in '/mnt/e/practice_ros2/tf/build/cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24
+[23.643s] Invoking command in '/mnt/e/practice_ros2/tf/build/cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/tf/build/cpp_pkg
+[23.757s] -- Install configuration: ""
+[23.790s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/lib/cpp_pkg/static
+[23.845s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/lib/cpp_pkg/dynamic
+[24.034s] -- Set runtime path of "/mnt/e/practice_ros2/tf/install/cpp_pkg/lib/cpp_pkg/dynamic" to ""
+[24.075s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/package_run_dependencies/cpp_pkg
+[24.109s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/parent_prefix_path/cpp_pkg
+[24.179s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/ament_prefix_path.sh
+[24.197s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/ament_prefix_path.dsv
+[24.247s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/path.sh
+[24.264s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/path.dsv
+[24.321s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.bash
+[24.335s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.sh
+[24.350s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.zsh
+[24.364s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.dsv
+[24.423s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/package.dsv
+[24.479s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/packages/cpp_pkg
+[24.505s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/cmake/cpp_pkgConfig.cmake
+[24.536s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/cmake/cpp_pkgConfig-version.cmake
+[24.557s] -- Up-to-date: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/package.xml
+[24.566s] Invoked command in '/mnt/e/practice_ros2/tf/build/cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/tf/build/cpp_pkg

@@ -1,0 +1,28 @@
+[11.684s] Invoking command in '/mnt/e/test02/day1/src/demo_py_pkg': PYTHONPATH=/mnt/e/test02/day1/build/demo_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_py_pkg build --build-base /mnt/e/test02/day1/build/demo_py_pkg/build install --record /mnt/e/test02/day1/build/demo_py_pkg/install.log --single-version-externally-managed install_data
+[16.576s] running egg_info
+[16.583s] writing ../../build/demo_py_pkg/demo_py_pkg.egg-info/PKG-INFO
+[16.593s] writing dependency_links to ../../build/demo_py_pkg/demo_py_pkg.egg-info/dependency_links.txt
+[16.600s] writing entry points to ../../build/demo_py_pkg/demo_py_pkg.egg-info/entry_points.txt
+[16.606s] writing requirements to ../../build/demo_py_pkg/demo_py_pkg.egg-info/requires.txt
+[16.612s] writing top-level names to ../../build/demo_py_pkg/demo_py_pkg.egg-info/top_level.txt
+[16.649s] reading manifest file '../../build/demo_py_pkg/demo_py_pkg.egg-info/SOURCES.txt'
+[16.690s] adding license file 'LICENSE'
+[16.712s] writing manifest file '../../build/demo_py_pkg/demo_py_pkg.egg-info/SOURCES.txt'
+[16.716s] running build
+[16.718s] running build_py
+[16.732s] copying demo_py_pkg/enginner.py -> /mnt/e/test02/day1/build/demo_py_pkg/build/lib/demo_py_pkg
+[16.791s] running install
+[16.792s] running install_lib
+[16.829s] copying /mnt/e/test02/day1/build/demo_py_pkg/build/lib/demo_py_pkg/enginner.py -> /mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages/demo_py_pkg
+[16.968s] byte-compiling /mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages/demo_py_pkg/enginner.py to enginner.cpython-310.pyc
+[17.061s] running install_data
+[17.084s] running install_egg_info
+[17.126s] removing '/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages/demo_py_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[17.176s] Copying ../../build/demo_py_pkg/demo_py_pkg.egg-info to /mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages/demo_py_pkg-0.0.0-py3.10.egg-info
+[17.393s] running install_scripts
+[17.802s] Installing engineer_node script to /mnt/e/test02/day1/install/demo_py_pkg/lib/demo_py_pkg
+[17.810s] Installing node script to /mnt/e/test02/day1/install/demo_py_pkg/lib/demo_py_pkg
+[17.823s] Installing person_node script to /mnt/e/test02/day1/install/demo_py_pkg/lib/demo_py_pkg
+[17.832s] Installing writer_node script to /mnt/e/test02/day1/install/demo_py_pkg/lib/demo_py_pkg
+[17.847s] writing list of installed files to '/mnt/e/test02/day1/build/demo_py_pkg/install.log'
+[17.879s] Invoked command in '/mnt/e/test02/day1/src/demo_py_pkg' returned '0': PYTHONPATH=/mnt/e/test02/day1/build/demo_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_py_pkg build --build-base /mnt/e/test02/day1/build/demo_py_pkg/build install --record /mnt/e/test02/day1/build/demo_py_pkg/install.log --single-version-externally-managed install_data

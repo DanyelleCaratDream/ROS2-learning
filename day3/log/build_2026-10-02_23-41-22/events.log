@@ -1,0 +1,191 @@
+[0.000000] (-) TimerEvent: {}
+[0.000793] (-) JobUnselected: {'identifier': 'status_interfaces'}
+[0.001220] (-) JobUnselected: {'identifier': 'status_publisher'}
+[0.001440] (status_display) JobQueued: {'identifier': 'status_display', 'dependencies': OrderedDict([('status_interfaces', '/mnt/e/practice_ros2/day4/install/status_interfaces')])}
+[0.001629] (status_display) JobStarted: {'identifier': 'status_display'}
+[0.098878] (-) TimerEvent: {}
+[0.201923] (-) TimerEvent: {}
+[0.302745] (-) TimerEvent: {}
+[0.403238] (-) TimerEvent: {}
+[0.503870] (-) TimerEvent: {}
+[0.604409] (-) TimerEvent: {}
+[0.705119] (-) TimerEvent: {}
+[0.806775] (-) TimerEvent: {}
+[0.907521] (-) TimerEvent: {}
+[1.008184] (-) TimerEvent: {}
+[1.111693] (-) TimerEvent: {}
+[1.213471] (-) TimerEvent: {}
+[1.314043] (-) TimerEvent: {}
+[1.370142] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'cmake'}
+[1.386861] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'build'}
+[1.390609] (status_display) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/day4/build/status_display', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/day4/build/status_display', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/practice_ros2/day4/install/status_interfaces/lib:/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2/day4/src'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-0dddf5fd-6409-4c6e-87e6-0c497f420d75.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install:/mnt/e/practice_ros2/test01/install:/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/16127_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-a226ca365028e770.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-a62b703a53.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install/status_display:/mnt/e/practice_ros2/day4/install/status_publisher:/mnt/e/practice_ros2/day4/install/status_interfaces:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/day4/build/status_display'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages:/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages:/mnt/e/practice_ros2/test01/install/pybag/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install/status_interfaces:/mnt/e/practice_ros2/day4/install/status_display:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/practice_ros2/day4/install/status_publisher:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up')]), 'shell': False}
+[1.414138] (-) TimerEvent: {}
+[1.514621] (-) TimerEvent: {}
+[1.615203] (-) TimerEvent: {}
+[1.716507] (-) TimerEvent: {}
+[1.817549] (-) TimerEvent: {}
+[1.918309] (-) TimerEvent: {}
+[2.018903] (-) TimerEvent: {}
+[2.119455] (-) TimerEvent: {}
+[2.220013] (-) TimerEvent: {}
+[2.320616] (-) TimerEvent: {}
+[2.421076] (-) TimerEvent: {}
+[2.521582] (-) TimerEvent: {}
+[2.622106] (-) TimerEvent: {}
+[2.722625] (-) TimerEvent: {}
+[2.823334] (-) TimerEvent: {}
+[2.924631] (-) TimerEvent: {}
+[3.026410] (-) TimerEvent: {}
+[3.096090] (status_display) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target sys_status_display\x1b[0m\n'}
+[3.126492] (-) TimerEvent: {}
+[3.226906] (-) TimerEvent: {}
+[3.327771] (-) TimerEvent: {}
+[3.428207] (-) TimerEvent: {}
+[3.528656] (-) TimerEvent: {}
+[3.582468] (status_display) StdoutLine: {'line': b'[ 50%] Built target hello_qt\n'}
+[3.628827] (-) TimerEvent: {}
+[3.729499] (-) TimerEvent: {}
+[3.830118] (-) TimerEvent: {}
+[3.930603] (-) TimerEvent: {}
+[4.031128] (-) TimerEvent: {}
+[4.087610] (status_display) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o\x1b[0m\n'}
+[4.131242] (-) TimerEvent: {}
+[4.231808] (-) TimerEvent: {}
+[4.332336] (-) TimerEvent: {}
+[4.433011] (-) TimerEvent: {}
+[4.533505] (-) TimerEvent: {}
+[4.633974] (-) TimerEvent: {}
+[4.734551] (-) TimerEvent: {}
+[4.835048] (-) TimerEvent: {}
+[4.936073] (-) TimerEvent: {}
+[5.036609] (-) TimerEvent: {}
+[5.137158] (-) TimerEvent: {}
+[5.237850] (-) TimerEvent: {}
+[5.338538] (-) TimerEvent: {}
+[5.439160] (-) TimerEvent: {}
+[5.539900] (-) TimerEvent: {}
+[5.640697] (-) TimerEvent: {}
+[5.741686] (-) TimerEvent: {}
+[5.842496] (-) TimerEvent: {}
+[5.943301] (-) TimerEvent: {}
+[6.044273] (-) TimerEvent: {}
+[6.145064] (-) TimerEvent: {}
+[6.246305] (-) TimerEvent: {}
+[6.347179] (-) TimerEvent: {}
+[6.448156] (-) TimerEvent: {}
+[6.548916] (-) TimerEvent: {}
+[6.649895] (-) TimerEvent: {}
+[6.750861] (-) TimerEvent: {}
+[6.851816] (-) TimerEvent: {}
+[6.952679] (-) TimerEvent: {}
+[7.053908] (-) TimerEvent: {}
+[7.155135] (-) TimerEvent: {}
+[7.256163] (-) TimerEvent: {}
+[7.357315] (-) TimerEvent: {}
+[7.458581] (-) TimerEvent: {}
+[7.559809] (-) TimerEvent: {}
+[7.660818] (-) TimerEvent: {}
+[7.761759] (-) TimerEvent: {}
+[7.862643] (-) TimerEvent: {}
+[7.963635] (-) TimerEvent: {}
+[8.064556] (-) TimerEvent: {}
+[8.165474] (-) TimerEvent: {}
+[8.266272] (-) TimerEvent: {}
+[8.366832] (-) TimerEvent: {}
+[8.467428] (-) TimerEvent: {}
+[8.567995] (-) TimerEvent: {}
+[8.668456] (-) TimerEvent: {}
+[8.769065] (-) TimerEvent: {}
+[8.869587] (-) TimerEvent: {}
+[8.970044] (-) TimerEvent: {}
+[9.070599] (-) TimerEvent: {}
+[9.171120] (-) TimerEvent: {}
+[9.271582] (-) TimerEvent: {}
+[9.372073] (-) TimerEvent: {}
+[9.472588] (-) TimerEvent: {}
+[9.573098] (-) TimerEvent: {}
+[9.673549] (-) TimerEvent: {}
+[9.774080] (-) TimerEvent: {}
+[9.874886] (-) TimerEvent: {}
+[9.975425] (-) TimerEvent: {}
+[10.075895] (-) TimerEvent: {}
+[10.176504] (-) TimerEvent: {}
+[10.277072] (-) TimerEvent: {}
+[10.377596] (-) TimerEvent: {}
+[10.478191] (-) TimerEvent: {}
+[10.578944] (-) TimerEvent: {}
+[10.679562] (-) TimerEvent: {}
+[10.780147] (-) TimerEvent: {}
+[10.880750] (-) TimerEvent: {}
+[10.981249] (-) TimerEvent: {}
+[11.081755] (-) TimerEvent: {}
+[11.182358] (-) TimerEvent: {}
+[11.282941] (-) TimerEvent: {}
+[11.383652] (-) TimerEvent: {}
+[11.484348] (-) TimerEvent: {}
+[11.584843] (-) TimerEvent: {}
+[11.685375] (-) TimerEvent: {}
+[11.785872] (-) TimerEvent: {}
+[11.886475] (-) TimerEvent: {}
+[11.987132] (-) TimerEvent: {}
+[12.087678] (-) TimerEvent: {}
+[12.188196] (-) TimerEvent: {}
+[12.288750] (-) TimerEvent: {}
+[12.389256] (-) TimerEvent: {}
+[12.489736] (-) TimerEvent: {}
+[12.590354] (-) TimerEvent: {}
+[12.690887] (-) TimerEvent: {}
+[12.791457] (-) TimerEvent: {}
+[12.892446] (-) TimerEvent: {}
+[12.993462] (-) TimerEvent: {}
+[13.094434] (-) TimerEvent: {}
+[13.195381] (-) TimerEvent: {}
+[13.296292] (-) TimerEvent: {}
+[13.397179] (-) TimerEvent: {}
+[13.497902] (-) TimerEvent: {}
+[13.598566] (-) TimerEvent: {}
+[13.699237] (-) TimerEvent: {}
+[13.800142] (-) TimerEvent: {}
+[13.900927] (-) TimerEvent: {}
+[14.001624] (-) TimerEvent: {}
+[14.102522] (-) TimerEvent: {}
+[14.203522] (-) TimerEvent: {}
+[14.304486] (-) TimerEvent: {}
+[14.405333] (-) TimerEvent: {}
+[14.506088] (-) TimerEvent: {}
+[14.607081] (-) TimerEvent: {}
+[14.708111] (-) TimerEvent: {}
+[14.808808] (-) TimerEvent: {}
+[14.909619] (-) TimerEvent: {}
+[15.010616] (-) TimerEvent: {}
+[15.111466] (-) TimerEvent: {}
+[15.115184] (status_display) StderrLine: {'line': b'\x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KSysStatusDisplay::SysStatusDisplay()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.117154] (status_display) StderrLine: {'line': b'\x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:18:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K,\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[15.117996] (status_display) StderrLine: {'line': b'   18 |         sub_=this->create_subscription(SystemStatus\x1b[01;31m\x1b[K,\x1b[m\x1b[K"sys_status",[&](const SystemStatus::SharedPtr msg)->void\n'}
+[15.118622] (status_display) StderrLine: {'line': b'      |                                                    \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[15.120341] (status_display) StderrLine: {'line': b'\x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:22:43:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot convert \xe2\x80\x98\x1b[01m\x1b[KSystemStatus*\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstatus_interfaces::msg::SystemStatus_<std::allocator<void> >*\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kstatus_interfaces::msg::SystemStatus_<std::allocator<void> >::SharedPtr\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[15.121856] (status_display) StderrLine: {'line': b'   22 |         label_->setText(get_qstr_from_msg(\x1b[01;31m\x1b[Knew SystemStatus()\x1b[m\x1b[K));\n'}
+[15.122520] (status_display) StderrLine: {'line': b'      |                                           \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.125922] (status_display) StderrLine: {'line': b'      |                                           \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[15.138342] (status_display) StderrLine: {'line': b'      |                                           \x1b[01;31m\x1b[KSystemStatus* {aka status_interfaces::msg::SystemStatus_<std::allocator<void> >*}\x1b[m\x1b[K\n'}
+[15.144020] (status_display) StderrLine: {'line': b'\x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:25:61:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  initializing argument 1 of \xe2\x80\x98\x1b[01m\x1b[KQString SysStatusDisplay::get_qstr_from_msg(status_interfaces::msg::SystemStatus_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[15.147661] (status_display) StderrLine: {'line': b'   25 |     QString get_qstr_from_msg(\x1b[01;36m\x1b[Kconst SystemStatus::SharedPtr msg\x1b[m\x1b[K)\n'}
+[15.158250] (status_display) StderrLine: {'line': b'      |                               \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[15.211765] (-) TimerEvent: {}
+[15.312881] (-) TimerEvent: {}
+[15.413945] (-) TimerEvent: {}
+[15.514703] (-) TimerEvent: {}
+[15.615413] (-) TimerEvent: {}
+[15.716457] (-) TimerEvent: {}
+[15.817357] (-) TimerEvent: {}
+[15.918189] (-) TimerEvent: {}
+[15.950086] (status_display) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Error 1\n'}
+[15.954193] (status_display) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sys_status_display.dir/all] Error 2\n'}
+[15.955333] (status_display) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[15.957185] (status_display) CommandEnded: {'returncode': 2}
+[16.018313] (-) TimerEvent: {}
+[16.118854] (-) TimerEvent: {}
+[16.219363] (-) TimerEvent: {}
+[16.319888] (-) TimerEvent: {}
+[16.356849] (status_display) JobEnded: {'identifier': 'status_display', 'rc': 2}
+[16.368160] (-) EventReactorShutdown: {}

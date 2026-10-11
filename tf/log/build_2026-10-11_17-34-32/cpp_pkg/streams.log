@@ -1,0 +1,14 @@
+[1.342s] Invoking command in '/mnt/e/practice_ros2/tf/build/cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24
+[2.077s] [35m[1mConsolidate compiler generated dependencies of target echo[0m
+[2.273s] [ 33%] Built target dynamic
+[2.371s] [ 66%] Built target static
+[2.984s] [ 83%] [32mBuilding CXX object CMakeFiles/echo.dir/src/echo.cpp.o[0m
+[5.550s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:[m[K In member function ‘[01m[Kvoid Listen::get_transform()[m[K’:
+[5.551s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:29:129:[m[K [01;31m[Kerror: [m[K‘[01m[Kfrom_second[m[K’ is not a member of ‘[01m[Krclcpp::Duration[m[K’
+[5.552s]    29 | form("base_link","target_point",this->get_clock()->now(),rclcpp::Duration::[01;31m[Kfrom_second[m[K(1.0f));
+[5.554s]       |                                                                            [01;31m[K^~~~~~~~~~~[m[K
+[5.555s] 
+[7.933s] gmake[2]: *** [CMakeFiles/echo.dir/build.make:76: CMakeFiles/echo.dir/src/echo.cpp.o] Error 1
+[7.935s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/echo.dir/all] Error 2
+[7.937s] gmake: *** [Makefile:146: all] Error 2
+[7.938s] Invoked command in '/mnt/e/practice_ros2/tf/build/cpp_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24

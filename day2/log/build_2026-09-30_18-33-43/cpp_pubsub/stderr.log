@@ -1,0 +1,8 @@
+[01m[K/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_round.cpp:[m[K In constructor ‘[01m[KPubNode::PubNode(const string&)[m[K’:
+[01m[K/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_round.cpp:14:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpublisher[m[K’ was not declared in this scope; did you mean ‘[01m[Kpublisher_[m[K’?
+   14 |         [01;31m[Kpublisher[m[K=this->create_publisher<geometry_msgs::msg::Twist>("/turtle1/cmd_vel",10);
+      |         [01;31m[K^~~~~~~~~[m[K
+      |         [32m[Kpublisher_[m[K
+gmake[2]: *** [CMakeFiles/turtle_round.dir/build.make:76: CMakeFiles/turtle_round.dir/src/turtle_round.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/turtle_round.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

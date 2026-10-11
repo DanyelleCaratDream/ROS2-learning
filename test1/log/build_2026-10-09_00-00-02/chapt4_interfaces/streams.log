@@ -1,0 +1,288 @@
+[0.910s] Invoking command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake /mnt/e/practice_ros2/test1/src/chapt4_interfaces -DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/test1/install/chapt4_interfaces
+[4.520s] -- The C compiler identification is GNU 11.4.0
+[6.064s] -- The CXX compiler identification is GNU 11.4.0
+[6.804s] -- Detecting C compiler ABI info
+[9.173s] -- Detecting C compiler ABI info - done
+[9.234s] -- Check for working C compiler: /usr/bin/cc - skipped
+[9.235s] -- Detecting C compile features
+[9.236s] -- Detecting C compile features - done
+[9.282s] -- Detecting CXX compiler ABI info
+[11.020s] -- Detecting CXX compiler ABI info - done
+[11.071s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[11.072s] -- Detecting CXX compile features
+[11.074s] -- Detecting CXX compile features - done
+[12.561s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[25.981s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[52.020s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[67.257s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[69.774s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[72.236s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[74.772s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[78.248s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[90.411s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[91.652s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[98.648s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[101.910s] -- Looking for pthread.h
+[103.363s] -- Looking for pthread.h - found
+[103.372s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[104.931s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[104.935s] -- Found Threads: TRUE  
+[110.370s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[113.036s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[134.754s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[170.116s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[183.471s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[184.983s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[186.258s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[188.290s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[188.293s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[188.294s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[188.295s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[189.214s] -- Found PythonExtra: .so  
+[200.907s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[212.485s] -- Added test 'lint_cmake' to check CMake code style
+[213.031s] -- Added test 'xmllint' to check XML markup files
+[214.119s] -- Configuring done
+[217.700s] -- Generating done
+[218.751s] -- Build files have been written to: /mnt/e/practice_ros2/test1/build/chapt4_interfaces
+[218.763s] Invoked command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake /mnt/e/practice_ros2/test1/src/chapt4_interfaces -DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/test1/install/chapt4_interfaces
+[218.773s] Invoking command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/chapt4_interfaces -- -j24 -l24
+[219.564s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[219.772s] [  5%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[219.805s] [  7%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[219.935s] [  7%] Built target ament_cmake_python_copy_chapt4_interfaces
+[223.530s] [  7%] Built target chapt4_interfaces__rs
+[223.614s] [  7%] Built target chapt4_interfaces__cpp
+[223.799s] [ 15%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[223.802s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[223.807s] [ 15%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/srv/detail/patrol__functions.c.o[0m
+[223.867s] [ 17%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_c.dir/rosidl_generator_c/chapt4_interfaces/srv/detail/face_detector__functions.c.o[0m
+[223.950s] [ 20%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[224.881s] [ 22%] [32m[1mLinking C shared library libchapt4_interfaces__rosidl_generator_c.so[0m
+[226.074s] [ 22%] Built target chapt4_interfaces__rosidl_generator_c
+[226.385s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[226.395s] [ 27%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[226.524s] [ 30%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[227.067s] running egg_info
+[227.068s] creating chapt4_interfaces.egg-info
+[227.070s] writing chapt4_interfaces.egg-info/PKG-INFO
+[227.075s] writing dependency_links to chapt4_interfaces.egg-info/dependency_links.txt
+[227.082s] writing top-level names to chapt4_interfaces.egg-info/top_level.txt
+[227.090s] writing manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'
+[227.117s] reading manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'
+[227.141s] writing manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'
+[227.370s] [ 30%] Built target ament_cmake_python_build_chapt4_interfaces_egg
+[229.216s] [ 32%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chapt4_interfaces/srv/face_detector__type_support.cpp.o[0m
+[229.272s] [ 35%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/chapt4_interfaces/srv/patrol__type_support.cpp.o[0m
+[229.305s] [ 37%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chapt4_interfaces/srv/detail/face_detector__type_support.cpp.o[0m
+[229.331s] [ 40%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/chapt4_interfaces/srv/detail/patrol__type_support.cpp.o[0m
+[229.355s] [ 42%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chapt4_interfaces/srv/detail/dds_fastrtps/face_detector__type_support.cpp.o[0m
+[229.395s] [ 45%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/chapt4_interfaces/srv/detail/dds_fastrtps/patrol__type_support.cpp.o[0m
+[230.545s] [ 47%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_cpp.so[0m
+[231.269s] [ 50%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[231.757s] [ 52%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[231.922s] [ 52%] Built target chapt4_interfaces__rosidl_typesupport_cpp
+[232.338s] [ 57%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chapt4_interfaces/srv/detail/face_detector__type_support.c.o[0m
+[232.350s] [ 57%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chapt4_interfaces/srv/patrol__type_support.cpp.o[0m
+[232.403s] [ 60%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/chapt4_interfaces/srv/face_detector__type_support.cpp.o[0m
+[232.449s] [ 62%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/chapt4_interfaces/srv/detail/patrol__type_support.c.o[0m
+[232.927s] [ 62%] Built target chapt4_interfaces__rosidl_typesupport_introspection_cpp
+[233.029s] [ 65%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chapt4_interfaces/srv/detail/face_detector__type_support_c.cpp.o[0m
+[233.062s] [ 67%] [32mBuilding CXX object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/chapt4_interfaces/srv/detail/patrol__type_support_c.cpp.o[0m
+[233.198s] [ 70%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_c.so[0m
+[233.286s] [ 70%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_cpp
+[233.571s] [ 72%] [32m[1mLinking C shared library libchapt4_interfaces__rosidl_typesupport_introspection_c.so[0m
+[234.165s] [ 72%] Built target chapt4_interfaces__rosidl_typesupport_c
+[234.535s] [ 75%] [32m[1mLinking CXX shared library libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[234.580s] [ 75%] Built target chapt4_interfaces__rosidl_typesupport_introspection_c
+[235.299s] [ 75%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_c
+[235.827s] [ 75%] Built target chapt4_interfaces
+[236.465s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[242.145s] [ 77%] Built target chapt4_interfaces__py
+[242.507s] [ 80%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chapt4_interfaces/srv/_face_detector_s.c.o[0m
+[242.521s] [ 82%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_generator_py.dir/rosidl_generator_py/chapt4_interfaces/srv/_patrol_s.c.o[0m
+[243.100s] [ 85%] [32m[1mLinking C shared library rosidl_generator_py/chapt4_interfaces/libchapt4_interfaces__rosidl_generator_py.so[0m
+[243.720s] [ 85%] Built target chapt4_interfaces__rosidl_generator_py
+[243.954s] [ 87%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[243.991s] [ 90%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[244.011s] [ 92%] [32mBuilding C object CMakeFiles/chapt4_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[244.708s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[244.730s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[244.765s] [100%] [32m[1mLinking C shared library rosidl_generator_py/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[245.482s] [100%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[245.511s] [100%] Built target chapt4_interfaces__rosidl_typesupport_c__pyext
+[245.812s] [100%] Built target chapt4_interfaces__rosidl_typesupport_introspection_c__pyext
+[246.255s] Invoked command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/chapt4_interfaces -- -j24 -l24
+[246.398s] Invoking command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/test1/build/chapt4_interfaces
+[246.529s] -- Install configuration: ""
+[246.556s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/ament_index/resource_index/rosidl_interfaces/chapt4_interfaces
+[246.621s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[246.648s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[246.681s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_c__visibility_control.h
+[246.745s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[246.768s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[246.808s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__functions.c
+[246.902s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__functions.h
+[247.023s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__struct.h
+[247.103s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.h
+[247.186s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__functions.c
+[247.270s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__functions.h
+[247.377s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.h
+[247.466s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.h
+[247.549s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/face_detector.h
+[247.623s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.h
+[247.693s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.sh
+[247.740s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.dsv
+[247.790s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_c.so
+[247.855s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_c.so" to ""
+[247.865s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[247.891s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[247.917s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[247.984s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[248.005s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[248.034s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_fastrtps_c.h
+[248.104s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_c.h
+[248.170s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so
+[248.243s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[248.268s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[248.297s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[248.322s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[248.381s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[248.400s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[248.428s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__builder.hpp
+[248.503s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__struct.hpp
+[248.579s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__traits.hpp
+[248.654s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.hpp
+[248.747s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__builder.hpp
+[248.822s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.hpp
+[248.894s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__traits.hpp
+[248.968s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.hpp
+[249.048s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/face_detector.hpp
+[249.110s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.hpp
+[249.182s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[249.216s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[249.274s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[249.366s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[249.386s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[249.416s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/dds_fastrtps
+[249.466s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_fastrtps_cpp.hpp
+[249.606s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_cpp.hpp
+[249.705s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[249.788s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[249.796s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[249.813s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg
+[249.840s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[249.903s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[249.923s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[249.955s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_introspection_c.h
+[250.041s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.c
+[250.122s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_c.h
+[250.194s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.c
+[250.314s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_c.so
+[250.414s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[250.425s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_c.so
+[250.498s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_c.so" to ""
+[250.506s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces
+[250.521s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv
+[250.543s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail
+[250.568s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_introspection_cpp.hpp
+[250.682s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.cpp
+[250.796s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_cpp.hpp
+[250.870s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.cpp
+[250.938s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so
+[251.042s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[251.055s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_cpp.so
+[251.130s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_cpp.so" to ""
+[251.154s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.sh
+[251.206s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.dsv
+[251.255s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info
+[251.294s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[251.375s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[251.458s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[251.540s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[251.638s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces
+[251.667s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[251.748s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[251.818s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[251.888s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/libchapt4_interfaces__rosidl_generator_py.so
+[251.961s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv
+[252.025s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_face_detector.py
+[252.216s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_face_detector_s.c
+[252.328s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_patrol.py
+[252.409s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_patrol_s.c
+[252.496s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/__init__.py
+[252.568s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_c.c
+[252.631s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[252.697s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[252.793s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/__init__.py
+[256.304s] Listing '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces'...
+[256.305s] Compiling '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/__init__.py'...
+[256.305s] Listing '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv'...
+[256.306s] Compiling '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/__init__.py'...
+[256.306s] Compiling '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_face_detector.py'...
+[256.307s] Compiling '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_patrol.py'...
+[256.354s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[256.532s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[256.589s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[256.712s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[256.774s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[256.917s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[256.932s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_py.so
+[257.013s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_py.so" to ""
+[257.064s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/ament_index/resource_index/rust_packages/chapt4_interfaces
+[257.131s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/rust
+[257.153s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/rust/build.rs
+[257.209s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/rust/Cargo.toml
+[257.260s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src
+[257.292s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/lib.rs
+[257.348s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv
+[257.385s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv/rmw.rs
+[257.465s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/rust/src/srv.rs
+[257.560s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector.idl
+[257.622s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.idl
+[257.682s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector.srv
+[257.743s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector_Request.msg
+[257.810s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector_Response.msg
+[257.877s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.srv
+[257.933s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol_Request.msg
+[257.998s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol_Response.msg
+[258.072s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/ament_index/resource_index/package_run_dependencies/chapt4_interfaces
+[258.157s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/ament_index/resource_index/parent_prefix_path/chapt4_interfaces
+[258.227s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.sh
+[258.286s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.dsv
+[258.334s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.sh
+[258.388s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.dsv
+[258.445s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.bash
+[258.502s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.sh
+[258.549s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.zsh
+[258.596s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.dsv
+[258.674s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv
+[258.816s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/ament_index/resource_index/packages/chapt4_interfaces
+[258.893s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport.cmake
+[258.966s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport-noconfig.cmake
+[259.049s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[259.122s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[259.192s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cppExport.cmake
+[259.261s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[259.334s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[259.405s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[259.480s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[259.559s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport.cmake
+[259.648s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[259.747s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[259.855s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[259.935s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport.cmake
+[260.035s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[260.130s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport.cmake
+[260.236s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[260.322s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake-extras.cmake
+[260.375s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[260.427s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[260.483s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[260.532s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[260.584s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[260.636s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[260.696s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig.cmake
+[260.776s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig-version.cmake
+[260.868s] -- Installing: /mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.xml
+[260.923s] Invoked command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/test1/build/chapt4_interfaces

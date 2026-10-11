@@ -1,0 +1,224 @@
+[0.000000] (-) TimerEvent: {}
+[0.000483] (py_pubsub) JobQueued: {'identifier': 'py_pubsub', 'dependencies': OrderedDict()}
+[0.000841] (py_pubsub) JobStarted: {'identifier': 'py_pubsub'}
+[0.098752] (-) TimerEvent: {}
+[0.199303] (-) TimerEvent: {}
+[0.299809] (-) TimerEvent: {}
+[0.401345] (-) TimerEvent: {}
+[0.502065] (-) TimerEvent: {}
+[0.603903] (-) TimerEvent: {}
+[0.704376] (-) TimerEvent: {}
+[0.804847] (-) TimerEvent: {}
+[0.905681] (-) TimerEvent: {}
+[1.006215] (-) TimerEvent: {}
+[1.106696] (-) TimerEvent: {}
+[1.207543] (-) TimerEvent: {}
+[1.308062] (-) TimerEvent: {}
+[1.408526] (-) TimerEvent: {}
+[1.509081] (-) TimerEvent: {}
+[1.609692] (-) TimerEvent: {}
+[1.710275] (-) TimerEvent: {}
+[1.810807] (-) TimerEvent: {}
+[1.911476] (-) TimerEvent: {}
+[2.013041] (-) TimerEvent: {}
+[2.113552] (-) TimerEvent: {}
+[2.214089] (-) TimerEvent: {}
+[2.314659] (-) TimerEvent: {}
+[2.415132] (-) TimerEvent: {}
+[2.515634] (-) TimerEvent: {}
+[2.616162] (-) TimerEvent: {}
+[2.716718] (-) TimerEvent: {}
+[2.817211] (-) TimerEvent: {}
+[2.917772] (-) TimerEvent: {}
+[3.020601] (-) TimerEvent: {}
+[3.121112] (-) TimerEvent: {}
+[3.221597] (-) TimerEvent: {}
+[3.322080] (-) TimerEvent: {}
+[3.422736] (-) TimerEvent: {}
+[3.523418] (-) TimerEvent: {}
+[3.624448] (-) TimerEvent: {}
+[3.724966] (-) TimerEvent: {}
+[3.825429] (-) TimerEvent: {}
+[3.925994] (-) TimerEvent: {}
+[4.026544] (-) TimerEvent: {}
+[4.127025] (-) TimerEvent: {}
+[4.227495] (-) TimerEvent: {}
+[4.328035] (-) TimerEvent: {}
+[4.428499] (-) TimerEvent: {}
+[4.529010] (-) TimerEvent: {}
+[4.630189] (-) TimerEvent: {}
+[4.730664] (-) TimerEvent: {}
+[4.831141] (-) TimerEvent: {}
+[4.931817] (-) TimerEvent: {}
+[5.032569] (-) TimerEvent: {}
+[5.133045] (-) TimerEvent: {}
+[5.233509] (-) TimerEvent: {}
+[5.334050] (-) TimerEvent: {}
+[5.434506] (-) TimerEvent: {}
+[5.535039] (-) TimerEvent: {}
+[5.642053] (-) TimerEvent: {}
+[5.748903] (-) TimerEvent: {}
+[5.849448] (-) TimerEvent: {}
+[5.949957] (-) TimerEvent: {}
+[6.050450] (-) TimerEvent: {}
+[6.150986] (-) TimerEvent: {}
+[6.251538] (-) TimerEvent: {}
+[6.351979] (-) TimerEvent: {}
+[6.452459] (-) TimerEvent: {}
+[6.552942] (-) TimerEvent: {}
+[6.653516] (-) TimerEvent: {}
+[6.754267] (-) TimerEvent: {}
+[6.854787] (-) TimerEvent: {}
+[6.955245] (-) TimerEvent: {}
+[7.055712] (-) TimerEvent: {}
+[7.156324] (-) TimerEvent: {}
+[7.256904] (-) TimerEvent: {}
+[7.357573] (-) TimerEvent: {}
+[7.458105] (-) TimerEvent: {}
+[7.558661] (-) TimerEvent: {}
+[7.659160] (-) TimerEvent: {}
+[7.759667] (-) TimerEvent: {}
+[7.860207] (-) TimerEvent: {}
+[7.960766] (-) TimerEvent: {}
+[8.061301] (-) TimerEvent: {}
+[8.161990] (-) TimerEvent: {}
+[8.262483] (-) TimerEvent: {}
+[8.362964] (-) TimerEvent: {}
+[8.463426] (-) TimerEvent: {}
+[8.564234] (-) TimerEvent: {}
+[8.664796] (-) TimerEvent: {}
+[8.765279] (-) TimerEvent: {}
+[8.865802] (-) TimerEvent: {}
+[8.966232] (-) TimerEvent: {}
+[9.066964] (-) TimerEvent: {}
+[9.167501] (-) TimerEvent: {}
+[9.268088] (-) TimerEvent: {}
+[9.368567] (-) TimerEvent: {}
+[9.469382] (-) TimerEvent: {}
+[9.569884] (-) TimerEvent: {}
+[9.672924] (-) TimerEvent: {}
+[9.773381] (-) TimerEvent: {}
+[9.873836] (-) TimerEvent: {}
+[9.974444] (-) TimerEvent: {}
+[10.074940] (-) TimerEvent: {}
+[10.175575] (-) TimerEvent: {}
+[10.276266] (-) TimerEvent: {}
+[10.376698] (-) TimerEvent: {}
+[10.477529] (-) TimerEvent: {}
+[10.578015] (-) TimerEvent: {}
+[10.678597] (-) TimerEvent: {}
+[10.779111] (-) TimerEvent: {}
+[10.879631] (-) TimerEvent: {}
+[10.980182] (-) TimerEvent: {}
+[11.080780] (-) TimerEvent: {}
+[11.181259] (-) TimerEvent: {}
+[11.281730] (-) TimerEvent: {}
+[11.382210] (-) TimerEvent: {}
+[11.482673] (-) TimerEvent: {}
+[11.583173] (-) TimerEvent: {}
+[11.683810] (-) TimerEvent: {}
+[11.784335] (-) TimerEvent: {}
+[11.884853] (-) TimerEvent: {}
+[11.985524] (-) TimerEvent: {}
+[12.087278] (-) TimerEvent: {}
+[12.187764] (-) TimerEvent: {}
+[12.288981] (-) TimerEvent: {}
+[12.304350] (py_pubsub) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/py_pubsub', 'build', '--build-base', '/mnt/e/practice_ros2/day4_test/build/py_pubsub/build', 'install', '--record', '/mnt/e/practice_ros2/day4_test/build/py_pubsub/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/mnt/e/practice_ros2/day4_test/src/py_pubsub', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yelle', 'GIT_ASKPASS': '/home/yelle/.vscode-server/bin/04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/yelle', 'OLDPWD': '/mnt/e/practice_ros2/day4_test/src/py_pubsub', 'TERM_PROGRAM_VERSION': '1.139.1', 'VSCODE_IPC_HOOK_CLI': '/mnt/wslg/runtime-dir/vscode-ipc-b1a26a64-e7ac-4388-96fc-1d6992d38adf.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/yelle/.vscode-server/bin/04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/yelle/.vscode-server/bin/04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/e/practice_ros2/day4_test/install:/mnt/e/ROS2/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'yelle', 'NAME': 'localhost', 'WSL_INTEROP': '/run/WSL/8113_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/04c0d99f4fb0d8afe6ce4f0c58e31e183ac3e4b1/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/mnt/wslg/runtime-dir', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f2707a4be7a47015.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88/ms-python.python/pythonrc.py', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/mnt/wslg/runtime-dir/vscode-git-a62b703a53.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/mnt/e/practice_ros2/day4_test/build/py_pubsub', 'COPILOT_DEBUG_NONCE': '16bded7a2933491874b4262f2c4d1054', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/e/practice_ros2/day4_test/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages:/mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}, 'shell': False}
+[12.389234] (-) TimerEvent: {}
+[12.489857] (-) TimerEvent: {}
+[12.590491] (-) TimerEvent: {}
+[12.690936] (-) TimerEvent: {}
+[12.791507] (-) TimerEvent: {}
+[12.892028] (-) TimerEvent: {}
+[12.992602] (-) TimerEvent: {}
+[13.093095] (-) TimerEvent: {}
+[13.193680] (-) TimerEvent: {}
+[13.294284] (-) TimerEvent: {}
+[13.394851] (-) TimerEvent: {}
+[13.495381] (-) TimerEvent: {}
+[13.595841] (-) TimerEvent: {}
+[13.696406] (-) TimerEvent: {}
+[13.796876] (-) TimerEvent: {}
+[13.897341] (-) TimerEvent: {}
+[13.997817] (-) TimerEvent: {}
+[14.098317] (-) TimerEvent: {}
+[14.198965] (-) TimerEvent: {}
+[14.299539] (-) TimerEvent: {}
+[14.400252] (-) TimerEvent: {}
+[14.500785] (-) TimerEvent: {}
+[14.601333] (-) TimerEvent: {}
+[14.701941] (-) TimerEvent: {}
+[14.802858] (-) TimerEvent: {}
+[14.903370] (-) TimerEvent: {}
+[15.003898] (-) TimerEvent: {}
+[15.104450] (-) TimerEvent: {}
+[15.205014] (-) TimerEvent: {}
+[15.305609] (-) TimerEvent: {}
+[15.406411] (-) TimerEvent: {}
+[15.506941] (-) TimerEvent: {}
+[15.607417] (-) TimerEvent: {}
+[15.707837] (-) TimerEvent: {}
+[15.808327] (-) TimerEvent: {}
+[15.908836] (-) TimerEvent: {}
+[16.009366] (-) TimerEvent: {}
+[16.110108] (-) TimerEvent: {}
+[16.210826] (-) TimerEvent: {}
+[16.311493] (-) TimerEvent: {}
+[16.412121] (-) TimerEvent: {}
+[16.512531] (-) TimerEvent: {}
+[16.612971] (-) TimerEvent: {}
+[16.713568] (-) TimerEvent: {}
+[16.814059] (-) TimerEvent: {}
+[16.914557] (-) TimerEvent: {}
+[17.015080] (-) TimerEvent: {}
+[17.115616] (-) TimerEvent: {}
+[17.216073] (-) TimerEvent: {}
+[17.310873] (py_pubsub) StdoutLine: {'line': b'running egg_info\n'}
+[17.316168] (-) TimerEvent: {}
+[17.316848] (py_pubsub) StdoutLine: {'line': b'writing ../../build/py_pubsub/py_pubsub.egg-info/PKG-INFO\n'}
+[17.328115] (py_pubsub) StdoutLine: {'line': b'writing dependency_links to ../../build/py_pubsub/py_pubsub.egg-info/dependency_links.txt\n'}
+[17.335143] (py_pubsub) StdoutLine: {'line': b'writing entry points to ../../build/py_pubsub/py_pubsub.egg-info/entry_points.txt\n'}
+[17.339525] (py_pubsub) StdoutLine: {'line': b'writing requirements to ../../build/py_pubsub/py_pubsub.egg-info/requires.txt\n'}
+[17.342435] (py_pubsub) StdoutLine: {'line': b'writing top-level names to ../../build/py_pubsub/py_pubsub.egg-info/top_level.txt\n'}
+[17.378636] (py_pubsub) StdoutLine: {'line': b"reading manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'\n"}
+[17.416281] (-) TimerEvent: {}
+[17.417428] (py_pubsub) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[17.451977] (py_pubsub) StdoutLine: {'line': b"writing manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'\n"}
+[17.459719] (py_pubsub) StdoutLine: {'line': b'running build\n'}
+[17.461935] (py_pubsub) StdoutLine: {'line': b'running build_py\n'}
+[17.511286] (py_pubsub) StdoutLine: {'line': b'copying py_pubsub/sub_node.py -> /mnt/e/practice_ros2/day4_test/build/py_pubsub/build/lib/py_pubsub\n'}
+[17.516392] (-) TimerEvent: {}
+[17.575661] (py_pubsub) StdoutLine: {'line': b'running install\n'}
+[17.578253] (py_pubsub) StdoutLine: {'line': b'running install_lib\n'}
+[17.616537] (-) TimerEvent: {}
+[17.685881] (py_pubsub) StdoutLine: {'line': b'copying /mnt/e/practice_ros2/day4_test/build/py_pubsub/build/lib/py_pubsub/sub_node.py -> /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages/py_pubsub\n'}
+[17.716698] (-) TimerEvent: {}
+[17.817645] (-) TimerEvent: {}
+[17.894623] (py_pubsub) StdoutLine: {'line': b'byte-compiling /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/sub_node.py to sub_node.cpython-310.pyc\n'}
+[17.917776] (-) TimerEvent: {}
+[18.014874] (py_pubsub) StdoutLine: {'line': b'running install_data\n'}
+[18.018023] (-) TimerEvent: {}
+[18.068229] (py_pubsub) StdoutLine: {'line': b'running install_egg_info\n'}
+[18.118219] (-) TimerEvent: {}
+[18.169657] (py_pubsub) StdoutLine: {'line': b"removing '/mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[18.218366] (-) TimerEvent: {}
+[18.276272] (py_pubsub) StdoutLine: {'line': b'Copying ../../build/py_pubsub/py_pubsub.egg-info to /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info\n'}
+[18.318470] (-) TimerEvent: {}
+[18.418983] (-) TimerEvent: {}
+[18.513743] (py_pubsub) StdoutLine: {'line': b'running install_scripts\n'}
+[18.519079] (-) TimerEvent: {}
+[18.619529] (-) TimerEvent: {}
+[18.719976] (-) TimerEvent: {}
+[18.820455] (-) TimerEvent: {}
+[18.908122] (py_pubsub) StdoutLine: {'line': b'Installing py_pub script to /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/py_pubsub\n'}
+[18.917390] (py_pubsub) StdoutLine: {'line': b'Installing py_sub script to /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/py_pubsub\n'}
+[18.920548] (-) TimerEvent: {}
+[18.929311] (py_pubsub) StdoutLine: {'line': b"writing list of installed files to '/mnt/e/practice_ros2/day4_test/build/py_pubsub/install.log'\n"}
+[18.982746] (py_pubsub) CommandEnded: {'returncode': 0}
+[19.020655] (-) TimerEvent: {}
+[19.121167] (-) TimerEvent: {}
+[19.221684] (-) TimerEvent: {}
+[19.322250] (-) TimerEvent: {}
+[19.415934] (py_pubsub) JobEnded: {'identifier': 'py_pubsub', 'rc': 0}
+[19.426293] (-) TimerEvent: {}
+[19.426719] (-) EventReactorShutdown: {}

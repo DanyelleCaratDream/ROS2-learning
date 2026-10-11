@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target turtle_round[0m
+[ 50%] Built target turtle_circle
+[ 75%] [32mBuilding CXX object CMakeFiles/turtle_round.dir/src/turtle_round.cpp.o[0m
+[100%] [32m[1mLinking CXX executable turtle_round[0m
+[100%] Built target turtle_round
+-- Install configuration: ""
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_circle
+-- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_round
+-- Set runtime path of "/mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_round" to ""
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh
+-- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh
+-- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh
+-- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv
+-- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/package.dsv
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake
+-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/package.xml

@@ -1,0 +1,56 @@
+[1.382s] Invoking command in '/mnt/e/practice_ros2/tf/build/cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24
+[1.933s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[8.157s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[8.622s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[8.625s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[8.637s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[8.720s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.809s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.045s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[9.120s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[9.211s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[9.293s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[9.417s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[9.424s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[9.426s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[9.435s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[12.761s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[12.762s] -- Configured cppcheck include dirs: 
+[12.763s] -- Configured cppcheck exclude dirs and/or files: 
+[12.873s] -- Added test 'lint_cmake' to check CMake code style
+[13.242s] -- Added test 'uncrustify' to check C / C++ code style
+[13.243s] -- Configured uncrustify additional arguments: 
+[13.279s] -- Added test 'xmllint' to check XML markup files
+[13.358s] -- Configuring done
+[14.176s] -- Generating done
+[14.741s] -- Build files have been written to: /mnt/e/practice_ros2/tf/build/cpp_pkg
+[15.023s] [35m[1mConsolidate compiler generated dependencies of target static[0m
+[15.090s] [35m[1mConsolidate compiler generated dependencies of target dynamic[0m
+[15.300s] [ 16%] [32mBuilding CXX object CMakeFiles/echo.dir/src/echo.cpp.o[0m
+[16.276s] [ 50%] Built target static
+[16.341s] [ 83%] Built target dynamic
+[18.377s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:14:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::make_shared[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+[18.378s]    14 |     std::[01;31m[Kmake_shared<tf2_ros::Buffer>[m[K buffer_;
+[18.379s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[18.386s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:[m[K In constructor ‘[01m[KListen::Listen(const string&)[m[K’:
+[18.387s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:21:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kbuffer_[m[K’ was not declared in this scope
+[18.388s]    21 |         [01;31m[Kbuffer_[m[K=std::make_shared<tf2_ros::Buffer>(this->get_clock());
+[18.390s]       |         [01;31m[K^~~~~~~[m[K
+[18.393s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:22:65:[m[K [01;31m[Kerror: [m[K‘[01m[Kbuffer[m[K’ was not declared in this scope; did you mean ‘[01m[Ksetbuffer[m[K’?
+[18.394s]    22 |         listener_=std::make_shared<tf2_ros::TransformListener>(*[01;31m[Kbuffer[m[K,this);
+[18.396s]       |                                                                 [01;31m[K^~~~~~[m[K
+[18.396s]       |                                                                 [32m[Ksetbuffer[m[K
+[18.397s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:23:53:[m[K [01;31m[Kerror: [m[K‘[01m[KDynamic[m[K’ has not been declared
+[18.398s]    23 |         timer_=this->create_wall_timer(1000ms,bind(&[01;31m[KDynamic[m[K::get_transform,this));
+[18.399s]       |                                                     [01;31m[K^~~~~~~[m[K
+[18.399s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:[m[K In member function ‘[01m[Kvoid Listen::get_transform()[m[K’:
+[18.400s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:29:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kbuffer_[m[K’ was not declared in this scope
+[18.401s]    29 |             const auto transform=[01;31m[Kbuffer_[m[K->lookupTransform("base_link","target_point",this->get_clock()->now(),rclcpp::Duration::from_second(1.0f));
+[18.401s]       |                                  [01;31m[K^~~~~~~[m[K
+[18.402s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:29:129:[m[K [01;31m[Kerror: [m[K‘[01m[Kfrom_second[m[K’ is not a member of ‘[01m[Krclcpp::Duration[m[K’
+[18.403s]    29 |             const auto transform=buffer_->lookupTransform("base_link","target_point",this->get_clock()->now(),rclcpp::Duration::[01;31m[Kfrom_second[m[K(1.0f));
+[18.404s]       |                                                                                                                                 [01;31m[K^~~~~~~~~~~[m[K
+[18.898s] gmake[2]: *** [CMakeFiles/echo.dir/build.make:76: CMakeFiles/echo.dir/src/echo.cpp.o] Error 1
+[18.901s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/echo.dir/all] Error 2
+[18.902s] gmake: *** [Makefile:146: all] Error 2
+[18.904s] Invoked command in '/mnt/e/practice_ros2/tf/build/cpp_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24

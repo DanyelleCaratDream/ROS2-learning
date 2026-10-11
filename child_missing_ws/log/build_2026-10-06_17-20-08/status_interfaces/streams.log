@@ -1,0 +1,165 @@
+[1.325s] Invoking command in '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/child_missing_ws/build/status_interfaces -- -j24 -l24
+[2.541s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_generator_c[0m
+[2.581s] [  3%] Built target status_interfaces__cpp
+[2.619s] [  6%] Built target status_interfaces__rs
+[2.837s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_cpp[0m
+[2.892s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_cpp[0m
+[3.183s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[3.589s] [ 15%] Built target status_interfaces__rosidl_generator_c
+[3.848s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_c[0m
+[3.859s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_c[0m
+[3.861s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_c[0m
+[3.929s] [ 25%] Built target status_interfaces__rosidl_typesupport_cpp
+[3.954s] [ 25%] Built target ament_cmake_python_copy_status_interfaces
+[4.009s] [ 34%] Built target status_interfaces__rosidl_typesupport_introspection_cpp
+[4.308s] [ 43%] Built target status_interfaces__rosidl_typesupport_c
+[4.369s] [ 53%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.479s] [ 62%] Built target status_interfaces__rosidl_typesupport_introspection_c
+[4.836s] [ 71%] Built target status_interfaces__rosidl_typesupport_fastrtps_c
+[5.138s] [ 71%] Built target status_interfaces
+[5.443s] [ 75%] Built target status_interfaces__py
+[5.607s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_generator_py[0m
+[6.024s] [ 81%] Built target status_interfaces__rosidl_generator_py
+[6.146s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[6.149s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_c__pyext[0m
+[6.241s] [35m[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[6.774s] [ 87%] Built target status_interfaces__rosidl_typesupport_c__pyext
+[6.786s] [ 93%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext
+[6.913s] [100%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[10.307s] running egg_info
+[10.309s] writing status_interfaces.egg-info/PKG-INFO
+[10.313s] writing dependency_links to status_interfaces.egg-info/dependency_links.txt
+[10.318s] writing top-level names to status_interfaces.egg-info/top_level.txt
+[10.347s] reading manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[10.374s] writing manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[10.576s] [100%] Built target ament_cmake_python_build_status_interfaces_egg
+[10.793s] Invoked command in '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/child_missing_ws/build/status_interfaces -- -j24 -l24
+[10.923s] Invoking command in '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/child_missing_ws/build/status_interfaces
+[11.049s] -- Install configuration: ""
+[11.087s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces
+[11.102s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[11.123s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[11.168s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[11.239s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c
+[11.284s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h
+[11.308s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h
+[11.335s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h
+[11.356s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h
+[11.375s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h
+[11.388s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/library_path.sh
+[11.409s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/library_path.dsv
+[11.450s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so
+[11.488s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[11.506s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[11.529s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[11.559s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h
+[11.578s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[11.617s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so
+[11.666s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[11.685s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[11.707s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[11.748s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp
+[11.774s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp
+[11.795s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp
+[11.816s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp
+[11.838s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[11.856s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp
+[11.868s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[11.887s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[11.908s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[11.935s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps
+[11.965s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp
+[11.985s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[12.028s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[12.069s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[12.087s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[12.108s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[12.141s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h
+[12.164s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c
+[12.184s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[12.221s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so
+[12.292s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so
+[12.329s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[12.349s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[12.373s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[12.407s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp
+[12.433s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp
+[12.470s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so
+[12.535s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so
+[12.576s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh
+[12.605s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv
+[12.619s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info
+[12.651s] -- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[12.728s] -- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[12.808s] -- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[12.890s] -- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[12.992s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces
+[13.017s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so
+[13.045s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg
+[13.080s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py
+[13.102s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c
+[13.122s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py
+[13.151s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[13.171s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[13.191s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[13.210s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c
+[13.230s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[13.249s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[13.267s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py
+[15.736s] Listing '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...
+[15.737s] Listing '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...
+[15.812s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[15.918s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[16.021s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[16.107s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so
+[16.173s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/rust_packages/status_interfaces
+[16.186s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust
+[16.206s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/build.rs
+[16.223s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/Cargo.toml
+[16.239s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src
+[16.269s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src/lib.rs
+[16.287s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src/msg
+[16.317s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src/msg/rmw.rs
+[16.338s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src/msg.rs
+[16.365s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl
+[16.386s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg
+[16.417s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces
+[16.452s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces
+[16.469s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh
+[16.488s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv
+[16.501s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/path.sh
+[16.519s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/path.dsv
+[16.535s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/local_setup.bash
+[16.552s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/local_setup.sh
+[16.567s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/local_setup.zsh
+[16.582s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/local_setup.dsv
+[16.597s] -- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/package.dsv
+[16.892s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces
+[16.937s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake
+[16.965s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake
+[17.007s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[17.034s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[17.076s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake
+[17.117s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[17.141s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[17.182s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[17.217s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[17.261s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake
+[17.287s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[17.326s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[17.355s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[17.391s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake
+[17.428s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[17.509s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake
+[17.533s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[17.550s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake
+[17.568s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[17.586s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[17.604s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[17.620s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[17.637s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[17.659s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[17.679s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake
+[17.695s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake
+[17.715s] -- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/package.xml
+[17.743s] Invoked command in '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/child_missing_ws/build/status_interfaces

@@ -1,0 +1,211 @@
+[0.000000] (-) TimerEvent: {}
+[0.000994] (-) JobUnselected: {'identifier': 'demo_cpp_pkg'}
+[0.001279] (demo_py_pkg) JobQueued: {'identifier': 'demo_py_pkg', 'dependencies': OrderedDict()}
+[0.001425] (demo_py_pkg) JobStarted: {'identifier': 'demo_py_pkg'}
+[0.098743] (-) TimerEvent: {}
+[0.199269] (-) TimerEvent: {}
+[0.299804] (-) TimerEvent: {}
+[0.400380] (-) TimerEvent: {}
+[0.500868] (-) TimerEvent: {}
+[0.601298] (-) TimerEvent: {}
+[0.701899] (-) TimerEvent: {}
+[0.802514] (-) TimerEvent: {}
+[0.902958] (-) TimerEvent: {}
+[1.003475] (-) TimerEvent: {}
+[1.104054] (-) TimerEvent: {}
+[1.204558] (-) TimerEvent: {}
+[1.305262] (-) TimerEvent: {}
+[1.405936] (-) TimerEvent: {}
+[1.506524] (-) TimerEvent: {}
+[1.607041] (-) TimerEvent: {}
+[1.708034] (-) TimerEvent: {}
+[1.808595] (-) TimerEvent: {}
+[1.909128] (-) TimerEvent: {}
+[2.009629] (-) TimerEvent: {}
+[2.110114] (-) TimerEvent: {}
+[2.210580] (-) TimerEvent: {}
+[2.311107] (-) TimerEvent: {}
+[2.411994] (-) TimerEvent: {}
+[2.512609] (-) TimerEvent: {}
+[2.613131] (-) TimerEvent: {}
+[2.713588] (-) TimerEvent: {}
+[2.814024] (-) TimerEvent: {}
+[2.914559] (-) TimerEvent: {}
+[3.015123] (-) TimerEvent: {}
+[3.115676] (-) TimerEvent: {}
+[3.216108] (-) TimerEvent: {}
+[3.316587] (-) TimerEvent: {}
+[3.417395] (-) TimerEvent: {}
+[3.517890] (-) TimerEvent: {}
+[3.618480] (-) TimerEvent: {}
+[3.718928] (-) TimerEvent: {}
+[3.819421] (-) TimerEvent: {}
+[3.920082] (-) TimerEvent: {}
+[4.020550] (-) TimerEvent: {}
+[4.121013] (-) TimerEvent: {}
+[4.221744] (-) TimerEvent: {}
+[4.322302] (-) TimerEvent: {}
+[4.423193] (-) TimerEvent: {}
+[4.524053] (-) TimerEvent: {}
+[4.624644] (-) TimerEvent: {}
+[4.725055] (-) TimerEvent: {}
+[4.825653] (-) TimerEvent: {}
+[4.926097] (-) TimerEvent: {}
+[5.026601] (-) TimerEvent: {}
+[5.127034] (-) TimerEvent: {}
+[5.227636] (-) TimerEvent: {}
+[5.328115] (-) TimerEvent: {}
+[5.428634] (-) TimerEvent: {}
+[5.529391] (-) TimerEvent: {}
+[5.629933] (-) TimerEvent: {}
+[5.730420] (-) TimerEvent: {}
+[5.830963] (-) TimerEvent: {}
+[5.931451] (-) TimerEvent: {}
+[6.031944] (-) TimerEvent: {}
+[6.132505] (-) TimerEvent: {}
+[6.233154] (-) TimerEvent: {}
+[6.333614] (-) TimerEvent: {}
+[6.434078] (-) TimerEvent: {}
+[6.534551] (-) TimerEvent: {}
+[6.635067] (-) TimerEvent: {}
+[6.735605] (-) TimerEvent: {}
+[6.836113] (-) TimerEvent: {}
+[6.936585] (-) TimerEvent: {}
+[7.037126] (-) TimerEvent: {}
+[7.137555] (-) TimerEvent: {}
+[7.238022] (-) TimerEvent: {}
+[7.338582] (-) TimerEvent: {}
+[7.439074] (-) TimerEvent: {}
+[7.539595] (-) TimerEvent: {}
+[7.640114] (-) TimerEvent: {}
+[7.740603] (-) TimerEvent: {}
+[7.841064] (-) TimerEvent: {}
+[7.941591] (-) TimerEvent: {}
+[8.042075] (-) TimerEvent: {}
+[8.142574] (-) TimerEvent: {}
+[8.243011] (-) TimerEvent: {}
+[8.343499] (-) TimerEvent: {}
+[8.443963] (-) TimerEvent: {}
+[8.544436] (-) TimerEvent: {}
+[8.644867] (-) TimerEvent: {}
+[8.745330] (-) TimerEvent: {}
+[8.845738] (-) TimerEvent: {}
+[8.946639] (-) TimerEvent: {}
+[9.047102] (-) TimerEvent: {}
+[9.147603] (-) TimerEvent: {}
+[9.248068] (-) TimerEvent: {}
+[9.348576] (-) TimerEvent: {}
+[9.449008] (-) TimerEvent: {}
+[9.549613] (-) TimerEvent: {}
+[9.650523] (-) TimerEvent: {}
+[9.751102] (-) TimerEvent: {}
+[9.851585] (-) TimerEvent: {}
+[9.952018] (-) TimerEvent: {}
+[10.052507] (-) TimerEvent: {}
+[10.153043] (-) TimerEvent: {}
+[10.253520] (-) TimerEvent: {}
+[10.353991] (-) TimerEvent: {}
+[10.454448] (-) TimerEvent: {}
+[10.554874] (-) TimerEvent: {}
+[10.655764] (-) TimerEvent: {}
+[10.756362] (-) TimerEvent: {}
+[10.856802] (-) TimerEvent: {}
+[10.957344] (-) TimerEvent: {}
+[11.057879] (-) TimerEvent: {}
+[11.158451] (-) TimerEvent: {}
+[11.205784] (demo_py_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/demo_py_pkg', 'build', '--build-base', '/mnt/e/test02/day1/build/demo_py_pkg/build', 'install', '--record', '/mnt/e/test02/day1/build/demo_py_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/mnt/e/test02/day1/src/demo_py_pkg', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yelle', 'GIT_ASKPASS': '/home/yelle/.vscode-server/bin/7debcd0e2acdea1c52de81bf9ee1620444407dda/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/yelle', 'OLDPWD': '/mnt/e/test02/day1/install', 'TERM_PROGRAM_VERSION': '1.138.0', 'VSCODE_IPC_HOOK_CLI': '/mnt/wslg/runtime-dir/vscode-ipc-e1327b62-05cf-4664-a562-acdeda1b6345.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/yelle/.vscode-server/bin/7debcd0e2acdea1c52de81bf9ee1620444407dda/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/yelle/.vscode-server/bin/7debcd0e2acdea1c52de81bf9ee1620444407dda/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/e/test02/day1/install:/mnt/e/ROS2/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'yelle', 'NAME': 'localhost', 'WSL_INTEROP': '/run/WSL/16_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/7debcd0e2acdea1c52de81bf9ee1620444407dda/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/mnt/wslg/runtime-dir', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-213febec23f9cf00.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/yelle/.vscode-server/data/User/workspaceStorage/47adf5d84fc22a0c3d1c80920c6722af/ms-python.python/pythonrc.py', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/mnt/wslg/runtime-dir/vscode-git-a00f10b916.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/mnt/e/test02/day1/install/demo_cpp_pkg:/mnt/e/test02/day1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/mnt/e/test02/day1/build/demo_py_pkg', 'COPILOT_DEBUG_NONCE': 'fdc9be871da7ae45ba2c0c554c8e03f2', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/e/test02/day1/build/demo_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/mnt/e/test02/day1/install/demo_cpp_pkg:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}, 'shell': False}
+[11.258561] (-) TimerEvent: {}
+[11.359224] (-) TimerEvent: {}
+[11.459717] (-) TimerEvent: {}
+[11.560583] (-) TimerEvent: {}
+[11.661084] (-) TimerEvent: {}
+[11.761911] (-) TimerEvent: {}
+[11.862584] (-) TimerEvent: {}
+[11.963101] (-) TimerEvent: {}
+[12.063591] (-) TimerEvent: {}
+[12.164025] (-) TimerEvent: {}
+[12.264451] (-) TimerEvent: {}
+[12.364913] (-) TimerEvent: {}
+[12.465391] (-) TimerEvent: {}
+[12.566191] (-) TimerEvent: {}
+[12.666660] (-) TimerEvent: {}
+[12.767342] (-) TimerEvent: {}
+[12.867873] (-) TimerEvent: {}
+[12.968346] (-) TimerEvent: {}
+[13.068857] (-) TimerEvent: {}
+[13.169462] (-) TimerEvent: {}
+[13.270348] (-) TimerEvent: {}
+[13.370828] (-) TimerEvent: {}
+[13.471397] (-) TimerEvent: {}
+[13.571999] (-) TimerEvent: {}
+[13.672607] (-) TimerEvent: {}
+[13.773072] (-) TimerEvent: {}
+[13.873517] (-) TimerEvent: {}
+[13.973995] (-) TimerEvent: {}
+[14.074439] (-) TimerEvent: {}
+[14.174878] (-) TimerEvent: {}
+[14.275343] (-) TimerEvent: {}
+[14.375867] (-) TimerEvent: {}
+[14.476332] (-) TimerEvent: {}
+[14.576852] (-) TimerEvent: {}
+[14.677414] (-) TimerEvent: {}
+[14.777860] (-) TimerEvent: {}
+[14.878681] (-) TimerEvent: {}
+[14.979093] (-) TimerEvent: {}
+[15.079630] (-) TimerEvent: {}
+[15.180098] (-) TimerEvent: {}
+[15.280534] (-) TimerEvent: {}
+[15.381120] (-) TimerEvent: {}
+[15.481716] (-) TimerEvent: {}
+[15.582264] (-) TimerEvent: {}
+[15.682786] (-) TimerEvent: {}
+[15.783323] (-) TimerEvent: {}
+[15.883870] (-) TimerEvent: {}
+[15.984387] (-) TimerEvent: {}
+[16.045613] (demo_py_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[16.050294] (demo_py_pkg) StdoutLine: {'line': b'writing ../../build/demo_py_pkg/demo_py_pkg.egg-info/PKG-INFO\n'}
+[16.055382] (demo_py_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/demo_py_pkg/demo_py_pkg.egg-info/dependency_links.txt\n'}
+[16.062866] (demo_py_pkg) StdoutLine: {'line': b'writing entry points to ../../build/demo_py_pkg/demo_py_pkg.egg-info/entry_points.txt\n'}
+[16.072820] (demo_py_pkg) StdoutLine: {'line': b'writing requirements to ../../build/demo_py_pkg/demo_py_pkg.egg-info/requires.txt\n'}
+[16.081921] (demo_py_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/demo_py_pkg/demo_py_pkg.egg-info/top_level.txt\n'}
+[16.084485] (-) TimerEvent: {}
+[16.123023] (demo_py_pkg) StdoutLine: {'line': b"reading manifest file '../../build/demo_py_pkg/demo_py_pkg.egg-info/SOURCES.txt'\n"}
+[16.158369] (demo_py_pkg) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[16.176669] (demo_py_pkg) StdoutLine: {'line': b"writing manifest file '../../build/demo_py_pkg/demo_py_pkg.egg-info/SOURCES.txt'\n"}
+[16.179221] (demo_py_pkg) StdoutLine: {'line': b'running build\n'}
+[16.180126] (demo_py_pkg) StdoutLine: {'line': b'running build_py\n'}
+[16.184570] (-) TimerEvent: {}
+[16.190431] (demo_py_pkg) StdoutLine: {'line': b'copying demo_py_pkg/enginner.py -> /mnt/e/test02/day1/build/demo_py_pkg/build/lib/demo_py_pkg\n'}
+[16.251677] (demo_py_pkg) StdoutLine: {'line': b'running install\n'}
+[16.253238] (demo_py_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[16.284263] (demo_py_pkg) StdoutLine: {'line': b'copying /mnt/e/test02/day1/build/demo_py_pkg/build/lib/demo_py_pkg/enginner.py -> /mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages/demo_py_pkg\n'}
+[16.285198] (-) TimerEvent: {}
+[16.385625] (-) TimerEvent: {}
+[16.411070] (demo_py_pkg) StdoutLine: {'line': b'byte-compiling /mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages/demo_py_pkg/enginner.py to enginner.cpython-310.pyc\n'}
+[16.477495] (demo_py_pkg) StdoutLine: {'line': b'running install_data\n'}
+[16.485719] (-) TimerEvent: {}
+[16.496686] (demo_py_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[16.537081] (demo_py_pkg) StdoutLine: {'line': b"removing '/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages/demo_py_pkg-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[16.579748] (demo_py_pkg) StdoutLine: {'line': b'Copying ../../build/demo_py_pkg/demo_py_pkg.egg-info to /mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages/demo_py_pkg-0.0.0-py3.10.egg-info\n'}
+[16.585818] (-) TimerEvent: {}
+[16.686354] (-) TimerEvent: {}
+[16.791740] (-) TimerEvent: {}
+[16.892665] (-) TimerEvent: {}
+[16.956573] (demo_py_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[16.992778] (-) TimerEvent: {}
+[17.093684] (-) TimerEvent: {}
+[17.194652] (-) TimerEvent: {}
+[17.295650] (-) TimerEvent: {}
+[17.396269] (-) TimerEvent: {}
+[17.496756] (-) TimerEvent: {}
+[17.511709] (demo_py_pkg) StdoutLine: {'line': b'Installing engineer_node script to /mnt/e/test02/day1/install/demo_py_pkg/lib/demo_py_pkg\n'}
+[17.525140] (demo_py_pkg) StdoutLine: {'line': b'Installing node script to /mnt/e/test02/day1/install/demo_py_pkg/lib/demo_py_pkg\n'}
+[17.534195] (demo_py_pkg) StdoutLine: {'line': b'Installing person_node script to /mnt/e/test02/day1/install/demo_py_pkg/lib/demo_py_pkg\n'}
+[17.542929] (demo_py_pkg) StdoutLine: {'line': b'Installing writer_node script to /mnt/e/test02/day1/install/demo_py_pkg/lib/demo_py_pkg\n'}
+[17.552945] (demo_py_pkg) StdoutLine: {'line': b"writing list of installed files to '/mnt/e/test02/day1/build/demo_py_pkg/install.log'\n"}
+[17.573588] (demo_py_pkg) CommandEnded: {'returncode': 0}
+[17.596856] (-) TimerEvent: {}
+[17.697220] (-) TimerEvent: {}
+[17.797628] (-) TimerEvent: {}
+[17.851200] (demo_py_pkg) JobEnded: {'identifier': 'demo_py_pkg', 'rc': 0}
+[17.857181] (-) EventReactorShutdown: {}

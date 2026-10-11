@@ -1,0 +1,11 @@
+/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_circle.cpp: In constructor ‘TurtleCircleNode::TurtleCircleNode(const string&)’:
+/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_circle.cpp:16:56: error: expected primary-expression before numeric constant
+   16 |         timer_=this->create_wall_timer(chrono_literals 1000ms,bind(&TurtleCircleNode::time_callback,this))
+      |                                                        ^~~~~~
+/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_circle.cpp: In member function ‘void TurtleCircleNode::time_callback()’:
+/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_circle.cpp:24:20: error: ‘using SharedPtr = class std::shared_ptr<rclcpp::Publisher<geometry_msgs::msg::Twist_<std::allocator<void> > > >’ {aka ‘class std::shared_ptr<rclcpp::Publisher<geometry_msgs::msg::Twist_<std::allocator<void> > > >’} has no member named ‘publish’
+   24 |         publisher_.publish(msg);
+      |                    ^~~~~~~
+gmake[2]: *** [CMakeFiles/turtle_circle.dir/build.make:76: CMakeFiles/turtle_circle.dir/src/turtle_circle.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/turtle_circle.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

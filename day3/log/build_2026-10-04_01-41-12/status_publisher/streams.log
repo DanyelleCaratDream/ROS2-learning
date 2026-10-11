@@ -1,0 +1,22 @@
+[16.681s] Invoking command in '/mnt/e/practice_ros2/day4/src/status_publisher': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/status_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages:/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /mnt/e/practice_ros2/day4/build/status_publisher/build install --record /mnt/e/practice_ros2/day4/build/status_publisher/install.log --single-version-externally-managed install_data
+[23.043s] running egg_info
+[23.048s] writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[23.074s] writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[23.089s] writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[23.104s] writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt
+[23.137s] writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt
+[23.231s] reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[23.296s] adding license file 'LICENSE'
+[23.339s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[23.345s] running build
+[23.350s] running build_py
+[23.413s] running install
+[23.415s] running install_lib
+[23.529s] running install_data
+[23.569s] running install_egg_info
+[23.606s] removing '/mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info' (and everything under it)
+[23.672s] Copying ../../build/status_publisher/status_publisher.egg-info to /mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[23.959s] running install_scripts
+[24.364s] Installing self_define_node script to /mnt/e/practice_ros2/day4/install/status_publisher/lib/status_publisher
+[24.392s] writing list of installed files to '/mnt/e/practice_ros2/day4/build/status_publisher/install.log'
+[24.423s] Invoked command in '/mnt/e/practice_ros2/day4/src/status_publisher' returned '0': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/status_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages:/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /mnt/e/practice_ros2/day4/build/status_publisher/build install --record /mnt/e/practice_ros2/day4/build/status_publisher/install.log --single-version-externally-managed install_data

@@ -1,0 +1,28 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/turtle_contorl.dir/src/turtle_contorl.cpp.o[0m
+[ 75%] Built target patrol_client
+[01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:[m[K In constructor ‘[01m[KTurtleControlNode::TurtleControlNode(const string&)[m[K’:
+[01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:25:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KTurtleControlNode::set_parameter(const char [2], double&)[m[K’
+   25 |         [01;31m[Kthis->set_parameter("k",k_)[m[K;
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krcl_interfaces::msg::SetParametersResult rclcpp::Node::set_parameter(const rclcpp::Parameter&)[m[K’
+  555 |   [01;36m[Kset_parameter[m[K(const rclcpp::Parameter & parameter);
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+[01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:26:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KTurtleControlNode::set_parameter(const char [10], double&)[m[K’
+   26 |         [01;31m[Kthis->set_parameter("max_speed",max_speed_)[m[K;
+      |         [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krcl_interfaces::msg::SetParametersResult rclcpp::Node::set_parameter(const rclcpp::Parameter&)[m[K’
+  555 |   [01;36m[Kset_parameter[m[K(const rclcpp::Parameter & parameter);
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+gmake[2]: *** [CMakeFiles/turtle_contorl.dir/build.make:76: CMakeFiles/turtle_contorl.dir/src/turtle_contorl.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/turtle_contorl.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

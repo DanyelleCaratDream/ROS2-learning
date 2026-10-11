@@ -1,0 +1,35 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from status_interfaces/msg/SystemStatus.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+
+module status_interfaces {
+  module msg {
+    struct SystemStatus {
+      @verbatim (language="comment", text=
+        "显示时间戳")
+      builtin_interfaces::msg::Time stamp;
+
+      @verbatim (language="comment", text=
+        "名字")
+      string name;
+
+      @verbatim (language="comment", text=
+        "团队名字")
+      string teamname;
+
+      @verbatim (language="comment", text=
+        "生日")
+      string birthday;
+
+      @verbatim (language="comment", text=
+        "星座")
+      string star_sign;
+
+      @verbatim (language="comment", text=
+        "句子")
+      string sen;
+    };
+  };
+};

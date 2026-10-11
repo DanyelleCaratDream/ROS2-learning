@@ -1,0 +1,319 @@
+[0.000000] (-) TimerEvent: {}
+[0.000453] (-) JobUnselected: {'identifier': 'chapt4_interfaces'}
+[0.000816] (-) JobUnselected: {'identifier': 'demo_py_pkg'}
+[0.000999] (demo_cpp_pkg) JobQueued: {'identifier': 'demo_cpp_pkg', 'dependencies': OrderedDict([('chapt4_interfaces', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces')])}
+[0.001191] (demo_cpp_pkg) JobStarted: {'identifier': 'demo_cpp_pkg'}
+[0.098249] (-) TimerEvent: {}
+[0.199209] (-) TimerEvent: {}
+[0.213629] (demo_cpp_pkg) JobProgress: {'identifier': 'demo_cpp_pkg', 'progress': 'cmake'}
+[0.231850] (demo_cpp_pkg) JobProgress: {'identifier': 'demo_cpp_pkg', 'progress': 'build'}
+[0.235474] (demo_cpp_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg', 'env': OrderedDict([('USER', 'yelle'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/17338_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Yelle/.local/bin:/mnt/c/Users/Yelle/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/local/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/bin:/mnt/c/Users/Yelle/bin:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0:/mnt/c/windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts:/mnt/f/python:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/mnt/f/Git/usr/bin/vendor_perl:/mnt/f/Git/usr/bin/core_perl'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg'), ('PYTHONPATH', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.299329] (-) TimerEvent: {}
+[0.399733] (-) TimerEvent: {}
+[0.500071] (-) TimerEvent: {}
+[0.568625] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.600195] (-) TimerEvent: {}
+[0.700585] (-) TimerEvent: {}
+[0.801057] (-) TimerEvent: {}
+[0.901410] (-) TimerEvent: {}
+[1.001857] (-) TimerEvent: {}
+[1.102218] (-) TimerEvent: {}
+[1.134245] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.202372] (-) TimerEvent: {}
+[1.302792] (-) TimerEvent: {}
+[1.325571] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.327518] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.332278] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.347274] (demo_cpp_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.363039] (demo_cpp_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.399241] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.402906] (-) TimerEvent: {}
+[1.405267] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.503033] (-) TimerEvent: {}
+[1.603528] (-) TimerEvent: {}
+[1.703894] (-) TimerEvent: {}
+[1.804414] (-) TimerEvent: {}
+[1.904941] (-) TimerEvent: {}
+[2.005609] (-) TimerEvent: {}
+[2.106030] (-) TimerEvent: {}
+[2.210897] (-) TimerEvent: {}
+[2.311489] (-) TimerEvent: {}
+[2.411951] (-) TimerEvent: {}
+[2.512461] (-) TimerEvent: {}
+[2.612899] (-) TimerEvent: {}
+[2.713314] (-) TimerEvent: {}
+[2.813701] (-) TimerEvent: {}
+[2.914097] (-) TimerEvent: {}
+[3.014437] (-) TimerEvent: {}
+[3.114807] (-) TimerEvent: {}
+[3.220271] (-) TimerEvent: {}
+[3.322849] (-) TimerEvent: {}
+[3.423226] (-) TimerEvent: {}
+[3.523731] (-) TimerEvent: {}
+[3.624121] (-) TimerEvent: {}
+[3.724666] (-) TimerEvent: {}
+[3.825116] (-) TimerEvent: {}
+[3.925462] (-) TimerEvent: {}
+[4.026280] (-) TimerEvent: {}
+[4.126790] (-) TimerEvent: {}
+[4.227246] (-) TimerEvent: {}
+[4.327755] (-) TimerEvent: {}
+[4.428163] (-) TimerEvent: {}
+[4.528574] (-) TimerEvent: {}
+[4.629015] (-) TimerEvent: {}
+[4.729453] (-) TimerEvent: {}
+[4.829837] (-) TimerEvent: {}
+[4.930224] (-) TimerEvent: {}
+[5.030654] (-) TimerEvent: {}
+[5.131388] (-) TimerEvent: {}
+[5.235648] (-) TimerEvent: {}
+[5.339044] (-) TimerEvent: {}
+[5.439941] (-) TimerEvent: {}
+[5.540414] (-) TimerEvent: {}
+[5.640846] (-) TimerEvent: {}
+[5.741258] (-) TimerEvent: {}
+[5.841660] (-) TimerEvent: {}
+[5.942220] (-) TimerEvent: {}
+[6.042561] (-) TimerEvent: {}
+[6.143432] (-) TimerEvent: {}
+[6.244610] (-) TimerEvent: {}
+[6.347901] (-) TimerEvent: {}
+[6.448411] (-) TimerEvent: {}
+[6.548804] (-) TimerEvent: {}
+[6.649144] (-) TimerEvent: {}
+[6.749539] (-) TimerEvent: {}
+[6.850046] (-) TimerEvent: {}
+[6.950437] (-) TimerEvent: {}
+[7.050800] (-) TimerEvent: {}
+[7.151414] (-) TimerEvent: {}
+[7.252275] (-) TimerEvent: {}
+[7.352727] (-) TimerEvent: {}
+[7.453257] (-) TimerEvent: {}
+[7.553578] (-) TimerEvent: {}
+[7.653934] (-) TimerEvent: {}
+[7.754338] (-) TimerEvent: {}
+[7.854760] (-) TimerEvent: {}
+[7.955076] (-) TimerEvent: {}
+[8.055492] (-) TimerEvent: {}
+[8.160054] (-) TimerEvent: {}
+[8.219536] (demo_cpp_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[8.260303] (-) TimerEvent: {}
+[8.293129] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found chapt4_interfaces: 0.0.0 (/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake)\n'}
+[8.360420] (-) TimerEvent: {}
+[8.461111] (-) TimerEvent: {}
+[8.561418] (-) TimerEvent: {}
+[8.661752] (-) TimerEvent: {}
+[8.762145] (-) TimerEvent: {}
+[8.768276] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)\n'}
+[8.799677] (demo_cpp_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[8.862248] (-) TimerEvent: {}
+[8.962570] (-) TimerEvent: {}
+[9.063044] (-) TimerEvent: {}
+[9.163962] (-) TimerEvent: {}
+[9.264361] (-) TimerEvent: {}
+[9.364959] (-) TimerEvent: {}
+[9.465578] (-) TimerEvent: {}
+[9.525547] (demo_cpp_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[9.526529] (demo_cpp_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[9.527182] (demo_cpp_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[9.565689] (-) TimerEvent: {}
+[9.613813] (demo_cpp_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[9.665820] (-) TimerEvent: {}
+[9.766270] (-) TimerEvent: {}
+[9.866772] (-) TimerEvent: {}
+[9.884502] (demo_cpp_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[9.885244] (demo_cpp_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[9.912105] (demo_cpp_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[9.966961] (-) TimerEvent: {}
+[9.978778] (demo_cpp_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[10.067114] (-) TimerEvent: {}
+[10.167427] (-) TimerEvent: {}
+[10.267937] (-) TimerEvent: {}
+[10.368614] (-) TimerEvent: {}
+[10.469173] (-) TimerEvent: {}
+[10.569555] (-) TimerEvent: {}
+[10.669946] (-) TimerEvent: {}
+[10.761486] (demo_cpp_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[10.770055] (-) TimerEvent: {}
+[10.870447] (-) TimerEvent: {}
+[10.970976] (-) TimerEvent: {}
+[11.011313] (demo_cpp_pkg) StdoutLine: {'line': b'-- Build files have been written to: /mnt/e/practice_ros2/test1/build/demo_cpp_pkg\n'}
+[11.071093] (-) TimerEvent: {}
+[11.171542] (-) TimerEvent: {}
+[11.273396] (-) TimerEvent: {}
+[11.375389] (-) TimerEvent: {}
+[11.475981] (-) TimerEvent: {}
+[11.576417] (-) TimerEvent: {}
+[11.676780] (-) TimerEvent: {}
+[11.744234] (demo_cpp_pkg) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target patrol\n'}
+[11.751478] (demo_cpp_pkg) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target contorl\n'}
+[11.776876] (-) TimerEvent: {}
+[11.834940] (demo_cpp_pkg) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/patrol.dir/src/patrol.cpp.o\n'}
+[11.872664] (demo_cpp_pkg) StdoutLine: {'line': b'[ 75%] Built target contorl\n'}
+[11.876972] (-) TimerEvent: {}
+[11.977319] (-) TimerEvent: {}
+[12.077685] (-) TimerEvent: {}
+[12.178195] (-) TimerEvent: {}
+[12.278729] (-) TimerEvent: {}
+[12.379205] (-) TimerEvent: {}
+[12.480459] (-) TimerEvent: {}
+[12.582024] (-) TimerEvent: {}
+[12.682388] (-) TimerEvent: {}
+[12.782753] (-) TimerEvent: {}
+[12.883210] (-) TimerEvent: {}
+[12.983666] (-) TimerEvent: {}
+[13.083997] (-) TimerEvent: {}
+[13.184408] (-) TimerEvent: {}
+[13.284850] (-) TimerEvent: {}
+[13.385237] (-) TimerEvent: {}
+[13.485608] (-) TimerEvent: {}
+[13.586304] (-) TimerEvent: {}
+[13.686820] (-) TimerEvent: {}
+[13.787286] (-) TimerEvent: {}
+[13.887719] (-) TimerEvent: {}
+[13.988088] (-) TimerEvent: {}
+[14.088675] (-) TimerEvent: {}
+[14.190445] (-) TimerEvent: {}
+[14.290828] (-) TimerEvent: {}
+[14.391212] (-) TimerEvent: {}
+[14.491696] (-) TimerEvent: {}
+[14.592842] (-) TimerEvent: {}
+[14.693463] (-) TimerEvent: {}
+[14.794039] (-) TimerEvent: {}
+[14.894405] (-) TimerEvent: {}
+[14.994806] (-) TimerEvent: {}
+[15.095202] (-) TimerEvent: {}
+[15.195612] (-) TimerEvent: {}
+[15.296006] (-) TimerEvent: {}
+[15.396632] (-) TimerEvent: {}
+[15.497328] (-) TimerEvent: {}
+[15.597731] (-) TimerEvent: {}
+[15.698224] (-) TimerEvent: {}
+[15.798774] (-) TimerEvent: {}
+[15.899482] (-) TimerEvent: {}
+[15.999865] (-) TimerEvent: {}
+[16.100427] (-) TimerEvent: {}
+[16.200821] (-) TimerEvent: {}
+[16.301265] (-) TimerEvent: {}
+[16.401784] (-) TimerEvent: {}
+[16.502194] (-) TimerEvent: {}
+[16.602525] (-) TimerEvent: {}
+[16.702904] (-) TimerEvent: {}
+[16.803482] (-) TimerEvent: {}
+[16.903990] (-) TimerEvent: {}
+[17.004438] (-) TimerEvent: {}
+[17.104890] (-) TimerEvent: {}
+[17.205458] (-) TimerEvent: {}
+[17.306595] (-) TimerEvent: {}
+[17.407230] (-) TimerEvent: {}
+[17.507968] (-) TimerEvent: {}
+[17.608866] (-) TimerEvent: {}
+[17.709669] (-) TimerEvent: {}
+[17.810587] (-) TimerEvent: {}
+[17.911419] (-) TimerEvent: {}
+[18.012394] (-) TimerEvent: {}
+[18.113067] (-) TimerEvent: {}
+[18.213897] (-) TimerEvent: {}
+[18.314632] (-) TimerEvent: {}
+[18.415366] (-) TimerEvent: {}
+[18.516289] (-) TimerEvent: {}
+[18.617525] (-) TimerEvent: {}
+[18.718276] (-) TimerEvent: {}
+[18.819044] (-) TimerEvent: {}
+[18.920093] (-) TimerEvent: {}
+[19.020961] (-) TimerEvent: {}
+[19.122116] (-) TimerEvent: {}
+[19.222763] (-) TimerEvent: {}
+[19.323707] (-) TimerEvent: {}
+[19.424460] (-) TimerEvent: {}
+[19.525300] (-) TimerEvent: {}
+[19.626440] (-) TimerEvent: {}
+[19.727345] (-) TimerEvent: {}
+[19.828017] (-) TimerEvent: {}
+[19.928721] (-) TimerEvent: {}
+[20.048940] (-) TimerEvent: {}
+[20.151283] (-) TimerEvent: {}
+[20.254094] (-) TimerEvent: {}
+[20.354838] (-) TimerEvent: {}
+[20.455532] (-) TimerEvent: {}
+[20.556386] (-) TimerEvent: {}
+[20.657453] (-) TimerEvent: {}
+[20.758077] (-) TimerEvent: {}
+[20.858796] (-) TimerEvent: {}
+[20.951624] (demo_cpp_pkg) StdoutLine: {'line': b'[100%] Linking CXX executable patrol\n'}
+[20.958969] (-) TimerEvent: {}
+[21.059592] (-) TimerEvent: {}
+[21.160384] (-) TimerEvent: {}
+[21.261364] (-) TimerEvent: {}
+[21.362103] (-) TimerEvent: {}
+[21.463052] (-) TimerEvent: {}
+[21.563888] (-) TimerEvent: {}
+[21.664464] (-) TimerEvent: {}
+[21.765167] (-) TimerEvent: {}
+[21.865870] (-) TimerEvent: {}
+[21.966582] (-) TimerEvent: {}
+[22.067356] (-) TimerEvent: {}
+[22.168060] (-) TimerEvent: {}
+[22.268696] (-) TimerEvent: {}
+[22.369579] (-) TimerEvent: {}
+[22.470245] (-) TimerEvent: {}
+[22.571092] (-) TimerEvent: {}
+[22.671904] (-) TimerEvent: {}
+[22.773672] (-) TimerEvent: {}
+[22.874406] (-) TimerEvent: {}
+[22.975196] (-) TimerEvent: {}
+[23.075853] (-) TimerEvent: {}
+[23.176931] (-) TimerEvent: {}
+[23.277859] (-) TimerEvent: {}
+[23.378657] (-) TimerEvent: {}
+[23.479472] (-) TimerEvent: {}
+[23.580259] (-) TimerEvent: {}
+[23.681006] (-) TimerEvent: {}
+[23.702922] (demo_cpp_pkg) StdoutLine: {'line': b'[100%] Built target patrol\n'}
+[23.781241] (-) TimerEvent: {}
+[23.882150] (-) TimerEvent: {}
+[23.978446] (demo_cpp_pkg) CommandEnded: {'returncode': 0}
+[23.982227] (-) TimerEvent: {}
+[24.014124] (demo_cpp_pkg) JobProgress: {'identifier': 'demo_cpp_pkg', 'progress': 'install'}
+[24.042012] (demo_cpp_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg'], 'cwd': '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg', 'env': OrderedDict([('USER', 'yelle'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/17338_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Yelle/.local/bin:/mnt/c/Users/Yelle/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/local/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/bin:/mnt/c/Users/Yelle/bin:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0:/mnt/c/windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts:/mnt/f/python:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/mnt/f/Git/usr/bin/vendor_perl:/mnt/f/Git/usr/bin/core_perl'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg'), ('PYTHONPATH', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble')]), 'shell': False}
+[24.082426] (-) TimerEvent: {}
+[24.183299] (-) TimerEvent: {}
+[24.284326] (-) TimerEvent: {}
+[24.311031] (demo_cpp_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.384554] (-) TimerEvent: {}
+[24.409349] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/lib/demo_cpp_pkg/contorl\n'}
+[24.484761] (-) TimerEvent: {}
+[24.582645] (demo_cpp_pkg) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/lib/demo_cpp_pkg/patrol\n'}
+[24.584837] (-) TimerEvent: {}
+[24.685601] (-) TimerEvent: {}
+[24.786290] (-) TimerEvent: {}
+[24.887083] (-) TimerEvent: {}
+[24.888538] (demo_cpp_pkg) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/lib/demo_cpp_pkg/patrol" to ""\n'}
+[24.956671] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_pkg\n'}
+[24.987209] (-) TimerEvent: {}
+[25.002387] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_pkg\n'}
+[25.019217] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.sh\n'}
+[25.035711] (demo_cpp_pkg) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.dsv\n'}
+[25.086738] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.sh\n'}
+[25.087573] (-) TimerEvent: {}
+[25.101800] (demo_cpp_pkg) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.dsv\n'}
+[25.187872] (-) TimerEvent: {}
+[25.226306] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.bash\n'}
+[25.252191] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.sh\n'}
+[25.268817] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.zsh\n'}
+[25.282396] (demo_cpp_pkg) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.dsv\n'}
+[25.288007] (-) TimerEvent: {}
+[25.327815] (demo_cpp_pkg) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.dsv\n'}
+[25.383259] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/ament_index/resource_index/packages/demo_cpp_pkg\n'}
+[25.388137] (-) TimerEvent: {}
+[25.399141] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig.cmake\n'}
+[25.414361] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig-version.cmake\n'}
+[25.429696] (demo_cpp_pkg) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.xml\n'}
+[25.437145] (demo_cpp_pkg) CommandEnded: {'returncode': 0}
+[25.488279] (-) TimerEvent: {}
+[25.588657] (-) TimerEvent: {}
+[25.688999] (-) TimerEvent: {}
+[25.789304] (-) TimerEvent: {}
+[25.889666] (-) TimerEvent: {}
+[25.892515] (demo_cpp_pkg) JobEnded: {'identifier': 'demo_cpp_pkg', 'rc': 0}
+[25.898865] (-) EventReactorShutdown: {}

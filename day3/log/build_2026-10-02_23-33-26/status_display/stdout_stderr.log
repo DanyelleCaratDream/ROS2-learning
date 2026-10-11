@@ -1,0 +1,57 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[ 75%] Built target hello_qt
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:[m[K In constructor ‘[01m[KSysStatusDisplay::SysStatusDisplay()[m[K’:
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:17:36:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSysStatusDisplay::make_shared<QLabel*>()[m[K’
+   17 |         label_=[01;31m[Kmake_shared<QLabel*>()[m[K;
+      |                [01;31m[K~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:4[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {QLabel*}][m[K’
+   80 |   [01;36m[KRCLCPP_SMART_PTR_DEFINITIONS[m[K(Node)
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:18:52:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K,[m[K’ token
+   18 |         sub_=this->create_subscription(SystemStatus[01;31m[K,[m[K"sys_status",[&](const SystemStatus::SharedPtr msg)->void
+      |                                                    [01;31m[K^[m[K
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:[m[K In lambda function:
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:20:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_msg_from_msg[m[K’ was not declared in this scope; did you mean ‘[01m[Kget_qstr_from_msg[m[K’?
+   20 |             label_->setText([01;31m[Kget_msg_from_msg[m[K(msg));
+      |                             [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                             [32m[Kget_qstr_from_msg[m[K
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:[m[K In constructor ‘[01m[KSysStatusDisplay::SysStatusDisplay()[m[K’:
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:22:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klabel[m[K’ was not declared in this scope; did you mean ‘[01m[Klabel_[m[K’?
+   22 |         [01;31m[Klabel[m[K->setText(get_msg_from_msg(make_shared<SystemStatus::SharedPtr>()));
+      |         [01;31m[K^~~~~[m[K
+      |         [32m[Klabel_[m[K
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:22:77:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSysStatusDisplay::make_shared<status_interfaces::msg::SystemStatus_<std::allocator<void> >::SharedPtr>()[m[K’
+   22 |         label->setText(get_msg_from_msg([01;31m[Kmake_shared<SystemStatus::SharedPtr>()[m[K));
+      |                                         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:4[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {std::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >}][m[K’
+   80 |   [01;36m[KRCLCPP_SMART_PTR_DEFINITIONS[m[K(Node)
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:22:24:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_msg_from_msg[m[K’ was not declared in this scope; did you mean ‘[01m[Kget_qstr_from_msg[m[K’?
+   22 |         label->setText([01;31m[Kget_msg_from_msg[m[K(make_shared<SystemStatus::SharedPtr>()));
+      |                        [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                        [32m[Kget_qstr_from_msg[m[K
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:[m[K In member function ‘[01m[KQString SysStatusDisplay::get_qstr_from_msg(status_interfaces::msg::SystemStatus_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:30:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = struct status_interfaces::msg::SystemStatus_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct status_interfaces::msg::SystemStatus_<std::allocator<void> >[m[K’} has no member named ‘[01m[Khostname[m[K’; did you mean ‘[01m[Khost_name[m[K’?
+   30 |                     "主机名字:\t"<<msg->[01;31m[Khostname[m[K<<"\t\n"<<
+      |                                         [01;31m[K^~~~~~~~[m[K
+      |                                         [32m[Khost_name[m[K
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:35:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = struct status_interfaces::msg::SystemStatus_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct status_interfaces::msg::SystemStatus_<std::allocator<void> >[m[K’} has no member named ‘[01m[Knet[m[K’
+   35 |                     "网络发送量:\t"<<msg->[01;31m[Knet[m[K sent <<"\tMB\n"<<
+      |                                           [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sys_status_display.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,28 @@
+[0.649s] Invoking command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4_test/build/cpp_pubsub -- -j24 -l24
+[1.323s] [35m[1mConsolidate compiler generated dependencies of target turtle_round[0m
+[1.641s] [ 50%] Built target turtle_circle
+[2.210s] [ 75%] [32mBuilding CXX object CMakeFiles/turtle_round.dir/src/turtle_round.cpp.o[0m
+[7.254s] [100%] [32m[1mLinking CXX executable turtle_round[0m
+[9.756s] [100%] Built target turtle_round
+[9.881s] Invoked command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4_test/build/cpp_pubsub -- -j24 -l24
+[10.023s] Invoking command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/day4_test/build/cpp_pubsub
+[10.132s] -- Install configuration: ""
+[10.162s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_circle
+[10.251s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_round
+[10.570s] -- Set runtime path of "/mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_round" to ""
+[10.628s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub
+[10.698s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub
+[10.736s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh
+[10.780s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv
+[10.925s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh
+[10.979s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv
+[11.132s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash
+[11.171s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh
+[11.210s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh
+[11.249s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv
+[11.337s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/package.dsv
+[11.395s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub
+[11.411s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake
+[11.428s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake
+[11.447s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/package.xml
+[11.455s] Invoked command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/day4_test/build/cpp_pubsub

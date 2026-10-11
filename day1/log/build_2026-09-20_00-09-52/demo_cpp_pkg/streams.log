@@ -1,0 +1,49 @@
+[0.555s] Invoking command in '/mnt/e/test02/day1/build/demo_cpp_pkg': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/test02/day1/build/demo_cpp_pkg -- -j24 -l24
+[0.999s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.582s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[5.965s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.968s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.978s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.044s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.104s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.275s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.321s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[6.392s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[6.463s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[8.918s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[8.919s] -- Configured cppcheck include dirs: 
+[8.919s] -- Configured cppcheck exclude dirs and/or files: 
+[9.002s] -- Added test 'lint_cmake' to check CMake code style
+[9.273s] -- Added test 'uncrustify' to check C / C++ code style
+[9.273s] -- Configured uncrustify additional arguments: 
+[9.306s] -- Added test 'xmllint' to check XML markup files
+[9.387s] -- Configuring done
+[9.971s] -- Generating done
+[10.341s] -- Build files have been written to: /mnt/e/test02/day1/build/demo_cpp_pkg
+[10.568s] [35m[1mConsolidate compiler generated dependencies of target nodybody[0m
+[10.759s] [ 25%] [32mBuilding CXX object CMakeFiles/person.dir/src/person_node.cpp.o[0m
+[11.119s] [ 75%] Built target nodybody
+[13.633s] [100%] [32m[1mLinking CXX executable person[0m
+[14.295s] [100%] Built target person
+[14.412s] Invoked command in '/mnt/e/test02/day1/build/demo_cpp_pkg' returned '0': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/test02/day1/build/demo_cpp_pkg -- -j24 -l24
+[14.535s] Invoking command in '/mnt/e/test02/day1/build/demo_cpp_pkg': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /mnt/e/test02/day1/build/demo_cpp_pkg
+[14.637s] -- Install configuration: ""
+[14.667s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/lib/demo_cpp_pkg/nodybody
+[14.709s] -- Installing: /mnt/e/test02/day1/install/demo_cpp_pkg/lib/demo_cpp_pkg/person
+[14.810s] -- Set runtime path of "/mnt/e/test02/day1/install/demo_cpp_pkg/lib/demo_cpp_pkg/person" to ""
+[14.882s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_pkg
+[14.921s] -- Installing: /mnt/e/test02/day1/install/demo_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_pkg
+[14.978s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.sh
+[14.995s] -- Installing: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.dsv
+[15.038s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.sh
+[15.053s] -- Installing: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.dsv
+[15.103s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.bash
+[15.120s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.sh
+[15.133s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.zsh
+[15.148s] -- Installing: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.dsv
+[15.197s] -- Installing: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.dsv
+[15.249s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/ament_index/resource_index/packages/demo_cpp_pkg
+[15.263s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig.cmake
+[15.275s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig-version.cmake
+[15.292s] -- Up-to-date: /mnt/e/test02/day1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.xml
+[15.300s] Invoked command in '/mnt/e/test02/day1/build/demo_cpp_pkg' returned '0': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /mnt/e/test02/day1/build/demo_cpp_pkg

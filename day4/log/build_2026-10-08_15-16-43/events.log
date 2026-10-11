@@ -1,0 +1,230 @@
+[0.000000] (-) TimerEvent: {}
+[0.000562] (-) JobUnselected: {'identifier': 'chapt4_interfaces'}
+[0.001621] (-) JobUnselected: {'identifier': 'demo_python_service'}
+[0.001906] (demo_cpp_service) JobQueued: {'identifier': 'demo_cpp_service', 'dependencies': OrderedDict([('chapt4_interfaces', '/mnt/e/practice_ros2/day4/install/chapt4_interfaces')])}
+[0.002121] (demo_cpp_service) JobStarted: {'identifier': 'demo_cpp_service'}
+[0.098459] (-) TimerEvent: {}
+[0.200680] (-) TimerEvent: {}
+[0.301673] (-) TimerEvent: {}
+[0.402197] (-) TimerEvent: {}
+[0.502823] (-) TimerEvent: {}
+[0.603742] (-) TimerEvent: {}
+[0.706043] (-) TimerEvent: {}
+[0.829984] (-) TimerEvent: {}
+[0.931197] (-) TimerEvent: {}
+[1.032082] (-) TimerEvent: {}
+[1.137308] (-) TimerEvent: {}
+[1.249058] (-) TimerEvent: {}
+[1.351353] (-) TimerEvent: {}
+[1.452557] (-) TimerEvent: {}
+[1.553096] (-) TimerEvent: {}
+[1.653804] (-) TimerEvent: {}
+[1.754596] (-) TimerEvent: {}
+[1.855497] (-) TimerEvent: {}
+[1.956306] (-) TimerEvent: {}
+[2.057112] (-) TimerEvent: {}
+[2.098552] (demo_cpp_service) JobProgress: {'identifier': 'demo_cpp_service', 'progress': 'cmake'}
+[2.157329] (-) TimerEvent: {}
+[2.201266] (demo_cpp_service) JobProgress: {'identifier': 'demo_cpp_service', 'progress': 'build'}
+[2.212436] (demo_cpp_service) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/day4/build/demo_cpp_service', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/day4/build/demo_cpp_service', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-4b5098f4-8bc7-45b2-b9b8-f3ff4ae2abf5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/16_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/home/yelle/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b82883555fdff70d.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-a62b703a53.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/day4/build/demo_cpp_service'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[2.257475] (-) TimerEvent: {}
+[2.358431] (-) TimerEvent: {}
+[2.460062] (-) TimerEvent: {}
+[2.560962] (-) TimerEvent: {}
+[2.661811] (-) TimerEvent: {}
+[2.762783] (-) TimerEvent: {}
+[2.863423] (-) TimerEvent: {}
+[2.964058] (-) TimerEvent: {}
+[3.064834] (-) TimerEvent: {}
+[3.165382] (-) TimerEvent: {}
+[3.266064] (-) TimerEvent: {}
+[3.368865] (-) TimerEvent: {}
+[3.471782] (-) TimerEvent: {}
+[3.572657] (-) TimerEvent: {}
+[3.673559] (-) TimerEvent: {}
+[3.774467] (-) TimerEvent: {}
+[3.875469] (-) TimerEvent: {}
+[3.975991] (-) TimerEvent: {}
+[4.076733] (-) TimerEvent: {}
+[4.177791] (-) TimerEvent: {}
+[4.280762] (-) TimerEvent: {}
+[4.390154] (-) TimerEvent: {}
+[4.492545] (-) TimerEvent: {}
+[4.593824] (-) TimerEvent: {}
+[4.694877] (-) TimerEvent: {}
+[4.795869] (-) TimerEvent: {}
+[4.896801] (-) TimerEvent: {}
+[4.997581] (-) TimerEvent: {}
+[5.098513] (-) TimerEvent: {}
+[5.199283] (-) TimerEvent: {}
+[5.301258] (-) TimerEvent: {}
+[5.402193] (-) TimerEvent: {}
+[5.503239] (-) TimerEvent: {}
+[5.604139] (-) TimerEvent: {}
+[5.640283] (demo_cpp_service) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/turtle_contorl.dir/src/turtle_contorl.cpp.o\x1b[0m\n'}
+[5.699172] (demo_cpp_service) StdoutLine: {'line': b'[ 75%] Built target patrol_client\n'}
+[5.704252] (-) TimerEvent: {}
+[5.804951] (-) TimerEvent: {}
+[5.905584] (-) TimerEvent: {}
+[6.006936] (-) TimerEvent: {}
+[6.107848] (-) TimerEvent: {}
+[6.208649] (-) TimerEvent: {}
+[6.309698] (-) TimerEvent: {}
+[6.411594] (-) TimerEvent: {}
+[6.512109] (-) TimerEvent: {}
+[6.613016] (-) TimerEvent: {}
+[6.713930] (-) TimerEvent: {}
+[6.814414] (-) TimerEvent: {}
+[6.914980] (-) TimerEvent: {}
+[7.015872] (-) TimerEvent: {}
+[7.116411] (-) TimerEvent: {}
+[7.217115] (-) TimerEvent: {}
+[7.318889] (-) TimerEvent: {}
+[7.419830] (-) TimerEvent: {}
+[7.520369] (-) TimerEvent: {}
+[7.620918] (-) TimerEvent: {}
+[7.721419] (-) TimerEvent: {}
+[7.821881] (-) TimerEvent: {}
+[7.922364] (-) TimerEvent: {}
+[8.022867] (-) TimerEvent: {}
+[8.123480] (-) TimerEvent: {}
+[8.224192] (-) TimerEvent: {}
+[8.324723] (-) TimerEvent: {}
+[8.425167] (-) TimerEvent: {}
+[8.525736] (-) TimerEvent: {}
+[8.628572] (-) TimerEvent: {}
+[8.729866] (-) TimerEvent: {}
+[8.832751] (-) TimerEvent: {}
+[8.933409] (-) TimerEvent: {}
+[9.034541] (-) TimerEvent: {}
+[9.135712] (-) TimerEvent: {}
+[9.236596] (-) TimerEvent: {}
+[9.337541] (-) TimerEvent: {}
+[9.438436] (-) TimerEvent: {}
+[9.539243] (-) TimerEvent: {}
+[9.640021] (-) TimerEvent: {}
+[9.740668] (-) TimerEvent: {}
+[9.841508] (-) TimerEvent: {}
+[9.942066] (-) TimerEvent: {}
+[10.042761] (-) TimerEvent: {}
+[10.143501] (-) TimerEvent: {}
+[10.244009] (-) TimerEvent: {}
+[10.345191] (-) TimerEvent: {}
+[10.445660] (-) TimerEvent: {}
+[10.546116] (-) TimerEvent: {}
+[10.646692] (-) TimerEvent: {}
+[10.747234] (-) TimerEvent: {}
+[10.847701] (-) TimerEvent: {}
+[10.948177] (-) TimerEvent: {}
+[11.049010] (-) TimerEvent: {}
+[11.149575] (-) TimerEvent: {}
+[11.250103] (-) TimerEvent: {}
+[11.350963] (-) TimerEvent: {}
+[11.451866] (-) TimerEvent: {}
+[11.552643] (-) TimerEvent: {}
+[11.655298] (-) TimerEvent: {}
+[11.756452] (-) TimerEvent: {}
+[11.859580] (-) TimerEvent: {}
+[11.960134] (-) TimerEvent: {}
+[12.060848] (-) TimerEvent: {}
+[12.161388] (-) TimerEvent: {}
+[12.263167] (-) TimerEvent: {}
+[12.365798] (-) TimerEvent: {}
+[12.466690] (-) TimerEvent: {}
+[12.567270] (-) TimerEvent: {}
+[12.668272] (-) TimerEvent: {}
+[12.768841] (-) TimerEvent: {}
+[12.869389] (-) TimerEvent: {}
+[12.969893] (-) TimerEvent: {}
+[13.070372] (-) TimerEvent: {}
+[13.171083] (-) TimerEvent: {}
+[13.271555] (-) TimerEvent: {}
+[13.372191] (-) TimerEvent: {}
+[13.472760] (-) TimerEvent: {}
+[13.574374] (-) TimerEvent: {}
+[13.675219] (-) TimerEvent: {}
+[13.775746] (-) TimerEvent: {}
+[13.876190] (-) TimerEvent: {}
+[13.976846] (-) TimerEvent: {}
+[14.077461] (-) TimerEvent: {}
+[14.178333] (-) TimerEvent: {}
+[14.279252] (-) TimerEvent: {}
+[14.381251] (-) TimerEvent: {}
+[14.482598] (-) TimerEvent: {}
+[14.583584] (-) TimerEvent: {}
+[14.684488] (-) TimerEvent: {}
+[14.785610] (-) TimerEvent: {}
+[14.886700] (-) TimerEvent: {}
+[14.987818] (-) TimerEvent: {}
+[15.088899] (-) TimerEvent: {}
+[15.189936] (-) TimerEvent: {}
+[15.290963] (-) TimerEvent: {}
+[15.391949] (-) TimerEvent: {}
+[15.492903] (-) TimerEvent: {}
+[15.597606] (-) TimerEvent: {}
+[15.698522] (-) TimerEvent: {}
+[15.799175] (-) TimerEvent: {}
+[15.899867] (-) TimerEvent: {}
+[16.000725] (-) TimerEvent: {}
+[16.051556] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KTurtleControlNode::TurtleControlNode(const string&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.052566] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:25:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KTurtleControlNode::set_parameter(const char [2], double&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.053311] (demo_cpp_service) StderrLine: {'line': b'   25 |         \x1b[01;31m\x1b[Kthis->set_parameter("k",k_)\x1b[m\x1b[K;\n'}
+[16.053947] (demo_cpp_service) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[16.054562] (demo_cpp_service) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[16.055409] (demo_cpp_service) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[16.056179] (demo_cpp_service) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[16.056809] (demo_cpp_service) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:1\x1b[m\x1b[K:\n'}
+[16.057624] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krcl_interfaces::msg::SetParametersResult rclcpp::Node::set_parameter(const rclcpp::Parameter&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.058629] (demo_cpp_service) StderrLine: {'line': b'  555 |   \x1b[01;36m\x1b[Kset_parameter\x1b[m\x1b[K(const rclcpp::Parameter & parameter);\n'}
+[16.059391] (demo_cpp_service) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.060206] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 1 argument, 2 provided\n'}
+[16.060859] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:26:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KTurtleControlNode::set_parameter(const char [10], double&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.061508] (demo_cpp_service) StderrLine: {'line': b'   26 |         \x1b[01;31m\x1b[Kthis->set_parameter("max_speed",max_speed_)\x1b[m\x1b[K;\n'}
+[16.062100] (demo_cpp_service) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.062919] (demo_cpp_service) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[16.063603] (demo_cpp_service) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[16.064148] (demo_cpp_service) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[16.064669] (demo_cpp_service) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:1\x1b[m\x1b[K:\n'}
+[16.065245] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krcl_interfaces::msg::SetParametersResult rclcpp::Node::set_parameter(const rclcpp::Parameter&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[16.067085] (demo_cpp_service) StderrLine: {'line': b'  555 |   \x1b[01;36m\x1b[Kset_parameter\x1b[m\x1b[K(const rclcpp::Parameter & parameter);\n'}
+[16.068100] (demo_cpp_service) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[16.069283] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 1 argument, 2 provided\n'}
+[16.100854] (-) TimerEvent: {}
+[16.203057] (-) TimerEvent: {}
+[16.303781] (-) TimerEvent: {}
+[16.404551] (-) TimerEvent: {}
+[16.505371] (-) TimerEvent: {}
+[16.606937] (-) TimerEvent: {}
+[16.708076] (-) TimerEvent: {}
+[16.809016] (-) TimerEvent: {}
+[16.910008] (-) TimerEvent: {}
+[17.010802] (-) TimerEvent: {}
+[17.111716] (-) TimerEvent: {}
+[17.212222] (-) TimerEvent: {}
+[17.312865] (-) TimerEvent: {}
+[17.413556] (-) TimerEvent: {}
+[17.514386] (-) TimerEvent: {}
+[17.615368] (-) TimerEvent: {}
+[17.716372] (-) TimerEvent: {}
+[17.817201] (-) TimerEvent: {}
+[17.917941] (-) TimerEvent: {}
+[18.018838] (-) TimerEvent: {}
+[18.119580] (-) TimerEvent: {}
+[18.220343] (-) TimerEvent: {}
+[18.321138] (-) TimerEvent: {}
+[18.421915] (-) TimerEvent: {}
+[18.522590] (-) TimerEvent: {}
+[18.541930] (demo_cpp_service) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/turtle_contorl.dir/build.make:76: CMakeFiles/turtle_contorl.dir/src/turtle_contorl.cpp.o] Error 1\n'}
+[18.549105] (demo_cpp_service) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/turtle_contorl.dir/all] Error 2\n'}
+[18.550144] (demo_cpp_service) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[18.552297] (demo_cpp_service) CommandEnded: {'returncode': 2}
+[18.622691] (-) TimerEvent: {}
+[18.723407] (-) TimerEvent: {}
+[18.823780] (-) TimerEvent: {}
+[18.924332] (-) TimerEvent: {}
+[19.025279] (-) TimerEvent: {}
+[19.126061] (-) TimerEvent: {}
+[19.227567] (-) TimerEvent: {}
+[19.320193] (demo_cpp_service) JobEnded: {'identifier': 'demo_cpp_service', 'rc': 2}
+[19.329361] (-) TimerEvent: {}
+[19.331545] (-) EventReactorShutdown: {}

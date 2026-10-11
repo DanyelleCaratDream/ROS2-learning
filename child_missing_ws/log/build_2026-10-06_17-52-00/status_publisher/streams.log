@@ -1,0 +1,25 @@
+[29.769s] Invoking command in '/mnt/e/practice_ros2/child_missing_ws/src/status_publisher': CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/practice_ros2/child_missing_ws/install/status_display:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface PYTHONPATH=/mnt/e/practice_ros2/child_missing_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /mnt/e/practice_ros2/child_missing_ws/build/status_publisher/build install --record /mnt/e/practice_ros2/child_missing_ws/build/status_publisher/install.log --single-version-externally-managed install_data
+[35.297s] running egg_info
+[35.308s] writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[35.325s] writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[35.339s] writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[35.348s] writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt
+[35.355s] writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt
+[35.437s] reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[35.509s] adding license file 'LICENSE'
+[35.567s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[35.574s] running build
+[35.576s] running build_py
+[35.604s] copying status_publisher/sys_status_pub.py -> /mnt/e/practice_ros2/child_missing_ws/build/status_publisher/build/lib/status_publisher
+[35.640s] running install
+[35.641s] running install_lib
+[35.680s] copying /mnt/e/practice_ros2/child_missing_ws/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[35.789s] byte-compiling /mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc
+[35.875s] running install_data
+[35.898s] running install_egg_info
+[35.954s] removing '/mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info' (and everything under it)
+[36.010s] Copying ../../build/status_publisher/status_publisher.egg-info to /mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[36.321s] running install_scripts
+[36.887s] Installing sys_status_pub script to /mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/status_publisher
+[36.893s] writing list of installed files to '/mnt/e/practice_ros2/child_missing_ws/build/status_publisher/install.log'
+[36.918s] Invoked command in '/mnt/e/practice_ros2/child_missing_ws/src/status_publisher' returned '0': CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/practice_ros2/child_missing_ws/install/status_display:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface PYTHONPATH=/mnt/e/practice_ros2/child_missing_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /mnt/e/practice_ros2/child_missing_ws/build/status_publisher/build install --record /mnt/e/practice_ros2/child_missing_ws/build/status_publisher/install.log --single-version-externally-managed install_data

@@ -1,0 +1,22 @@
+[0.555s] Invoking command in '/mnt/e/practice_ros2/tf/build/cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24
+[1.356s] [35m[1mConsolidate compiler generated dependencies of target echo[0m
+[1.492s] [ 33%] Built target static
+[1.535s] [ 66%] Built target dynamic
+[1.979s] [ 83%] [32mBuilding CXX object CMakeFiles/echo.dir/src/echo.cpp.o[0m
+[4.726s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:[m[K In constructor ‘[01m[KListen::Listen(const string&)[m[K’:
+[4.728s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:22:65:[m[K [01;31m[Kerror: [m[K‘[01m[Kbuffer[m[K’ was not declared in this scope; did you mean ‘[01m[Kbuffer_[m[K’?
+[4.729s]    22 |         listener_=std::make_shared<tf2_ros::TransformListener>(*[01;31m[Kbuffer[m[K,this);
+[4.730s]       |                                                                 [01;31m[K^~~~~~[m[K
+[4.731s]       |                                                                 [32m[Kbuffer_[m[K
+[4.733s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:23:53:[m[K [01;31m[Kerror: [m[K‘[01m[KDynamic[m[K’ has not been declared
+[4.734s]    23 |         timer_=this->create_wall_timer(1000ms,bind(&[01;31m[KDynamic[m[K::get_transform,this));
+[4.735s]       |                                                     [01;31m[K^~~~~~~[m[K
+[4.736s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:[m[K In member function ‘[01m[Kvoid Listen::get_transform()[m[K’:
+[4.737s] [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/echo.cpp:29:129:[m[K [01;31m[Kerror: [m[K‘[01m[Kfrom_second[m[K’ is not a member of ‘[01m[Krclcpp::Duration[m[K’
+[4.738s]    29 | form("base_link","target_point",this->get_clock()->now(),rclcpp::Duration::[01;31m[Kfrom_second[m[K(1.0f));
+[4.739s]       |                                                                            [01;31m[K^~~~~~~~~~~[m[K
+[4.740s] 
+[5.224s] gmake[2]: *** [CMakeFiles/echo.dir/build.make:76: CMakeFiles/echo.dir/src/echo.cpp.o] Error 1
+[5.231s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/echo.dir/all] Error 2
+[5.234s] gmake: *** [Makefile:146: all] Error 2
+[5.236s] Invoked command in '/mnt/e/practice_ros2/tf/build/cpp_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/tf/install/py_pkg:/mnt/e/practice_ros2/tf/install/demo_python_tf:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24

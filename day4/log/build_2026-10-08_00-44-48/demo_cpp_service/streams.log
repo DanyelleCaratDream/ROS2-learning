@@ -1,0 +1,29 @@
+[0.289s] Invoking command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/demo_cpp_service -- -j24 -l24
+[1.041s] [ 50%] Built target turtle_contorl
+[1.259s] Consolidate compiler generated dependencies of target patrol_client
+[1.427s] [ 75%] Building CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o
+[11.572s] [100%] Linking CXX executable patrol_client
+[12.885s] [100%] Built target patrol_client
+[13.059s] Invoked command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service' returned '0': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/demo_cpp_service -- -j24 -l24
+[13.090s] Invoking command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /mnt/e/practice_ros2/day4/build/demo_cpp_service
+[13.177s] -- Install configuration: ""
+[13.191s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/lib/demo_cpp_service/turtle_contorl
+[13.754s] -- Set runtime path of "/mnt/e/practice_ros2/day4/install/demo_cpp_service/lib/demo_cpp_service/turtle_contorl" to ""
+[13.789s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/lib/demo_cpp_service/patrol_client
+[14.130s] -- Set runtime path of "/mnt/e/practice_ros2/day4/install/demo_cpp_service/lib/demo_cpp_service/patrol_client" to ""
+[14.217s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service
+[14.457s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service
+[14.670s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh
+[14.794s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv
+[14.926s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh
+[15.043s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv
+[15.188s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash
+[15.308s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh
+[15.460s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh
+[15.579s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv
+[15.704s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/package.dsv
+[15.889s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service
+[16.023s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake
+[16.071s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake
+[16.121s] -- Installing: /mnt/e/practice_ros2/day4/install/demo_cpp_service/share/demo_cpp_service/package.xml
+[16.166s] Invoked command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service' returned '0': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /mnt/e/practice_ros2/day4/build/demo_cpp_service

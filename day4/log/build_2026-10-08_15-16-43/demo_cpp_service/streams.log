@@ -1,0 +1,30 @@
+[2.231s] Invoking command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/demo_cpp_service -- -j24 -l24
+[5.639s] [ 25%] [32mBuilding CXX object CMakeFiles/turtle_contorl.dir/src/turtle_contorl.cpp.o[0m
+[5.698s] [ 75%] Built target patrol_client
+[16.050s] [01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:[m[K In constructor ‘[01m[KTurtleControlNode::TurtleControlNode(const string&)[m[K’:
+[16.051s] [01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:25:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KTurtleControlNode::set_parameter(const char [2], double&)[m[K’
+[16.051s]    25 |         [01;31m[Kthis->set_parameter("k",k_)[m[K;
+[16.052s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[16.053s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[16.054s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[16.054s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[16.055s]                  from [01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:1[m[K:
+[16.056s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krcl_interfaces::msg::SetParametersResult rclcpp::Node::set_parameter(const rclcpp::Parameter&)[m[K’
+[16.057s]   555 |   [01;36m[Kset_parameter[m[K(const rclcpp::Parameter & parameter);
+[16.058s]       |   [01;36m[K^~~~~~~~~~~~~[m[K
+[16.058s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+[16.059s] [01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:26:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KTurtleControlNode::set_parameter(const char [10], double&)[m[K’
+[16.060s]    26 |         [01;31m[Kthis->set_parameter("max_speed",max_speed_)[m[K;
+[16.060s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[16.061s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[16.062s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[16.062s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[16.063s]                  from [01m[K/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/turtle_contorl.cpp:1[m[K:
+[16.065s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krcl_interfaces::msg::SetParametersResult rclcpp::Node::set_parameter(const rclcpp::Parameter&)[m[K’
+[16.065s]   555 |   [01;36m[Kset_parameter[m[K(const rclcpp::Parameter & parameter);
+[16.067s]       |   [01;36m[K^~~~~~~~~~~~~[m[K
+[16.068s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+[18.544s] gmake[2]: *** [CMakeFiles/turtle_contorl.dir/build.make:76: CMakeFiles/turtle_contorl.dir/src/turtle_contorl.cpp.o] Error 1
+[18.548s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/turtle_contorl.dir/all] Error 2
+[18.549s] gmake: *** [Makefile:146: all] Error 2
+[18.551s] Invoked command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service' returned '2': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/demo_cpp_service -- -j24 -l24

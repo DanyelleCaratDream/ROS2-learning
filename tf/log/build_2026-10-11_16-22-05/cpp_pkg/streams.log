@@ -1,0 +1,26 @@
+[0.045s] Invoking command in '/mnt/e/practice_ros2/tf/build/cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24
+[0.578s] Consolidate compiler generated dependencies of target static
+[0.629s] [ 50%] Building CXX object CMakeFiles/static.dir/src/static.cpp.o
+[4.583s] [100%] Linking CXX executable static
+[6.589s] [100%] Built target static
+[6.632s] Invoked command in '/mnt/e/practice_ros2/tf/build/cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/tf/build/cpp_pkg -- -j24 -l24
+[6.685s] Invoking command in '/mnt/e/practice_ros2/tf/build/cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/tf/build/cpp_pkg
+[6.697s] -- Install configuration: ""
+[6.730s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/lib/cpp_pkg/static
+[7.065s] -- Set runtime path of "/mnt/e/practice_ros2/tf/install/cpp_pkg/lib/cpp_pkg/static" to ""
+[7.159s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/package_run_dependencies/cpp_pkg
+[7.263s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/parent_prefix_path/cpp_pkg
+[7.392s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/ament_prefix_path.sh
+[7.452s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/ament_prefix_path.dsv
+[7.499s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/path.sh
+[7.600s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/path.dsv
+[7.730s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.bash
+[7.856s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.sh
+[7.961s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.zsh
+[8.074s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.dsv
+[8.193s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/package.dsv
+[8.326s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/packages/cpp_pkg
+[8.424s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/cmake/cpp_pkgConfig.cmake
+[8.472s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/cmake/cpp_pkgConfig-version.cmake
+[8.525s] -- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/package.xml
+[8.568s] Invoked command in '/mnt/e/practice_ros2/tf/build/cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/tf/build/cpp_pkg

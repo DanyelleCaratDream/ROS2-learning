@@ -1,0 +1,107 @@
+[0.000000] (-) TimerEvent: {}
+[0.000531] (-) JobUnselected: {'identifier': 'py_pubsub'}
+[0.000782] (cpp_pubsub) JobQueued: {'identifier': 'cpp_pubsub', 'dependencies': OrderedDict()}
+[0.001097] (cpp_pubsub) JobStarted: {'identifier': 'cpp_pubsub'}
+[0.025690] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'cmake'}
+[0.075420] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '/mnt/e/practice_ros2/day4_test/src/cpp_pubsub', '-DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/day4_test/install/cpp_pubsub'], 'cwd': '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub', 'env': OrderedDict([('USER', 'yelle'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/30349_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Yelle/.local/bin:/mnt/c/Users/Yelle/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/local/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/bin:/mnt/c/Users/Yelle/bin:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0:/mnt/c/windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts:/mnt/f/python:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/mnt/f/Git/usr/bin/vendor_perl:/mnt/f/Git/usr/bin/core_perl'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.097303] (-) TimerEvent: {}
+[0.134145] (cpp_pubsub) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.197459] (-) TimerEvent: {}
+[0.297941] (-) TimerEvent: {}
+[0.301365] (cpp_pubsub) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.398066] (-) TimerEvent: {}
+[0.464168] (cpp_pubsub) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.466505] (cpp_pubsub) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.472099] (cpp_pubsub) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.482438] (cpp_pubsub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.495293] (cpp_pubsub) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.498190] (-) TimerEvent: {}
+[0.524216] (cpp_pubsub) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.527478] (cpp_pubsub) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[0.543895] (cpp_pubsub) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[0.583970] (cpp_pubsub) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.593663] (cpp_pubsub) StdoutLine: {'line': b'-- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)\n'}
+[0.598293] (-) TimerEvent: {}
+[0.626122] (cpp_pubsub) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.698446] (-) TimerEvent: {}
+[0.799074] (-) TimerEvent: {}
+[0.900117] (-) TimerEvent: {}
+[1.000961] (-) TimerEvent: {}
+[1.101472] (-) TimerEvent: {}
+[1.201902] (-) TimerEvent: {}
+[1.302329] (-) TimerEvent: {}
+[1.305520] (cpp_pubsub) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.306346] (cpp_pubsub) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.307130] (cpp_pubsub) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.383214] (cpp_pubsub) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.402432] (-) TimerEvent: {}
+[1.502789] (-) TimerEvent: {}
+[1.603156] (-) TimerEvent: {}
+[1.603852] (cpp_pubsub) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.604559] (cpp_pubsub) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.630144] (cpp_pubsub) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.703312] (-) TimerEvent: {}
+[1.801176] (cpp_pubsub) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.803438] (-) TimerEvent: {}
+[1.903828] (-) TimerEvent: {}
+[2.004364] (-) TimerEvent: {}
+[2.104965] (-) TimerEvent: {}
+[2.205435] (-) TimerEvent: {}
+[2.306557] (-) TimerEvent: {}
+[2.359962] (cpp_pubsub) StdoutLine: {'line': b'-- Generating done\n'}
+[2.406692] (-) TimerEvent: {}
+[2.507588] (-) TimerEvent: {}
+[2.608716] (-) TimerEvent: {}
+[2.709643] (-) TimerEvent: {}
+[2.810421] (-) TimerEvent: {}
+[2.886662] (cpp_pubsub) StdoutLine: {'line': b'-- Build files have been written to: /mnt/e/practice_ros2/day4_test/build/cpp_pubsub\n'}
+[2.892424] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[2.900778] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'build'}
+[2.911995] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub', 'env': OrderedDict([('USER', 'yelle'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/30349_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Yelle/.local/bin:/mnt/c/Users/Yelle/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/local/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/bin:/mnt/c/Users/Yelle/bin:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0:/mnt/c/windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts:/mnt/f/python:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/mnt/f/Git/usr/bin/vendor_perl:/mnt/f/Git/usr/bin/core_perl'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.914456] (-) TimerEvent: {}
+[3.015055] (-) TimerEvent: {}
+[3.115861] (-) TimerEvent: {}
+[3.216893] (-) TimerEvent: {}
+[3.284738] (cpp_pubsub) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/turtle_circle.dir/src/turtle_circle.cpp.o\n'}
+[3.317022] (-) TimerEvent: {}
+[3.417788] (-) TimerEvent: {}
+[3.518608] (-) TimerEvent: {}
+[3.619896] (-) TimerEvent: {}
+[3.720734] (-) TimerEvent: {}
+[3.821383] (-) TimerEvent: {}
+[3.922120] (-) TimerEvent: {}
+[4.022906] (-) TimerEvent: {}
+[4.123647] (-) TimerEvent: {}
+[4.224439] (-) TimerEvent: {}
+[4.325426] (-) TimerEvent: {}
+[4.426439] (-) TimerEvent: {}
+[4.527444] (-) TimerEvent: {}
+[4.628386] (-) TimerEvent: {}
+[4.729136] (-) TimerEvent: {}
+[4.830116] (-) TimerEvent: {}
+[4.931151] (-) TimerEvent: {}
+[5.031827] (-) TimerEvent: {}
+[5.132611] (-) TimerEvent: {}
+[5.233438] (-) TimerEvent: {}
+[5.263096] (cpp_pubsub) StderrLine: {'line': b'/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_circle.cpp: In constructor \xe2\x80\x98TurtleCircleNode::TurtleCircleNode(const string&)\xe2\x80\x99:\n'}
+[5.264263] (cpp_pubsub) StderrLine: {'line': b'/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_circle.cpp:16:56: error: expected primary-expression before numeric constant\n'}
+[5.264908] (cpp_pubsub) StderrLine: {'line': b'   16 |         timer_=this->create_wall_timer(chrono_literals 1000ms,bind(&TurtleCircleNode::time_callback,this))\n'}
+[5.265443] (cpp_pubsub) StderrLine: {'line': b'      |                                                        ^~~~~~\n'}
+[5.266455] (cpp_pubsub) StderrLine: {'line': b'/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_circle.cpp: In member function \xe2\x80\x98void TurtleCircleNode::time_callback()\xe2\x80\x99:\n'}
+[5.267401] (cpp_pubsub) StderrLine: {'line': b'/mnt/e/practice_ros2/day4_test/src/cpp_pubsub/src/turtle_circle.cpp:24:20: error: \xe2\x80\x98using SharedPtr = class std::shared_ptr<rclcpp::Publisher<geometry_msgs::msg::Twist_<std::allocator<void> > > >\xe2\x80\x99 {aka \xe2\x80\x98class std::shared_ptr<rclcpp::Publisher<geometry_msgs::msg::Twist_<std::allocator<void> > > >\xe2\x80\x99} has no member named \xe2\x80\x98publish\xe2\x80\x99\n'}
+[5.268754] (cpp_pubsub) StderrLine: {'line': b'   24 |         publisher_.publish(msg);\n'}
+[5.269352] (cpp_pubsub) StderrLine: {'line': b'      |                    ^~~~~~~\n'}
+[5.333644] (-) TimerEvent: {}
+[5.434378] (-) TimerEvent: {}
+[5.535526] (-) TimerEvent: {}
+[5.636188] (-) TimerEvent: {}
+[5.737743] (-) TimerEvent: {}
+[5.838449] (-) TimerEvent: {}
+[5.859939] (cpp_pubsub) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/turtle_circle.dir/build.make:76: CMakeFiles/turtle_circle.dir/src/turtle_circle.cpp.o] Error 1\n'}
+[5.864958] (cpp_pubsub) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/turtle_circle.dir/all] Error 2\n'}
+[5.866352] (cpp_pubsub) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[5.868145] (cpp_pubsub) CommandEnded: {'returncode': 2}
+[5.938560] (-) TimerEvent: {}
+[6.038982] (-) TimerEvent: {}
+[6.075082] (cpp_pubsub) JobEnded: {'identifier': 'cpp_pubsub', 'rc': 2}
+[6.086220] (-) EventReactorShutdown: {}

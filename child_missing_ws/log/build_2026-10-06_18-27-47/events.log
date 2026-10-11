@@ -1,0 +1,653 @@
+[0.000000] (-) TimerEvent: {}
+[0.000703] (status_interfaces) JobQueued: {'identifier': 'status_interfaces', 'dependencies': OrderedDict()}
+[0.000957] (status_display) JobQueued: {'identifier': 'status_display', 'dependencies': OrderedDict([('status_interfaces', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces')])}
+[0.001191] (status_display_py) JobQueued: {'identifier': 'status_display_py', 'dependencies': OrderedDict([('status_interfaces', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces')])}
+[0.001362] (status_publisher) JobQueued: {'identifier': 'status_publisher', 'dependencies': OrderedDict([('status_interfaces', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces')])}
+[0.001556] (status_interfaces) JobStarted: {'identifier': 'status_interfaces'}
+[0.098610] (-) TimerEvent: {}
+[0.199141] (-) TimerEvent: {}
+[0.300091] (-) TimerEvent: {}
+[0.400808] (-) TimerEvent: {}
+[0.501387] (-) TimerEvent: {}
+[0.585126] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'cmake'}
+[0.601516] (-) TimerEvent: {}
+[0.611050] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'build'}
+[0.616261] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-bdb86400-347f-4f62-8528-fea038322c1c.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/19_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/home/yelle/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-830fc57d2950d8eb.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88-1/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-c51a8d6343.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[0.701666] (-) TimerEvent: {}
+[0.802300] (-) TimerEvent: {}
+[0.902873] (-) TimerEvent: {}
+[1.003585] (-) TimerEvent: {}
+[1.104254] (-) TimerEvent: {}
+[1.204864] (-) TimerEvent: {}
+[1.305612] (-) TimerEvent: {}
+[1.406131] (-) TimerEvent: {}
+[1.506829] (-) TimerEvent: {}
+[1.583385] (status_interfaces) StdoutLine: {'line': b'[  3%] Built target status_interfaces__rs\n'}
+[1.606958] (-) TimerEvent: {}
+[1.628799] (status_interfaces) StdoutLine: {'line': b'[  6%] Built target status_interfaces__cpp\n'}
+[1.707178] (-) TimerEvent: {}
+[1.809429] (-) TimerEvent: {}
+[1.812453] (status_interfaces) StdoutLine: {'line': b'[ 15%] Built target status_interfaces__rosidl_generator_c\n'}
+[1.909554] (-) TimerEvent: {}
+[2.011879] (-) TimerEvent: {}
+[2.113275] (-) TimerEvent: {}
+[2.204820] (status_interfaces) StdoutLine: {'line': b'[ 28%] Built target status_interfaces__rosidl_typesupport_cpp\n'}
+[2.214610] (-) TimerEvent: {}
+[2.237006] (status_interfaces) StdoutLine: {'line': b'[ 34%] Built target status_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[2.314764] (-) TimerEvent: {}
+[2.367228] (status_interfaces) StdoutLine: {'line': b'[ 43%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[2.413805] (status_interfaces) StdoutLine: {'line': b'[ 53%] Built target status_interfaces__rosidl_typesupport_c\n'}
+[2.419036] (-) TimerEvent: {}
+[2.449287] (status_interfaces) StdoutLine: {'line': b'[ 62%] Built target status_interfaces__rosidl_typesupport_introspection_c\n'}
+[2.519170] (-) TimerEvent: {}
+[2.620351] (-) TimerEvent: {}
+[2.625737] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[2.720538] (-) TimerEvent: {}
+[2.783991] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target ament_cmake_python_copy_status_interfaces\n'}
+[2.820653] (-) TimerEvent: {}
+[2.849558] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces\n'}
+[2.920775] (-) TimerEvent: {}
+[3.021301] (-) TimerEvent: {}
+[3.121845] (-) TimerEvent: {}
+[3.134490] (status_interfaces) StdoutLine: {'line': b'[ 75%] Built target status_interfaces__py\n'}
+[3.221985] (-) TimerEvent: {}
+[3.322436] (-) TimerEvent: {}
+[3.422957] (-) TimerEvent: {}
+[3.523698] (-) TimerEvent: {}
+[3.549710] (status_interfaces) StdoutLine: {'line': b'[ 81%] Built target status_interfaces__rosidl_generator_py\n'}
+[3.623865] (-) TimerEvent: {}
+[3.724910] (-) TimerEvent: {}
+[3.826078] (-) TimerEvent: {}
+[3.882996] (status_interfaces) StdoutLine: {'line': b'[ 93%] Built target status_interfaces__rosidl_typesupport_c__pyext\n'}
+[3.883965] (status_interfaces) StdoutLine: {'line': b'[ 93%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[3.926196] (-) TimerEvent: {}
+[3.985749] (status_interfaces) StdoutLine: {'line': b'[100%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[4.026296] (-) TimerEvent: {}
+[4.126725] (-) TimerEvent: {}
+[4.227208] (-) TimerEvent: {}
+[4.327946] (-) TimerEvent: {}
+[4.435268] (-) TimerEvent: {}
+[4.535966] (-) TimerEvent: {}
+[4.636459] (-) TimerEvent: {}
+[4.737006] (-) TimerEvent: {}
+[4.837570] (-) TimerEvent: {}
+[4.938152] (-) TimerEvent: {}
+[5.038632] (-) TimerEvent: {}
+[5.139143] (-) TimerEvent: {}
+[5.239716] (-) TimerEvent: {}
+[5.340464] (-) TimerEvent: {}
+[5.441392] (-) TimerEvent: {}
+[5.583085] (-) TimerEvent: {}
+[5.683646] (-) TimerEvent: {}
+[5.784141] (-) TimerEvent: {}
+[5.884594] (-) TimerEvent: {}
+[5.985022] (-) TimerEvent: {}
+[6.085494] (-) TimerEvent: {}
+[6.186011] (-) TimerEvent: {}
+[6.286564] (-) TimerEvent: {}
+[6.387027] (-) TimerEvent: {}
+[6.487820] (-) TimerEvent: {}
+[6.588473] (-) TimerEvent: {}
+[6.688965] (-) TimerEvent: {}
+[6.789507] (-) TimerEvent: {}
+[6.890013] (-) TimerEvent: {}
+[6.990511] (-) TimerEvent: {}
+[7.091096] (-) TimerEvent: {}
+[7.191639] (-) TimerEvent: {}
+[7.292132] (-) TimerEvent: {}
+[7.392627] (-) TimerEvent: {}
+[7.493159] (-) TimerEvent: {}
+[7.593959] (-) TimerEvent: {}
+[7.694427] (-) TimerEvent: {}
+[7.707860] (status_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[7.711580] (status_interfaces) StdoutLine: {'line': b'writing status_interfaces.egg-info/PKG-INFO\n'}
+[7.716405] (status_interfaces) StdoutLine: {'line': b'writing dependency_links to status_interfaces.egg-info/dependency_links.txt\n'}
+[7.721798] (status_interfaces) StdoutLine: {'line': b'writing top-level names to status_interfaces.egg-info/top_level.txt\n'}
+[7.742020] (status_interfaces) StdoutLine: {'line': b"reading manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[7.765969] (status_interfaces) StdoutLine: {'line': b"writing manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[7.794558] (-) TimerEvent: {}
+[7.895020] (-) TimerEvent: {}
+[7.923106] (status_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_status_interfaces_egg\n'}
+[7.995160] (-) TimerEvent: {}
+[8.095702] (-) TimerEvent: {}
+[8.133790] (status_interfaces) CommandEnded: {'returncode': 0}
+[8.146434] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'install'}
+[8.195807] (-) TimerEvent: {}
+[8.253471] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces'], 'cwd': '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-bdb86400-347f-4f62-8528-fea038322c1c.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/19_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/home/yelle/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-830fc57d2950d8eb.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88-1/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-c51a8d6343.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/child_missing_ws/build/status_interfaces'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[8.295912] (-) TimerEvent: {}
+[8.343995] (status_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.369422] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces\n'}
+[8.381469] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.396031] (-) TimerEvent: {}
+[8.398990] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.423449] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.456433] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c\n'}
+[8.480151] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h\n'}
+[8.496165] (-) TimerEvent: {}
+[8.503732] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h\n'}
+[8.527568] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h\n'}
+[8.550524] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[8.573340] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h\n'}
+[8.587617] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/library_path.sh\n'}
+[8.596328] (-) TimerEvent: {}
+[8.611740] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/library_path.dsv\n'}
+[8.659274] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so\n'}
+[8.696471] (-) TimerEvent: {}
+[8.699114] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.718289] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.741431] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.771994] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h\n'}
+[8.791907] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[8.796574] (-) TimerEvent: {}
+[8.835328] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[8.889350] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.896707] (-) TimerEvent: {}
+[8.908855] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.934990] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.965068] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp\n'}
+[8.991325] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp\n'}
+[8.996815] (-) TimerEvent: {}
+[9.015419] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp\n'}
+[9.040900] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp\n'}
+[9.064634] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[9.082673] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp\n'}
+[9.095388] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[9.096910] (-) TimerEvent: {}
+[9.115737] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[9.134906] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[9.157316] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps\n'}
+[9.185092] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[9.197024] (-) TimerEvent: {}
+[9.202666] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[9.246253] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[9.284194] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[9.297258] (-) TimerEvent: {}
+[9.329520] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[9.368246] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[9.397426] (-) TimerEvent: {}
+[9.426601] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h\n'}
+[9.466430] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c\n'}
+[9.485671] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[9.497507] (-) TimerEvent: {}
+[9.574461] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[9.597650] (-) TimerEvent: {}
+[9.666965] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so\n'}
+[9.697789] (-) TimerEvent: {}
+[9.708309] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[9.727045] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[9.748904] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[9.779400] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[9.797904] (-) TimerEvent: {}
+[9.799705] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp\n'}
+[9.858644] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[9.898069] (-) TimerEvent: {}
+[9.942588] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so\n'}
+[9.979765] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh\n'}
+[9.994912] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv\n'}
+[9.998148] (-) TimerEvent: {}
+[10.008124] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info\n'}
+[10.033906] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[10.098315] (-) TimerEvent: {}
+[10.107667] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[10.198599] (-) TimerEvent: {}
+[10.233813] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[10.298726] (-) TimerEvent: {}
+[10.315744] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[10.382132] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces\n'}
+[10.398817] (-) TimerEvent: {}
+[10.403503] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so\n'}
+[10.418848] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg\n'}
+[10.447550] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py\n'}
+[10.469222] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c\n'}
+[10.487441] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py\n'}
+[10.498946] (-) TimerEvent: {}
+[10.505427] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.525273] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.540105] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.554789] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[10.570994] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[10.585444] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[10.599042] (-) TimerEvent: {}
+[10.599731] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py\n'}
+[10.699174] (-) TimerEvent: {}
+[10.799711] (-) TimerEvent: {}
+[10.900173] (-) TimerEvent: {}
+[11.000724] (-) TimerEvent: {}
+[11.101581] (-) TimerEvent: {}
+[11.202131] (-) TimerEvent: {}
+[11.302586] (-) TimerEvent: {}
+[11.403083] (-) TimerEvent: {}
+[11.503574] (-) TimerEvent: {}
+[11.604358] (-) TimerEvent: {}
+[11.708614] (-) TimerEvent: {}
+[11.816142] (-) TimerEvent: {}
+[11.916602] (-) TimerEvent: {}
+[12.017505] (-) TimerEvent: {}
+[12.117977] (-) TimerEvent: {}
+[12.218444] (-) TimerEvent: {}
+[12.318877] (-) TimerEvent: {}
+[12.419692] (-) TimerEvent: {}
+[12.520302] (-) TimerEvent: {}
+[12.620919] (-) TimerEvent: {}
+[12.721492] (-) TimerEvent: {}
+[12.821979] (-) TimerEvent: {}
+[12.908971] (status_interfaces) StdoutLine: {'line': b"Listing '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...\n"}
+[12.909703] (status_interfaces) StdoutLine: {'line': b"Listing '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...\n"}
+[12.922068] (-) TimerEvent: {}
+[13.009260] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.022239] (-) TimerEvent: {}
+[13.123273] (-) TimerEvent: {}
+[13.224534] (-) TimerEvent: {}
+[13.257016] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.324686] (-) TimerEvent: {}
+[13.387991] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.424901] (-) TimerEvent: {}
+[13.470976] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so\n'}
+[13.517770] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/rust_packages/status_interfaces\n'}
+[13.525022] (-) TimerEvent: {}
+[13.529360] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust\n'}
+[13.551766] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/build.rs\n'}
+[13.566903] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/Cargo.toml\n'}
+[13.580595] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src\n'}
+[13.605261] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src/lib.rs\n'}
+[13.622353] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src/msg\n'}
+[13.625110] (-) TimerEvent: {}
+[13.654676] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src/msg/rmw.rs\n'}
+[13.673422] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/rust/src/msg.rs\n'}
+[13.692432] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl\n'}
+[13.711135] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg\n'}
+[13.725222] (-) TimerEvent: {}
+[13.735051] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces\n'}
+[13.758949] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces\n'}
+[13.770385] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh\n'}
+[13.784692] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv\n'}
+[13.796916] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/path.sh\n'}
+[13.810975] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/environment/path.dsv\n'}
+[13.824369] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/local_setup.bash\n'}
+[13.825553] (-) TimerEvent: {}
+[13.841821] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/local_setup.sh\n'}
+[13.868123] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/local_setup.zsh\n'}
+[13.896975] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/local_setup.dsv\n'}
+[13.916596] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/package.dsv\n'}
+[13.925680] (-) TimerEvent: {}
+[13.982046] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces\n'}
+[14.019604] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake\n'}
+[14.025782] (-) TimerEvent: {}
+[14.065556] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[14.099681] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[14.122176] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[14.125880] (-) TimerEvent: {}
+[14.156496] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake\n'}
+[14.190527] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[14.212217] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[14.225980] (-) TimerEvent: {}
+[14.249832] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[14.271671] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[14.304066] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[14.325167] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[14.326072] (-) TimerEvent: {}
+[14.361422] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[14.381226] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[14.418770] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[14.426200] (-) TimerEvent: {}
+[14.442750] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[14.480837] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake\n'}
+[14.505071] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[14.519478] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[14.526296] (-) TimerEvent: {}
+[14.536088] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[14.555364] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[14.570700] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[14.584853] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[14.605777] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[14.625097] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[14.626390] (-) TimerEvent: {}
+[14.648875] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake\n'}
+[14.668731] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake\n'}
+[14.684822] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/share/status_interfaces/package.xml\n'}
+[14.703224] (status_interfaces) CommandEnded: {'returncode': 0}
+[14.726504] (-) TimerEvent: {}
+[14.827031] (-) TimerEvent: {}
+[14.927558] (-) TimerEvent: {}
+[15.028014] (-) TimerEvent: {}
+[15.128507] (-) TimerEvent: {}
+[15.229100] (-) TimerEvent: {}
+[15.329672] (-) TimerEvent: {}
+[15.430141] (-) TimerEvent: {}
+[15.530653] (-) TimerEvent: {}
+[15.631093] (-) TimerEvent: {}
+[15.731637] (-) TimerEvent: {}
+[15.814981] (status_interfaces) JobEnded: {'identifier': 'status_interfaces', 'rc': 0}
+[15.832193] (-) TimerEvent: {}
+[15.832873] (status_display) JobStarted: {'identifier': 'status_display'}
+[15.932362] (-) TimerEvent: {}
+[16.032957] (-) TimerEvent: {}
+[16.133371] (-) TimerEvent: {}
+[16.136365] (status_display_py) JobStarted: {'identifier': 'status_display_py'}
+[16.233510] (-) TimerEvent: {}
+[16.333960] (-) TimerEvent: {}
+[16.434520] (-) TimerEvent: {}
+[16.509362] (status_publisher) JobStarted: {'identifier': 'status_publisher'}
+[16.534643] (-) TimerEvent: {}
+[16.635117] (-) TimerEvent: {}
+[16.735736] (-) TimerEvent: {}
+[16.822347] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'cmake'}
+[16.835837] (-) TimerEvent: {}
+[16.836340] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'build'}
+[16.839627] (status_display) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/child_missing_ws/build/status_display', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/child_missing_ws/build/status_display', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib:/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-bdb86400-347f-4f62-8528-fea038322c1c.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/19_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/home/yelle/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-830fc57d2950d8eb.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88-1/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-c51a8d6343.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/child_missing_ws/build/status_display'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[16.935968] (-) TimerEvent: {}
+[17.036576] (-) TimerEvent: {}
+[17.137071] (-) TimerEvent: {}
+[17.237716] (-) TimerEvent: {}
+[17.338463] (-) TimerEvent: {}
+[17.439265] (-) TimerEvent: {}
+[17.539903] (-) TimerEvent: {}
+[17.640474] (-) TimerEvent: {}
+[17.741158] (-) TimerEvent: {}
+[17.841845] (-) TimerEvent: {}
+[17.942348] (-) TimerEvent: {}
+[18.043130] (-) TimerEvent: {}
+[18.144126] (-) TimerEvent: {}
+[18.244677] (-) TimerEvent: {}
+[18.345267] (-) TimerEvent: {}
+[18.446346] (-) TimerEvent: {}
+[18.547175] (-) TimerEvent: {}
+[18.647753] (-) TimerEvent: {}
+[18.748195] (-) TimerEvent: {}
+[18.848737] (-) TimerEvent: {}
+[18.949182] (-) TimerEvent: {}
+[19.050425] (-) TimerEvent: {}
+[19.151004] (-) TimerEvent: {}
+[19.251947] (-) TimerEvent: {}
+[19.352505] (-) TimerEvent: {}
+[19.453085] (-) TimerEvent: {}
+[19.553832] (-) TimerEvent: {}
+[19.655315] (-) TimerEvent: {}
+[19.756253] (-) TimerEvent: {}
+[19.856901] (-) TimerEvent: {}
+[19.957374] (-) TimerEvent: {}
+[20.057884] (-) TimerEvent: {}
+[20.158492] (-) TimerEvent: {}
+[20.258979] (-) TimerEvent: {}
+[20.359566] (-) TimerEvent: {}
+[20.460118] (-) TimerEvent: {}
+[20.560793] (-) TimerEvent: {}
+[20.661429] (-) TimerEvent: {}
+[20.761905] (-) TimerEvent: {}
+[20.862443] (-) TimerEvent: {}
+[20.962998] (-) TimerEvent: {}
+[21.063495] (-) TimerEvent: {}
+[21.164012] (-) TimerEvent: {}
+[21.264793] (-) TimerEvent: {}
+[21.365425] (-) TimerEvent: {}
+[21.465891] (-) TimerEvent: {}
+[21.566375] (-) TimerEvent: {}
+[21.666831] (-) TimerEvent: {}
+[21.767412] (-) TimerEvent: {}
+[21.867889] (-) TimerEvent: {}
+[21.968406] (-) TimerEvent: {}
+[22.068908] (-) TimerEvent: {}
+[22.169403] (-) TimerEvent: {}
+[22.269933] (-) TimerEvent: {}
+[22.370792] (-) TimerEvent: {}
+[22.471168] (status_display) StdoutLine: {'line': b'[100%] Built target QtDisplay\n'}
+[22.472532] (-) TimerEvent: {}
+[22.573038] (-) TimerEvent: {}
+[22.673826] (-) TimerEvent: {}
+[22.774989] (-) TimerEvent: {}
+[22.875611] (-) TimerEvent: {}
+[22.976199] (-) TimerEvent: {}
+[23.076705] (-) TimerEvent: {}
+[23.177293] (-) TimerEvent: {}
+[23.277865] (-) TimerEvent: {}
+[23.378332] (-) TimerEvent: {}
+[23.478810] (-) TimerEvent: {}
+[23.579301] (-) TimerEvent: {}
+[23.679766] (-) TimerEvent: {}
+[23.780309] (-) TimerEvent: {}
+[23.880806] (-) TimerEvent: {}
+[23.981362] (-) TimerEvent: {}
+[24.081829] (-) TimerEvent: {}
+[24.182344] (-) TimerEvent: {}
+[24.283284] (-) TimerEvent: {}
+[24.384039] (-) TimerEvent: {}
+[24.484590] (-) TimerEvent: {}
+[24.585145] (-) TimerEvent: {}
+[24.685826] (-) TimerEvent: {}
+[24.786361] (-) TimerEvent: {}
+[24.886878] (-) TimerEvent: {}
+[24.989130] (-) TimerEvent: {}
+[25.089596] (-) TimerEvent: {}
+[25.190047] (-) TimerEvent: {}
+[25.290643] (-) TimerEvent: {}
+[25.391156] (-) TimerEvent: {}
+[25.491768] (-) TimerEvent: {}
+[25.592289] (-) TimerEvent: {}
+[25.692932] (-) TimerEvent: {}
+[25.793463] (-) TimerEvent: {}
+[25.893918] (-) TimerEvent: {}
+[25.994409] (-) TimerEvent: {}
+[26.094988] (-) TimerEvent: {}
+[26.195494] (-) TimerEvent: {}
+[26.296018] (-) TimerEvent: {}
+[26.397800] (-) TimerEvent: {}
+[26.498268] (-) TimerEvent: {}
+[26.598724] (-) TimerEvent: {}
+[26.699369] (-) TimerEvent: {}
+[26.800002] (-) TimerEvent: {}
+[26.901047] (-) TimerEvent: {}
+[27.001573] (-) TimerEvent: {}
+[27.102072] (-) TimerEvent: {}
+[27.203010] (-) TimerEvent: {}
+[27.303658] (-) TimerEvent: {}
+[27.404169] (-) TimerEvent: {}
+[27.504749] (-) TimerEvent: {}
+[27.603289] (status_display) CommandEnded: {'returncode': 0}
+[27.604834] (-) TimerEvent: {}
+[27.615864] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'install'}
+[27.619352] (status_display) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/e/practice_ros2/child_missing_ws/build/status_display'], 'cwd': '/mnt/e/practice_ros2/child_missing_ws/build/status_display', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib:/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-bdb86400-347f-4f62-8528-fea038322c1c.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/19_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/home/yelle/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-830fc57d2950d8eb.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88-1/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-c51a8d6343.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/child_missing_ws/build/status_display'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[27.704980] (-) TimerEvent: {}
+[27.738029] (status_display) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[27.774833] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/lib/status_display/QtDisplay\n'}
+[27.805092] (-) TimerEvent: {}
+[27.835488] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display\n'}
+[27.863221] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display\n'}
+[27.879019] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh\n'}
+[27.896476] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv\n'}
+[27.905184] (-) TimerEvent: {}
+[27.908469] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/environment/path.sh\n'}
+[27.942442] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/environment/path.dsv\n'}
+[27.963932] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/local_setup.bash\n'}
+[27.983890] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/local_setup.sh\n'}
+[28.003431] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/local_setup.zsh\n'}
+[28.005308] (-) TimerEvent: {}
+[28.048424] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/local_setup.dsv\n'}
+[28.094477] (status_display) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/package.dsv\n'}
+[28.105437] (-) TimerEvent: {}
+[28.207216] (-) TimerEvent: {}
+[28.219828] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/ament_index/resource_index/packages/status_display\n'}
+[28.281459] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake\n'}
+[28.307306] (-) TimerEvent: {}
+[28.322138] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake\n'}
+[28.369055] (status_display) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/child_missing_ws/install/status_display/share/status_display/package.xml\n'}
+[28.398745] (status_display) CommandEnded: {'returncode': 0}
+[28.409937] (-) TimerEvent: {}
+[28.511276] (-) TimerEvent: {}
+[28.611865] (-) TimerEvent: {}
+[28.714789] (-) TimerEvent: {}
+[28.815374] (-) TimerEvent: {}
+[28.916606] (-) TimerEvent: {}
+[29.018891] (-) TimerEvent: {}
+[29.119286] (-) TimerEvent: {}
+[29.199584] (status_display) JobEnded: {'identifier': 'status_display', 'rc': 0}
+[29.219411] (-) TimerEvent: {}
+[29.319842] (-) TimerEvent: {}
+[29.420792] (-) TimerEvent: {}
+[29.521691] (-) TimerEvent: {}
+[29.622276] (-) TimerEvent: {}
+[29.723213] (-) TimerEvent: {}
+[29.823768] (-) TimerEvent: {}
+[29.924225] (-) TimerEvent: {}
+[30.025033] (-) TimerEvent: {}
+[30.125652] (-) TimerEvent: {}
+[30.226225] (-) TimerEvent: {}
+[30.326835] (-) TimerEvent: {}
+[30.427396] (-) TimerEvent: {}
+[30.527914] (-) TimerEvent: {}
+[30.628467] (-) TimerEvent: {}
+[30.729349] (-) TimerEvent: {}
+[30.829868] (-) TimerEvent: {}
+[30.930898] (-) TimerEvent: {}
+[31.031414] (-) TimerEvent: {}
+[31.131830] (-) TimerEvent: {}
+[31.232518] (-) TimerEvent: {}
+[31.332973] (-) TimerEvent: {}
+[31.433429] (-) TimerEvent: {}
+[31.534024] (-) TimerEvent: {}
+[31.634487] (-) TimerEvent: {}
+[31.735518] (-) TimerEvent: {}
+[31.836034] (-) TimerEvent: {}
+[31.936643] (-) TimerEvent: {}
+[32.037177] (-) TimerEvent: {}
+[32.137675] (-) TimerEvent: {}
+[32.238194] (-) TimerEvent: {}
+[32.339016] (-) TimerEvent: {}
+[32.439742] (-) TimerEvent: {}
+[32.540642] (-) TimerEvent: {}
+[32.641217] (-) TimerEvent: {}
+[32.741727] (-) TimerEvent: {}
+[32.842244] (-) TimerEvent: {}
+[32.942673] (-) TimerEvent: {}
+[33.043465] (-) TimerEvent: {}
+[33.144057] (-) TimerEvent: {}
+[33.244551] (-) TimerEvent: {}
+[33.345089] (-) TimerEvent: {}
+[33.445679] (-) TimerEvent: {}
+[33.546085] (-) TimerEvent: {}
+[33.646609] (-) TimerEvent: {}
+[33.747249] (-) TimerEvent: {}
+[33.847752] (-) TimerEvent: {}
+[33.948427] (-) TimerEvent: {}
+[34.049370] (-) TimerEvent: {}
+[34.149838] (-) TimerEvent: {}
+[34.250250] (-) TimerEvent: {}
+[34.314724] (status_display_py) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/status_display_py', 'build', '--build-base', '/mnt/e/practice_ros2/child_missing_ws/build/status_display_py/build', 'install', '--record', '/mnt/e/practice_ros2/child_missing_ws/build/status_display_py/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/mnt/e/practice_ros2/child_missing_ws/src/status_display_py', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yelle', 'GIT_ASKPASS': '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib:/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/yelle', 'OLDPWD': '/mnt/e/practice_ros2', 'TERM_PROGRAM_VERSION': '1.140.0', 'VSCODE_IPC_HOOK_CLI': '/mnt/wslg/runtime-dir/vscode-ipc-bdb86400-347f-4f62-8528-fea038322c1c.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/e/ROS2/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'yelle', 'NAME': 'localhost', 'WSL_INTEROP': '/run/WSL/19_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/home/yelle/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/mnt/wslg/runtime-dir', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-830fc57d2950d8eb.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88-1/ms-python.python/pythonrc.py', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/mnt/wslg/runtime-dir/vscode-git-c51a8d6343.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/mnt/e/practice_ros2/child_missing_ws/build/status_display_py', 'COPILOT_DEBUG_NONCE': '16bded7a2933491874b4262f2c4d1054', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/e/practice_ros2/child_missing_ws/build/status_display_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages:/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}, 'shell': False}
+[34.350376] (-) TimerEvent: {}
+[34.450851] (-) TimerEvent: {}
+[34.551393] (-) TimerEvent: {}
+[34.556397] (status_publisher) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/status_publisher', 'build', '--build-base', '/mnt/e/practice_ros2/child_missing_ws/build/status_publisher/build', 'install', '--record', '/mnt/e/practice_ros2/child_missing_ws/build/status_publisher/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/mnt/e/practice_ros2/child_missing_ws/src/status_publisher', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'yelle', 'GIT_ASKPASS': '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/lib:/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/yelle', 'OLDPWD': '/mnt/e/practice_ros2', 'TERM_PROGRAM_VERSION': '1.140.0', 'VSCODE_IPC_HOOK_CLI': '/mnt/wslg/runtime-dir/vscode-ipc-bdb86400-347f-4f62-8528-fea038322c1c.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/e/ROS2/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'yelle', 'NAME': 'localhost', 'WSL_INTEROP': '/run/WSL/19_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/home/yelle/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/mnt/wslg/runtime-dir', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-830fc57d2950d8eb.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88-1/ms-python.python/pythonrc.py', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/mnt/wslg/runtime-dir/vscode-git-c51a8d6343.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/mnt/e/practice_ros2/child_missing_ws/build/status_publisher', 'COPILOT_DEBUG_NONCE': '16bded7a2933491874b4262f2c4d1054', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/e/practice_ros2/child_missing_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages:/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}, 'shell': False}
+[34.651519] (-) TimerEvent: {}
+[34.752086] (-) TimerEvent: {}
+[34.852695] (-) TimerEvent: {}
+[34.953461] (-) TimerEvent: {}
+[35.054179] (-) TimerEvent: {}
+[35.154685] (-) TimerEvent: {}
+[35.255231] (-) TimerEvent: {}
+[35.355750] (-) TimerEvent: {}
+[35.456733] (-) TimerEvent: {}
+[35.557292] (-) TimerEvent: {}
+[35.658247] (-) TimerEvent: {}
+[35.759060] (-) TimerEvent: {}
+[35.859572] (-) TimerEvent: {}
+[35.960082] (-) TimerEvent: {}
+[36.060617] (-) TimerEvent: {}
+[36.161220] (-) TimerEvent: {}
+[36.262083] (-) TimerEvent: {}
+[36.362863] (-) TimerEvent: {}
+[36.463464] (-) TimerEvent: {}
+[36.564034] (-) TimerEvent: {}
+[36.665211] (-) TimerEvent: {}
+[36.765905] (-) TimerEvent: {}
+[36.867509] (-) TimerEvent: {}
+[36.968428] (-) TimerEvent: {}
+[37.069324] (-) TimerEvent: {}
+[37.170170] (-) TimerEvent: {}
+[37.271064] (-) TimerEvent: {}
+[37.371545] (-) TimerEvent: {}
+[37.473579] (-) TimerEvent: {}
+[37.574188] (-) TimerEvent: {}
+[37.678343] (-) TimerEvent: {}
+[37.779577] (-) TimerEvent: {}
+[37.880275] (-) TimerEvent: {}
+[37.980735] (-) TimerEvent: {}
+[38.081314] (-) TimerEvent: {}
+[38.181896] (-) TimerEvent: {}
+[38.282421] (-) TimerEvent: {}
+[38.383036] (-) TimerEvent: {}
+[38.483515] (-) TimerEvent: {}
+[38.584018] (-) TimerEvent: {}
+[38.685036] (-) TimerEvent: {}
+[38.785634] (-) TimerEvent: {}
+[38.886180] (-) TimerEvent: {}
+[38.988027] (-) TimerEvent: {}
+[39.088807] (-) TimerEvent: {}
+[39.189366] (-) TimerEvent: {}
+[39.290215] (-) TimerEvent: {}
+[39.391212] (-) TimerEvent: {}
+[39.491662] (-) TimerEvent: {}
+[39.592213] (-) TimerEvent: {}
+[39.595399] (status_display_py) StdoutLine: {'line': b'running egg_info\n'}
+[39.600623] (status_display_py) StdoutLine: {'line': b'writing ../../build/status_display_py/status_display_py.egg-info/PKG-INFO\n'}
+[39.607471] (status_display_py) StdoutLine: {'line': b'writing dependency_links to ../../build/status_display_py/status_display_py.egg-info/dependency_links.txt\n'}
+[39.614079] (status_display_py) StdoutLine: {'line': b'writing entry points to ../../build/status_display_py/status_display_py.egg-info/entry_points.txt\n'}
+[39.618628] (status_display_py) StdoutLine: {'line': b'writing requirements to ../../build/status_display_py/status_display_py.egg-info/requires.txt\n'}
+[39.621793] (status_display_py) StdoutLine: {'line': b'writing top-level names to ../../build/status_display_py/status_display_py.egg-info/top_level.txt\n'}
+[39.656307] (status_display_py) StdoutLine: {'line': b"reading manifest file '../../build/status_display_py/status_display_py.egg-info/SOURCES.txt'\n"}
+[39.692335] (-) TimerEvent: {}
+[39.745628] (status_display_py) StdoutLine: {'line': b"writing manifest file '../../build/status_display_py/status_display_py.egg-info/SOURCES.txt'\n"}
+[39.749540] (status_display_py) StdoutLine: {'line': b'running build\n'}
+[39.750534] (status_display_py) StdoutLine: {'line': b'running build_py\n'}
+[39.764244] (status_display_py) StdoutLine: {'line': b'copying status_display_py/status_display_node.py -> /mnt/e/practice_ros2/child_missing_ws/build/status_display_py/build/lib/status_display_py\n'}
+[39.790231] (status_display_py) StdoutLine: {'line': b'running install\n'}
+[39.790856] (status_display_py) StdoutLine: {'line': b'running install_lib\n'}
+[39.794570] (-) TimerEvent: {}
+[39.851941] (status_display_py) StdoutLine: {'line': b'copying /mnt/e/practice_ros2/child_missing_ws/build/status_display_py/build/lib/status_display_py/status_display_node.py -> /mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages/status_display_py\n'}
+[39.889773] (status_publisher) StdoutLine: {'line': b'running egg_info\n'}
+[39.894693] (-) TimerEvent: {}
+[39.895762] (status_publisher) StdoutLine: {'line': b'writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO\n'}
+[39.904646] (status_publisher) StdoutLine: {'line': b'writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt\n'}
+[39.911672] (status_publisher) StdoutLine: {'line': b'writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt\n'}
+[39.916752] (status_publisher) StdoutLine: {'line': b'writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt\n'}
+[39.940082] (status_publisher) StdoutLine: {'line': b'writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt\n'}
+[39.976783] (status_publisher) StdoutLine: {'line': b"reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[39.987732] (status_display_py) StdoutLine: {'line': b'byte-compiling /mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages/status_display_py/status_display_node.py to status_display_node.cpython-310.pyc\n'}
+[39.994794] (-) TimerEvent: {}
+[40.024181] (status_publisher) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[40.038777] (status_display_py) StdoutLine: {'line': b'running install_data\n'}
+[40.045475] (status_publisher) StdoutLine: {'line': b"writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[40.048777] (status_publisher) StdoutLine: {'line': b'running build\n'}
+[40.051631] (status_publisher) StdoutLine: {'line': b'running build_py\n'}
+[40.068847] (status_display_py) StdoutLine: {'line': b'running install_egg_info\n'}
+[40.083313] (status_publisher) StdoutLine: {'line': b'running install\n'}
+[40.084721] (status_publisher) StdoutLine: {'line': b'running install_lib\n'}
+[40.094890] (-) TimerEvent: {}
+[40.121487] (status_display_py) StdoutLine: {'line': b"removing '/mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages/status_display_py-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[40.175832] (status_display_py) StdoutLine: {'line': b'Copying ../../build/status_display_py/status_display_py.egg-info to /mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages/status_display_py-0.0.0-py3.10.egg-info\n'}
+[40.194989] (-) TimerEvent: {}
+[40.211120] (status_publisher) StdoutLine: {'line': b'running install_data\n'}
+[40.234595] (status_publisher) StdoutLine: {'line': b'running install_egg_info\n'}
+[40.286204] (status_publisher) StdoutLine: {'line': b"removing '/mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[40.295090] (-) TimerEvent: {}
+[40.336329] (status_publisher) StdoutLine: {'line': b'Copying ../../build/status_publisher/status_publisher.egg-info to /mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info\n'}
+[40.395253] (-) TimerEvent: {}
+[40.405307] (status_display_py) StdoutLine: {'line': b'running install_scripts\n'}
+[40.495412] (-) TimerEvent: {}
+[40.596625] (-) TimerEvent: {}
+[40.628120] (status_publisher) StdoutLine: {'line': b'running install_scripts\n'}
+[40.696760] (-) TimerEvent: {}
+[40.797308] (-) TimerEvent: {}
+[40.847466] (status_display_py) StdoutLine: {'line': b'Installing sys_status_display script to /mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/status_display_py\n'}
+[40.865179] (status_display_py) StdoutLine: {'line': b"writing list of installed files to '/mnt/e/practice_ros2/child_missing_ws/build/status_display_py/install.log'\n"}
+[40.888645] (status_display_py) CommandEnded: {'returncode': 0}
+[40.897453] (-) TimerEvent: {}
+[40.997998] (-) TimerEvent: {}
+[41.033081] (status_publisher) StdoutLine: {'line': b'Installing sys_status_pub script to /mnt/e/practice_ros2/child_missing_ws/install/status_publisher/lib/status_publisher\n'}
+[41.044593] (status_publisher) StdoutLine: {'line': b"writing list of installed files to '/mnt/e/practice_ros2/child_missing_ws/build/status_publisher/install.log'\n"}
+[41.098133] (-) TimerEvent: {}
+[41.128384] (status_display_py) JobEnded: {'identifier': 'status_display_py', 'rc': 0}
+[41.135538] (status_publisher) CommandEnded: {'returncode': 0}
+[41.198274] (-) TimerEvent: {}
+[41.298958] (-) TimerEvent: {}
+[41.399791] (-) TimerEvent: {}
+[41.433158] (status_publisher) JobEnded: {'identifier': 'status_publisher', 'rc': 0}
+[41.439012] (-) EventReactorShutdown: {}

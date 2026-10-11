@@ -1,0 +1,52 @@
+[0.210s] Invoking command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/demo_cpp_pkg -- -j24 -l24
+[1.278s] Consolidate compiler generated dependencies of target contorl
+[1.307s] Consolidate compiler generated dependencies of target patrol
+[1.401s] [ 25%] Building CXX object CMakeFiles/contorl.dir/src/contorl.cpp.o
+[1.420s] [ 50%] Building CXX object CMakeFiles/patrol.dir/src/patrol.cpp.o
+[4.877s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp: In constructor ‘TurtleControlNode::TurtleControlNode(const string&)’:
+[4.879s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:24:9: error: ‘svc_’ was not declared in this scope
+[4.879s]    24 |         svc_=this->create_service<Patrol>("Patrol",[&](const Patrol::Request::SharedPtr request, const Patrol::Response::SharedPtr response)->void
+[4.880s]       |         ^~~~
+[4.883s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp: In lambda function:
+[4.884s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:26:28: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_x’
+[4.884s]    26 |             if ((0<request.target_x&&request.target_x<10)&&(0<request.target_y&&request.target_y<10))
+[4.885s]       |                            ^~~~~~~~
+[4.886s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:26:46: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_x’
+[4.886s]    26 |             if ((0<request.target_x&&request.target_x<10)&&(0<request.target_y&&request.target_y<10))
+[4.887s]       |                                              ^~~~~~~~
+[4.888s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:26:71: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_y’
+[4.889s]    26 |             if ((0<request.target_x&&request.target_x<10)&&(0<request.target_y&&request.target_y<10))
+[4.889s]       |                                                                       ^~~~~~~~
+[4.890s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:26:89: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_y’
+[4.890s]    26 |             if ((0<request.target_x&&request.target_x<10)&&(0<request.target_y&&request.target_y<10))
+[4.891s]       |                                                                                         ^~~~~~~~
+[4.892s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:28:41: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_x’
+[4.892s]    28 |                 this->target_x_=request.target_x;
+[4.893s]       |                                         ^~~~~~~~
+[4.894s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:29:41: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_y’
+[4.894s]    29 |                 this->target_y_=request.target_y;
+[4.895s]       |                                         ^~~~~~~~
+[4.925s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/patrol.cpp: In lambda function:
+[4.926s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/patrol.cpp:32:27: error: ‘class TurtleControlNode’ has no member named ‘patrol_client_’
+[4.927s]    32 |             while (!this->patrol_client_->wait_for_service(std::chrono::seconds(1)))
+[4.929s]       |                           ^~~~~~~~~~~~~~
+[4.930s] /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/patrol.cpp:41:54: error: no matching function for call to ‘TurtleControlNode::make_shared<chapt4_interfaces::srv::Patrol::Request>()’
+[4.930s]    41 |             auto request=make_shared<Patrol::Request>();
+[4.932s]       |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+[4.933s] In file included from /opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35,
+[4.933s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34,
+[4.934s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+[4.935s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+[4.935s]                  from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+[4.936s]                  from /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/patrol.cpp:1:
+[4.937s] /opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3: note: candidate: ‘static std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> >}]’
+[4.937s]    80 |   RCLCPP_SMART_PTR_DEFINITIONS(Node)
+[4.938s]       |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[4.938s] /opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3: note:   candidate expects 1 argument, 0 provided
+[7.145s] gmake[2]: *** [CMakeFiles/contorl.dir/build.make:76: CMakeFiles/contorl.dir/src/contorl.cpp.o] Error 1
+[7.148s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/contorl.dir/all] Error 2
+[7.149s] gmake[1]: *** Waiting for unfinished jobs....
+[7.259s] gmake[2]: *** [CMakeFiles/patrol.dir/build.make:76: CMakeFiles/patrol.dir/src/patrol.cpp.o] Error 1
+[7.264s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/patrol.dir/all] Error 2
+[7.266s] gmake: *** [Makefile:146: all] Error 2
+[7.268s] Invoked command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg' returned '2': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/demo_cpp_pkg -- -j24 -l24

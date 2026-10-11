@@ -1,0 +1,52 @@
+[0.242s] Invoking command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/demo_cpp_pkg -- -j24 -l24
+[0.568s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.134s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.325s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.327s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.332s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.346s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.362s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.398s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.406s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[8.219s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.292s] -- Found chapt4_interfaces: 0.0.0 (/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[8.768s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[8.799s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[9.525s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[9.526s] -- Configured cppcheck include dirs: 
+[9.526s] -- Configured cppcheck exclude dirs and/or files: 
+[9.613s] -- Added test 'lint_cmake' to check CMake code style
+[9.884s] -- Added test 'uncrustify' to check C / C++ code style
+[9.884s] -- Configured uncrustify additional arguments: 
+[9.911s] -- Added test 'xmllint' to check XML markup files
+[9.978s] -- Configuring done
+[10.761s] -- Generating done
+[11.013s] -- Build files have been written to: /mnt/e/practice_ros2/test1/build/demo_cpp_pkg
+[11.745s] Consolidate compiler generated dependencies of target patrol
+[11.751s] Consolidate compiler generated dependencies of target contorl
+[11.835s] [ 25%] Building CXX object CMakeFiles/patrol.dir/src/patrol.cpp.o
+[11.872s] [ 75%] Built target contorl
+[20.952s] [100%] Linking CXX executable patrol
+[23.703s] [100%] Built target patrol
+[23.979s] Invoked command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg' returned '0': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/demo_cpp_pkg -- -j24 -l24
+[24.042s] Invoking command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /mnt/e/practice_ros2/test1/build/demo_cpp_pkg
+[24.312s] -- Install configuration: ""
+[24.410s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/lib/demo_cpp_pkg/contorl
+[24.583s] -- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/lib/demo_cpp_pkg/patrol
+[24.890s] -- Set runtime path of "/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/lib/demo_cpp_pkg/patrol" to ""
+[24.957s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_pkg
+[25.002s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_pkg
+[25.019s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.sh
+[25.038s] -- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.dsv
+[25.086s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.sh
+[25.101s] -- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.dsv
+[25.226s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.bash
+[25.252s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.sh
+[25.268s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.zsh
+[25.282s] -- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.dsv
+[25.327s] -- Installing: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.dsv
+[25.382s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/ament_index/resource_index/packages/demo_cpp_pkg
+[25.398s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig.cmake
+[25.414s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig-version.cmake
+[25.429s] -- Up-to-date: /mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.xml
+[25.437s] Invoked command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg' returned '0': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/test1/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /mnt/e/practice_ros2/test1/build/demo_cpp_pkg

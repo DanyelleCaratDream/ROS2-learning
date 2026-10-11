@@ -1,0 +1,7 @@
+/usr/bin/ld: CMakeFiles/writer.dir/src/writer_node.cpp.o: in function `WriterNode::WriterNode(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)':
+writer_node.cpp:(.text._ZN10WriterNodeC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_iS7_[_ZN10WriterNodeC5ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_iS7_]+0x62): undefined reference to `PersonNode::PersonNode(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/writer.dir/build.make:151: writer] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/writer.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

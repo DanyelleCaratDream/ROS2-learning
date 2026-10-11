@@ -1,0 +1,4 @@
+[console_scripts]
+py_pub = py_pubsub.pub_node:main
+py_sub = py_pubsub.sub_node:main
+

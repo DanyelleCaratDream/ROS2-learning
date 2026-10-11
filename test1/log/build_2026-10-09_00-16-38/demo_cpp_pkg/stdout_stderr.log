@@ -1,0 +1,50 @@
+Consolidate compiler generated dependencies of target contorl
+Consolidate compiler generated dependencies of target patrol
+[ 25%] Building CXX object CMakeFiles/contorl.dir/src/contorl.cpp.o
+[ 50%] Building CXX object CMakeFiles/patrol.dir/src/patrol.cpp.o
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp: In constructor ‘TurtleControlNode::TurtleControlNode(const string&)’:
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:24:9: error: ‘svc_’ was not declared in this scope
+   24 |         svc_=this->create_service<Patrol>("Patrol",[&](const Patrol::Request::SharedPtr request, const Patrol::Response::SharedPtr response)->void
+      |         ^~~~
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp: In lambda function:
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:26:28: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_x’
+   26 |             if ((0<request.target_x&&request.target_x<10)&&(0<request.target_y&&request.target_y<10))
+      |                            ^~~~~~~~
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:26:46: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_x’
+   26 |             if ((0<request.target_x&&request.target_x<10)&&(0<request.target_y&&request.target_y<10))
+      |                                              ^~~~~~~~
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:26:71: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_y’
+   26 |             if ((0<request.target_x&&request.target_x<10)&&(0<request.target_y&&request.target_y<10))
+      |                                                                       ^~~~~~~~
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:26:89: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_y’
+   26 |             if ((0<request.target_x&&request.target_x<10)&&(0<request.target_y&&request.target_y<10))
+      |                                                                                         ^~~~~~~~
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:28:41: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_x’
+   28 |                 this->target_x_=request.target_x;
+      |                                         ^~~~~~~~
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/contorl.cpp:29:41: error: ‘const SharedPtr’ {aka ‘const class std::shared_ptr<chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> > >’} has no member named ‘target_y’
+   29 |                 this->target_y_=request.target_y;
+      |                                         ^~~~~~~~
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/patrol.cpp: In lambda function:
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/patrol.cpp:32:27: error: ‘class TurtleControlNode’ has no member named ‘patrol_client_’
+   32 |             while (!this->patrol_client_->wait_for_service(std::chrono::seconds(1)))
+      |                           ^~~~~~~~~~~~~~
+/mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/patrol.cpp:41:54: error: no matching function for call to ‘TurtleControlNode::make_shared<chapt4_interfaces::srv::Patrol::Request>()’
+   41 |             auto request=make_shared<Patrol::Request>();
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+                 from /mnt/e/practice_ros2/test1/src/demo_cpp_pkg/src/patrol.cpp:1:
+/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3: note: candidate: ‘static std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {chapt4_interfaces::srv::Patrol_Request_<std::allocator<void> >}]’
+   80 |   RCLCPP_SMART_PTR_DEFINITIONS(Node)
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3: note:   candidate expects 1 argument, 0 provided
+gmake[2]: *** [CMakeFiles/contorl.dir/build.make:76: CMakeFiles/contorl.dir/src/contorl.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/contorl.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/patrol.dir/build.make:76: CMakeFiles/patrol.dir/src/patrol.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/patrol.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

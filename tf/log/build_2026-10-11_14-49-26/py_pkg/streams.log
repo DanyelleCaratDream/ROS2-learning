@@ -1,0 +1,32 @@
+[15.625s] Invoking command in '/mnt/e/practice_ros2/tf/src/py_pkg': PYTHONPATH=/mnt/e/practice_ros2/tf/build/py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pkg build --build-base /mnt/e/practice_ros2/tf/build/py_pkg/build install --record /mnt/e/practice_ros2/tf/build/py_pkg/install.log --single-version-externally-managed install_data
+[20.839s] running egg_info
+[20.845s] writing ../../build/py_pkg/py_pkg.egg-info/PKG-INFO
+[20.853s] writing dependency_links to ../../build/py_pkg/py_pkg.egg-info/dependency_links.txt
+[20.861s] writing entry points to ../../build/py_pkg/py_pkg.egg-info/entry_points.txt
+[20.869s] writing requirements to ../../build/py_pkg/py_pkg.egg-info/requires.txt
+[20.872s] writing top-level names to ../../build/py_pkg/py_pkg.egg-info/top_level.txt
+[20.946s] reading manifest file '../../build/py_pkg/py_pkg.egg-info/SOURCES.txt'
+[21.019s] adding license file 'LICENSE'
+[21.039s] writing manifest file '../../build/py_pkg/py_pkg.egg-info/SOURCES.txt'
+[21.042s] running build
+[21.043s] running build_py
+[21.057s] copying py_pkg/dynamic.py -> /mnt/e/practice_ros2/tf/build/py_pkg/build/lib/py_pkg
+[21.079s] copying py_pkg/echo.py -> /mnt/e/practice_ros2/tf/build/py_pkg/build/lib/py_pkg
+[21.100s] copying py_pkg/static.py -> /mnt/e/practice_ros2/tf/build/py_pkg/build/lib/py_pkg
+[21.132s] running install
+[21.133s] running install_lib
+[21.165s] copying /mnt/e/practice_ros2/tf/build/py_pkg/build/lib/py_pkg/dynamic.py -> /mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages/py_pkg
+[21.195s] copying /mnt/e/practice_ros2/tf/build/py_pkg/build/lib/py_pkg/echo.py -> /mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages/py_pkg
+[21.223s] copying /mnt/e/practice_ros2/tf/build/py_pkg/build/lib/py_pkg/static.py -> /mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages/py_pkg
+[21.308s] byte-compiling /mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages/py_pkg/dynamic.py to dynamic.cpython-310.pyc
+[21.356s] byte-compiling /mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages/py_pkg/echo.py to echo.cpython-310.pyc
+[21.431s] byte-compiling /mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages/py_pkg/static.py to static.cpython-310.pyc
+[21.482s] running install_data
+[21.514s] running install_egg_info
+[21.574s] removing '/mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages/py_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[21.652s] Copying ../../build/py_pkg/py_pkg.egg-info to /mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages/py_pkg-0.0.0-py3.10.egg-info
+[21.991s] running install_scripts
+[22.462s] Installing dynamic script to /mnt/e/practice_ros2/tf/install/py_pkg/lib/py_pkg
+[22.488s] Installing static script to /mnt/e/practice_ros2/tf/install/py_pkg/lib/py_pkg
+[22.515s] writing list of installed files to '/mnt/e/practice_ros2/tf/build/py_pkg/install.log'
+[22.541s] Invoked command in '/mnt/e/practice_ros2/tf/src/py_pkg' returned '0': PYTHONPATH=/mnt/e/practice_ros2/tf/build/py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/tf/install/py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pkg build --build-base /mnt/e/practice_ros2/tf/build/py_pkg/build install --record /mnt/e/practice_ros2/tf/build/py_pkg/install.log --single-version-externally-managed install_data

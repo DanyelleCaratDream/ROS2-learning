@@ -1,0 +1,22 @@
+Consolidate compiler generated dependencies of target static
+[ 50%] Building CXX object CMakeFiles/static.dir/src/static.cpp.o
+[100%] Linking CXX executable static
+[100%] Built target static
+-- Install configuration: ""
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/lib/cpp_pkg/static
+-- Set runtime path of "/mnt/e/practice_ros2/tf/install/cpp_pkg/lib/cpp_pkg/static" to ""
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/package_run_dependencies/cpp_pkg
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/parent_prefix_path/cpp_pkg
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/ament_prefix_path.sh
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/ament_prefix_path.dsv
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/path.sh
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/environment/path.dsv
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.bash
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.sh
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.zsh
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/local_setup.dsv
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/package.dsv
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/ament_index/resource_index/packages/cpp_pkg
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/cmake/cpp_pkgConfig.cmake
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/cmake/cpp_pkgConfig-version.cmake
+-- Installing: /mnt/e/practice_ros2/tf/install/cpp_pkg/share/cpp_pkg/package.xml

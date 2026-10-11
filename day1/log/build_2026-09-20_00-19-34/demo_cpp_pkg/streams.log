@@ -1,0 +1,72 @@
+[0.541s] Invoking command in '/mnt/e/test02/day1/build/demo_cpp_pkg': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/test02/day1/build/demo_cpp_pkg -- -j24 -l24
+[0.979s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.975s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[6.392s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[6.394s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[6.399s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.454s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.506s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.645s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.696s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[6.764s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[6.807s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[9.548s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[9.549s] -- Configured cppcheck include dirs: 
+[9.550s] -- Configured cppcheck exclude dirs and/or files: 
+[9.659s] -- Added test 'lint_cmake' to check CMake code style
+[10.001s] -- Added test 'uncrustify' to check C / C++ code style
+[10.002s] -- Configured uncrustify additional arguments: 
+[10.046s] -- Added test 'xmllint' to check XML markup files
+[10.111s] -- Configuring done
+[10.651s] -- Generating done
+[11.011s] -- Build files have been written to: /mnt/e/test02/day1/build/demo_cpp_pkg
+[11.262s] [35m[1mConsolidate compiler generated dependencies of target nodybody[0m
+[11.266s] [35m[1mConsolidate compiler generated dependencies of target person[0m
+[11.588s] [ 16%] [32mBuilding CXX object CMakeFiles/writer.dir/src/writer_node.cpp.o[0m
+[11.848s] [ 50%] Built target nodybody
+[11.883s] [ 66%] [32mBuilding CXX object CMakeFiles/person.dir/src/person_node.cpp.o[0m
+[13.665s] In file included from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:2[m[K:
+[13.666s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:[m[K In constructor ‘[01m[KPersonNode::PersonNode(const string&, const string&, int)[m[K’:
+[13.667s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:9:121:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ at end of input
+[13.667s]     9 |     PersonNode(const std::string &node_name, const std::string &name, int age) : Node(node_name), name_(name), age_(age)[01;31m[K;[m[K
+[13.668s]       |                                                                                                                         [01;31m[K^[m[K
+[13.669s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[13.670s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[13.671s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[13.672s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[13.672s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[13.673s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[13.674s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[13.674s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[13.675s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[13.676s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[13.676s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[13.677s]                  from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:1[m[K:
+[13.678s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:[m[K In member function ‘[01m[Kvoid WriterNode::write()[m[K’:
+[13.679s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:18:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::string PersonNode::name_[m[K’ is private within this context
+[13.679s]    18 |         RCLCPP_INFO(this->get_logger(), "%s is writing a book named %s.", [01;31m[Kname_[m[K.c_str(), bookname.c_str());
+[13.681s]       |                                                                           [01;31m[K^~~~~[m[K
+[13.682s] In file included from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/writer_node.cpp:2[m[K:
+[13.682s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:6:17:[m[K [01;36m[Knote: [m[Kdeclared private here
+[13.683s]     6 |     std::string [01;36m[Kname_[m[K;
+[13.684s]       |                 [01;36m[K^~~~~[m[K
+[13.891s] In file included from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person_node.cpp:2[m[K:
+[13.892s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:[m[K In constructor ‘[01m[KPersonNode::PersonNode(const string&, const string&, int)[m[K’:
+[13.893s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:9:121:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ at end of input
+[13.893s]     9 |     PersonNode(const std::string &node_name, const std::string &name, int age) : Node(node_name), name_(name), age_(age)[01;31m[K;[m[K
+[13.894s]       |                                                                                                                         [01;31m[K^[m[K
+[13.895s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person_node.cpp:[m[K At global scope:
+[13.896s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person_node.cpp:4:7:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kclass PersonNode[m[K’
+[13.897s]     4 | class [01;31m[KPersonNode[m[K : public rclcpp::Node
+[13.898s]       |       [01;31m[K^~~~~~~~~~[m[K
+[13.899s] In file included from [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person_node.cpp:2[m[K:
+[13.899s] [01m[K/mnt/e/test02/day1/src/demo_cpp_pkg/src/person.hpp:3:7:[m[K [01;36m[Knote: [m[Kprevious definition of ‘[01m[Kclass PersonNode[m[K’
+[13.900s]     3 | class [01;36m[KPersonNode[m[K : public rclcpp::Node
+[13.901s]       |       [01;36m[K^~~~~~~~~~[m[K
+[14.047s] gmake[2]: *** [CMakeFiles/writer.dir/build.make:76: CMakeFiles/writer.dir/src/writer_node.cpp.o] Error 1
+[14.049s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/writer.dir/all] Error 2
+[14.050s] gmake[1]: *** Waiting for unfinished jobs....
+[14.266s] gmake[2]: *** [CMakeFiles/person.dir/build.make:76: CMakeFiles/person.dir/src/person_node.cpp.o] Error 1
+[14.269s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/person.dir/all] Error 2
+[14.270s] gmake: *** [Makefile:146: all] Error 2
+[14.271s] Invoked command in '/mnt/e/test02/day1/build/demo_cpp_pkg' returned '2': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/test02/day1/build/demo_cpp_pkg -- -j24 -l24

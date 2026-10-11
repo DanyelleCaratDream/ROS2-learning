@@ -1,0 +1,245 @@
+[2.493s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[2.493s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x799bd413ed40>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x799bd413e770>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x799bd413e770>>)
+[5.035s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[5.036s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[5.036s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[5.036s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[5.036s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[5.037s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[5.037s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/mnt/e/practice_ros2/test1'
+[5.038s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[5.038s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[5.039s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[5.039s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[5.039s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[5.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[5.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[5.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[5.040s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[5.080s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[5.081s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[5.081s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[5.081s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[5.082s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[5.084s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[5.084s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[5.085s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[5.087s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[5.087s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[5.088s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[5.093s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[5.094s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[5.094s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[5.096s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[5.096s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[5.097s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[5.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[5.099s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[5.099s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[5.099s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[5.100s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[5.100s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[5.103s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[5.103s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[5.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[5.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[5.105s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[5.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[5.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ignore'
+[5.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ignore_ament_install'
+[5.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['colcon_pkg']
+[5.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'colcon_pkg'
+[5.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['colcon_meta']
+[5.113s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'colcon_meta'
+[5.114s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['ros']
+[5.114s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ros'
+[5.126s] DEBUG:colcon.colcon_core.package_identification:Package 'src/chapt4_interfaces' with type 'ros.ament_cmake' and name 'chapt4_interfaces'
+[5.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extensions ['ignore', 'ignore_ament_install']
+[5.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extension 'ignore'
+[5.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extension 'ignore_ament_install'
+[5.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extensions ['colcon_pkg']
+[5.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extension 'colcon_pkg'
+[5.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extensions ['colcon_meta']
+[5.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extension 'colcon_meta'
+[5.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extensions ['ros']
+[5.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_pkg) by extension 'ros'
+[5.145s] DEBUG:colcon.colcon_core.package_identification:Package 'src/demo_cpp_pkg' with type 'ros.ament_cmake' and name 'demo_cpp_pkg'
+[5.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extensions ['ignore', 'ignore_ament_install']
+[5.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extension 'ignore'
+[5.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extension 'ignore_ament_install'
+[5.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extensions ['colcon_pkg']
+[5.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extension 'colcon_pkg'
+[5.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extensions ['colcon_meta']
+[5.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extension 'colcon_meta'
+[5.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extensions ['ros']
+[5.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_py_pkg) by extension 'ros'
+[5.189s] DEBUG:colcon.colcon_core.package_identification:Package 'src/demo_py_pkg' with type 'ros.ament_python' and name 'demo_py_pkg'
+[5.190s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[5.190s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[5.190s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[5.191s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[5.191s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[5.714s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[5.714s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[5.718s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/mnt/e/practice_ros2/test1/install/demo_py_pkg' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[5.908s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /mnt/e/practice_ros2/test1/install
+[6.086s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 19 installed packages in /mnt/e/ROS2/install
+[6.089s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/humble
+[6.099s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[6.354s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_args' from command line to 'None'
+[6.354s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_target' from command line to 'None'
+[6.355s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.355s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[6.355s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[6.355s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[6.355s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[6.356s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[6.356s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.356s] DEBUG:colcon.colcon_core.verb:Building package 'chapt4_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mnt/e/practice_ros2/test1/build/chapt4_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mnt/e/practice_ros2/test1/install/chapt4_interfaces', 'merge_install': False, 'path': '/mnt/e/practice_ros2/test1/src/chapt4_interfaces', 'symlink_install': False, 'test_result_base': None}
+[6.356s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'cmake_args' from command line to 'None'
+[6.357s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'cmake_target' from command line to 'None'
+[6.357s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.357s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[6.357s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[6.357s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[6.358s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[6.358s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[6.358s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.358s] DEBUG:colcon.colcon_core.verb:Building package 'demo_cpp_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg', 'merge_install': False, 'path': '/mnt/e/practice_ros2/test1/src/demo_cpp_pkg', 'symlink_install': False, 'test_result_base': None}
+[6.359s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'cmake_args' from command line to 'None'
+[6.359s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'cmake_target' from command line to 'None'
+[6.359s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.359s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[6.360s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[6.360s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[6.360s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[6.360s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[6.360s] Level 5:colcon.colcon_core.verb:set package 'demo_py_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.360s] DEBUG:colcon.colcon_core.verb:Building package 'demo_py_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mnt/e/practice_ros2/test1/build/demo_py_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mnt/e/practice_ros2/test1/install/demo_py_pkg', 'merge_install': False, 'path': '/mnt/e/practice_ros2/test1/src/demo_py_pkg', 'symlink_install': False, 'test_result_base': None}
+[6.361s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[6.362s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[6.363s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/mnt/e/practice_ros2/test1/src/chapt4_interfaces' with build type 'ament_cmake'
+[6.363s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/mnt/e/practice_ros2/test1/src/chapt4_interfaces'
+[6.431s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[6.432s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.432s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.883s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/chapt4_interfaces -- -j24 -l24
+[21.899s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/chapt4_interfaces -- -j24 -l24
+[22.316s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/test1/build/chapt4_interfaces
+[31.597s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chapt4_interfaces)
+[31.598s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/e/practice_ros2/test1/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/test1/build/chapt4_interfaces
+[31.683s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces' for CMake module files
+[31.873s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces' for CMake config files
+[32.035s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'cmake_prefix_path')
+[32.036s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.ps1'
+[32.050s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.dsv'
+[32.064s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.sh'
+[32.081s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib'
+[32.085s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'ld_library_path_lib')
+[32.086s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.ps1'
+[32.097s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.dsv'
+[32.109s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.sh'
+[32.122s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/bin'
+[32.126s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/pkgconfig/chapt4_interfaces.pc'
+[32.128s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/python3.10/site-packages'
+[32.129s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/bin'
+[32.131s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.ps1'
+[32.141s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv'
+[32.152s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.sh'
+[32.162s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.bash'
+[32.172s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.zsh'
+[32.182s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/colcon-core/packages/chapt4_interfaces)
+[32.204s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chapt4_interfaces)
+[32.204s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces' for CMake module files
+[32.417s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces' for CMake config files
+[32.608s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'cmake_prefix_path')
+[32.609s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.ps1'
+[32.622s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.dsv'
+[32.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.sh'
+[32.651s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib'
+[32.656s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'ld_library_path_lib')
+[32.656s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.ps1'
+[32.668s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.dsv'
+[32.681s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.sh'
+[32.692s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/bin'
+[32.693s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/pkgconfig/chapt4_interfaces.pc'
+[32.695s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/lib/python3.10/site-packages'
+[32.697s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/bin'
+[32.698s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.ps1'
+[32.710s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv'
+[32.720s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.sh'
+[32.731s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.bash'
+[32.744s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/chapt4_interfaces/package.zsh'
+[32.755s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/e/practice_ros2/test1/install/chapt4_interfaces/share/colcon-core/packages/chapt4_interfaces)
+[32.764s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/mnt/e/practice_ros2/test1/src/demo_cpp_pkg' with build type 'ament_cmake'
+[32.765s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/mnt/e/practice_ros2/test1/src/demo_cpp_pkg'
+[32.765s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[32.765s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[33.115s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/mnt/e/practice_ros2/test1/src/demo_py_pkg' with build type 'ament_python'
+[33.116s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_py_pkg', 'ament_prefix_path')
+[33.116s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/hook/ament_prefix_path.ps1'
+[33.167s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/hook/ament_prefix_path.dsv'
+[33.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/hook/ament_prefix_path.sh'
+[33.220s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[33.221s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[33.665s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake /mnt/e/practice_ros2/test1/src/demo_cpp_pkg -DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/test1/install/demo_cpp_pkg
+[41.875s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'demo_py_pkg' doesn't explicitly install the 'package.xml' file (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[41.930s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/mnt/e/practice_ros2/test1/src/demo_py_pkg'
+[41.931s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[41.932s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[52.239s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/e/practice_ros2/test1/src/demo_py_pkg': PYTHONPATH=/mnt/e/practice_ros2/test1/build/demo_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/test1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_py_pkg build --build-base /mnt/e/practice_ros2/test1/build/demo_py_pkg/build install --record /mnt/e/practice_ros2/test1/build/demo_py_pkg/install.log --single-version-externally-managed install_data
+[58.539s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_py_pkg' for CMake module files
+[58.541s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/e/practice_ros2/test1/src/demo_py_pkg' returned '0': PYTHONPATH=/mnt/e/practice_ros2/test1/build/demo_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/test1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_py_pkg build --build-base /mnt/e/practice_ros2/test1/build/demo_py_pkg/build install --record /mnt/e/practice_ros2/test1/build/demo_py_pkg/install.log --single-version-externally-managed install_data
+[58.573s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_py_pkg' for CMake config files
+[58.653s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_py_pkg/lib'
+[58.657s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_py_pkg/bin'
+[58.659s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_py_pkg/lib/pkgconfig/demo_py_pkg.pc'
+[58.660s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_py_pkg/lib/python3.10/site-packages'
+[58.663s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_py_pkg', 'pythonpath')
+[58.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/hook/pythonpath.ps1'
+[58.678s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/hook/pythonpath.dsv'
+[58.720s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/hook/pythonpath.sh'
+[58.778s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_py_pkg/bin'
+[58.782s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo_py_pkg)
+[58.784s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/package.ps1'
+[58.810s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/package.dsv'
+[58.838s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/package.sh'
+[58.865s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/package.bash'
+[58.891s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/demo_py_pkg/package.zsh'
+[58.918s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/e/practice_ros2/test1/install/demo_py_pkg/share/colcon-core/packages/demo_py_pkg)
+[125.794s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake /mnt/e/practice_ros2/test1/src/demo_cpp_pkg -DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/test1/install/demo_cpp_pkg
+[125.802s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/demo_cpp_pkg -- -j24 -l24
+[127.259s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/e/practice_ros2/test1/build/demo_cpp_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/test1/install/demo_py_pkg:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/test1/build/demo_cpp_pkg -- -j24 -l24
+[127.266s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo_cpp_pkg)
+[127.266s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg' for CMake module files
+[127.277s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg' for CMake config files
+[127.278s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/bin'
+[127.279s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/lib/pkgconfig/demo_cpp_pkg.pc'
+[127.280s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/lib/python3.10/site-packages'
+[127.281s] Level 1:colcon.colcon_core.environment:checking '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/bin'
+[127.282s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.ps1'
+[127.293s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.dsv'
+[127.301s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.sh'
+[127.310s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.bash'
+[127.354s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/demo_cpp_pkg/package.zsh'
+[127.373s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/e/practice_ros2/test1/install/demo_cpp_pkg/share/colcon-core/packages/demo_cpp_pkg)
+[127.397s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[127.398s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[127.399s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[127.399s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[127.695s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[127.695s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[127.696s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[127.696s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[127.788s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[127.788s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[127.789s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/e/practice_ros2/test1/install/local_setup.ps1'
+[127.794s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/e/practice_ros2/test1/install/_local_setup_util_ps1.py'
+[127.799s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/e/practice_ros2/test1/install/setup.ps1'
+[127.948s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/e/practice_ros2/test1/install/local_setup.sh'
+[127.954s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/e/practice_ros2/test1/install/_local_setup_util_sh.py'
+[127.959s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/e/practice_ros2/test1/install/setup.sh'
+[128.169s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/e/practice_ros2/test1/install/local_setup.bash'
+[128.173s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/e/practice_ros2/test1/install/setup.bash'
+[128.335s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/e/practice_ros2/test1/install/local_setup.zsh'
+[128.351s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/e/practice_ros2/test1/install/setup.zsh'

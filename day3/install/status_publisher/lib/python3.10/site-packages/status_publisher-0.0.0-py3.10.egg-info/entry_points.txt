@@ -1,0 +1,3 @@
+[console_scripts]
+self_define_node = status_publisher.sys_status_pub:main
+

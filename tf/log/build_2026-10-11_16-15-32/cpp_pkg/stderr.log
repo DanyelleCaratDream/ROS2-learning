@@ -1,0 +1,29 @@
+[01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/static.cpp:12:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::make_shared[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a template type
+   12 |     std::[01;31m[Kmake_shared<tf2_ros::StaticTransformBroadcaster>[m[K broadcaster_;
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/static.cpp:[m[K In constructor ‘[01m[KStatic::Static(const string&)[m[K’:
+[01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/static.cpp:16:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kbroadcaster_[m[K’ was not declared in this scope
+   16 |         [01;31m[Kbroadcaster_[m[K=std::make_shared<tf2_ros::StaticTransformBroadcaster>(this);
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/static.cpp:[m[K In member function ‘[01m[Kvoid Static::publish()[m[K’:
+[01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/static.cpp:31:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass Static[m[K’ has no member named ‘[01m[Kbroadcaster_[m[K’
+   31 |         this->[01;31m[Kbroadcaster_[m[K->sendTransform(transform);
+      |               [01;31m[K^~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/static.cpp:1[m[K:
+[01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/static.cpp:32:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kstr[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd[m[K’?
+   32 |         RCLCPP_INFO(get_logger(),"正在发布："+[01;31m[Kstr[m[K(transform));
+      |                                               [01;31m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/static.dir/build.make:76: CMakeFiles/static.dir/src/static.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/static.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

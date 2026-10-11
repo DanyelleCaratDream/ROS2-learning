@@ -1,0 +1,16 @@
+[0.509s] Invoking command in '/mnt/e/test02/day1/build/demo_cpp_pkg': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/test02/day1/build/demo_cpp_pkg -- -j24 -l24
+[1.213s] [35m[1mConsolidate compiler generated dependencies of target person[0m
+[1.253s] [35m[1mConsolidate compiler generated dependencies of target writer[0m
+[1.439s] [ 33%] Built target nodybody
+[1.778s] [ 50%] [32mBuilding CXX object CMakeFiles/person.dir/src/person_node.cpp.o[0m
+[1.792s] [ 66%] [32m[1mLinking CXX executable writer[0m
+[2.229s] /usr/bin/ld: CMakeFiles/writer.dir/src/writer_node.cpp.o: in function `WriterNode::WriterNode(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)':
+[2.230s] writer_node.cpp:(.text._ZN10WriterNodeC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_iS7_[_ZN10WriterNodeC5ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_iS7_]+0x62): undefined reference to `PersonNode::PersonNode(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int)'
+[2.275s] collect2: error: ld returned 1 exit status
+[2.277s] gmake[2]: *** [CMakeFiles/writer.dir/build.make:151: writer] Error 1
+[2.277s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/writer.dir/all] Error 2
+[2.278s] gmake[1]: *** Waiting for unfinished jobs....
+[5.033s] [ 83%] [32m[1mLinking CXX executable person[0m
+[6.333s] [ 83%] Built target person
+[6.335s] gmake: *** [Makefile:146: all] Error 2
+[6.340s] Invoked command in '/mnt/e/test02/day1/build/demo_cpp_pkg' returned '2': AMENT_PREFIX_PATH=/mnt/e/test02/day1/install/demo_py_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble PYTHONPATH=/mnt/e/test02/day1/install/demo_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/test02/day1/build/demo_cpp_pkg -- -j24 -l24

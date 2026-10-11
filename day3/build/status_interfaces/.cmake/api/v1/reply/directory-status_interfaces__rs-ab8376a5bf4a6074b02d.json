@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "status_interfaces__rs",
+		"source" : "/mnt/e/practice_ros2/day4/build/status_interfaces/status_interfaces__rs"
+	}
+}

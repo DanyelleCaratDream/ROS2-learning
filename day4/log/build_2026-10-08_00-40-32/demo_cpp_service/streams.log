@@ -1,0 +1,59 @@
+[0.266s] Invoking command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /mnt/e/practice_ros2/day4/src/demo_cpp_service -DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/day4/install/demo_cpp_service
+[1.007s] -- The C compiler identification is GNU 11.4.0
+[2.143s] -- The CXX compiler identification is GNU 11.4.0
+[2.844s] -- Detecting C compiler ABI info
+[4.275s] -- Detecting C compiler ABI info - done
+[4.301s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.302s] -- Detecting C compile features
+[4.303s] -- Detecting C compile features - done
+[4.354s] -- Detecting CXX compiler ABI info
+[6.679s] -- Detecting CXX compiler ABI info - done
+[6.736s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[6.738s] -- Detecting CXX compile features
+[6.741s] -- Detecting CXX compile features - done
+[6.926s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[8.440s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[9.595s] -- Found chapt4_interfaces: 0.0.0 (/mnt/e/practice_ros2/day4/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[10.342s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[10.439s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[10.540s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[10.648s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.849s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[11.567s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[12.050s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[12.097s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[14.847s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[16.880s] -- Found FastRTPS: /opt/ros/humble/include  
+[21.817s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[22.303s] -- Looking for pthread.h
+[23.680s] -- Looking for pthread.h - found
+[23.690s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[25.979s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[25.984s] -- Found Threads: TRUE  
+[26.219s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[26.413s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[27.844s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[27.845s] -- Configured cppcheck include dirs: 
+[27.845s] -- Configured cppcheck exclude dirs and/or files: 
+[27.977s] -- Added test 'lint_cmake' to check CMake code style
+[28.283s] -- Added test 'uncrustify' to check C / C++ code style
+[28.283s] -- Configured uncrustify additional arguments: 
+[28.325s] -- Added test 'xmllint' to check XML markup files
+[28.668s] -- Configuring done
+[30.019s] -- Generating done
+[30.513s] -- Build files have been written to: /mnt/e/practice_ros2/day4/build/demo_cpp_service
+[30.528s] Invoked command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service' returned '0': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /mnt/e/practice_ros2/day4/src/demo_cpp_service -DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/day4/install/demo_cpp_service
+[30.539s] Invoking command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/demo_cpp_service -- -j24 -l24
+[31.610s] [ 25%] Building CXX object CMakeFiles/turtle_contorl.dir/src/turtle_contorl.cpp.o
+[31.648s] [ 50%] Building CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o
+[32.117s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:2:10: fatal error: chapt4_interfaces/srv/patrol.hpp: No such file or directory
+[32.118s]     2 | #include <chapt4_interfaces/srv/patrol.hpp>
+[32.120s]       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[32.122s] compilation terminated.
+[32.124s] gmake[2]: *** [CMakeFiles/patrol_client.dir/build.make:76: CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o] Error 1
+[32.126s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/patrol_client.dir/all] Error 2
+[32.127s] gmake[1]: *** Waiting for unfinished jobs....
+[47.686s] [ 75%] Linking CXX executable turtle_contorl
+[53.420s] [ 75%] Built target turtle_contorl
+[53.421s] gmake: *** [Makefile:146: all] Error 2
+[53.423s] Invoked command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service' returned '2': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/demo_cpp_service -- -j24 -l24

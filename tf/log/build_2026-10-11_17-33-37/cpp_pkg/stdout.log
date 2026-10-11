@@ -1,0 +1,4 @@
+[35m[1mConsolidate compiler generated dependencies of target echo[0m
+[ 33%] Built target static
+[ 66%] Built target dynamic
+[ 83%] [32mBuilding CXX object CMakeFiles/echo.dir/src/echo.cpp.o[0m

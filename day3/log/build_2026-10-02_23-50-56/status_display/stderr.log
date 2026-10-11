@@ -1,0 +1,65 @@
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:[m[K In constructor ‘[01m[KSysStatusDisplay::SysStatusDisplay()[m[K’:
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:17:35:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSysStatusDisplay::make_shared<QLabel>()[m[K’
+   17 |         label_=[01;31m[Kmake_shared<QLabel>()[m[K;
+      |                [01;31m[K~~~~~~~~~~~~~~~~~~~^~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:4[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {QLabel}][m[K’
+   80 |   [01;36m[KRCLCPP_SMART_PTR_DEFINITIONS[m[K(Node)
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:18:53:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSysStatusDisplay::create_subscription<SystemStatus>(const char [11], SysStatusDisplay::SysStatusDisplay()::<lambda(status_interfaces::msg::SystemStatus_<std::allocator<void> >::SharedPtr)>)[m[K’
+   18 |       sub_=[01;31m[Kthis->create_subscription<SystemStatus>("sys_status",[&](const SystemStatus::SharedPtr msg)->void[m[K
+      |            [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+   19 | [01;31m[K      {[m[K
+      |       [01;31m[K~[m[K                                            
+
+   20 | [01;31m[K          label_->setText(get_qstr_from_msg(msg));[m[K
+      |           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K 
+
+   21 | [01;31m[K      })[m[K;
+      |       [01;31m[K~~[m[K                                           
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:4[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+  219 |   [01;36m[Kcreate_subscription[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:18:53:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 2 provided
+   18 |       sub_=[01;36m[Kthis->create_subscription<SystemStatus>("sys_status",[&](const SystemStatus::SharedPtr msg)->void[m[K
+      |            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+   19 | [01;36m[K      {[m[K
+      |       [01;36m[K~[m[K                                            
+
+   20 | [01;36m[K          label_->setText(get_qstr_from_msg(msg));[m[K
+      |           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K 
+
+   21 | [01;36m[K      })[m[K;
+      |       [01;36m[K~~[m[K                                           
+
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:22:68:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSysStatusDisplay::make_shared<SystemStatus>()[m[K’
+   22 | el_->setText(get_qstr_from_msg([01;31m[Kmake_shared<SystemStatus>()[m[K));
+      |                                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:4[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {status_interfaces::msg::SystemStatus_<std::allocator<void> >}][m[K’
+   80 |   [01;36m[KRCLCPP_SMART_PTR_DEFINITIONS[m[K(Node)
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sys_status_display.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,1564 @@
+[0.000000] (-) TimerEvent: {}
+[0.000630] (status_interfaces) JobQueued: {'identifier': 'status_interfaces', 'dependencies': OrderedDict()}
+[0.000876] (status_interfaces) JobStarted: {'identifier': 'status_interfaces'}
+[0.098655] (-) TimerEvent: {}
+[0.199452] (-) TimerEvent: {}
+[0.299963] (-) TimerEvent: {}
+[0.400415] (-) TimerEvent: {}
+[0.500933] (-) TimerEvent: {}
+[0.601418] (-) TimerEvent: {}
+[0.604931] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'cmake'}
+[0.701567] (-) TimerEvent: {}
+[0.706790] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/mnt/e/practice_ros2/day4/src/status_interfaces', '-DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/day4/install/status_interfaces'], 'cwd': '/mnt/e/practice_ros2/day4/build/status_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2/day4/src/status_interfaces'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-9d91a7ae-eb7c-483b-a47a-44816ae35e85.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install:/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/16127_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-58ace234cd0120a5.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-a62b703a53.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/day4/build/status_interfaces'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/practice_ros2/test01/install/pybag/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up')]), 'shell': False}
+[0.801903] (-) TimerEvent: {}
+[0.902981] (-) TimerEvent: {}
+[1.004155] (-) TimerEvent: {}
+[1.105056] (-) TimerEvent: {}
+[1.205929] (-) TimerEvent: {}
+[1.306904] (-) TimerEvent: {}
+[1.332078] (status_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.407107] (-) TimerEvent: {}
+[1.508242] (-) TimerEvent: {}
+[1.609223] (-) TimerEvent: {}
+[1.710087] (-) TimerEvent: {}
+[1.811048] (-) TimerEvent: {}
+[1.912264] (-) TimerEvent: {}
+[2.013368] (-) TimerEvent: {}
+[2.114417] (-) TimerEvent: {}
+[2.215487] (-) TimerEvent: {}
+[2.316803] (-) TimerEvent: {}
+[2.417723] (-) TimerEvent: {}
+[2.518651] (-) TimerEvent: {}
+[2.619192] (-) TimerEvent: {}
+[2.719903] (-) TimerEvent: {}
+[2.820388] (-) TimerEvent: {}
+[2.920940] (-) TimerEvent: {}
+[3.021857] (-) TimerEvent: {}
+[3.122368] (-) TimerEvent: {}
+[3.222981] (-) TimerEvent: {}
+[3.323625] (-) TimerEvent: {}
+[3.425437] (-) TimerEvent: {}
+[3.526297] (-) TimerEvent: {}
+[3.626986] (-) TimerEvent: {}
+[3.727604] (-) TimerEvent: {}
+[3.828126] (-) TimerEvent: {}
+[3.928624] (-) TimerEvent: {}
+[4.029088] (-) TimerEvent: {}
+[4.129519] (-) TimerEvent: {}
+[4.229978] (-) TimerEvent: {}
+[4.330495] (-) TimerEvent: {}
+[4.431135] (-) TimerEvent: {}
+[4.531601] (-) TimerEvent: {}
+[4.632084] (-) TimerEvent: {}
+[4.732652] (-) TimerEvent: {}
+[4.833209] (-) TimerEvent: {}
+[4.933767] (-) TimerEvent: {}
+[5.034348] (-) TimerEvent: {}
+[5.135132] (-) TimerEvent: {}
+[5.235895] (-) TimerEvent: {}
+[5.336318] (-) TimerEvent: {}
+[5.436900] (-) TimerEvent: {}
+[5.555447] (-) TimerEvent: {}
+[5.655975] (-) TimerEvent: {}
+[5.756438] (-) TimerEvent: {}
+[5.856995] (-) TimerEvent: {}
+[5.957497] (-) TimerEvent: {}
+[6.057938] (-) TimerEvent: {}
+[6.158430] (-) TimerEvent: {}
+[6.259077] (-) TimerEvent: {}
+[6.359691] (-) TimerEvent: {}
+[6.460244] (-) TimerEvent: {}
+[6.561262] (-) TimerEvent: {}
+[6.662142] (-) TimerEvent: {}
+[6.762661] (-) TimerEvent: {}
+[6.863160] (-) TimerEvent: {}
+[6.963725] (-) TimerEvent: {}
+[7.064417] (-) TimerEvent: {}
+[7.164999] (-) TimerEvent: {}
+[7.265666] (-) TimerEvent: {}
+[7.366204] (-) TimerEvent: {}
+[7.466787] (-) TimerEvent: {}
+[7.567355] (-) TimerEvent: {}
+[7.667881] (-) TimerEvent: {}
+[7.768392] (-) TimerEvent: {}
+[7.869056] (-) TimerEvent: {}
+[7.928890] (status_interfaces) StdoutLine: {'line': b'-- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)\n'}
+[7.969192] (-) TimerEvent: {}
+[8.069681] (-) TimerEvent: {}
+[8.170209] (-) TimerEvent: {}
+[8.270807] (-) TimerEvent: {}
+[8.348086] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[8.350098] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[8.355249] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[8.370895] (-) TimerEvent: {}
+[8.413685] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[8.471033] (-) TimerEvent: {}
+[8.473280] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[8.571185] (-) TimerEvent: {}
+[8.607624] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[8.671351] (-) TimerEvent: {}
+[8.772008] (-) TimerEvent: {}
+[8.872549] (-) TimerEvent: {}
+[8.973135] (-) TimerEvent: {}
+[9.073820] (-) TimerEvent: {}
+[9.174405] (-) TimerEvent: {}
+[9.274906] (-) TimerEvent: {}
+[9.375411] (-) TimerEvent: {}
+[9.475974] (-) TimerEvent: {}
+[9.576651] (-) TimerEvent: {}
+[9.677209] (-) TimerEvent: {}
+[9.777796] (-) TimerEvent: {}
+[9.878388] (-) TimerEvent: {}
+[9.978890] (-) TimerEvent: {}
+[10.079397] (-) TimerEvent: {}
+[10.179927] (-) TimerEvent: {}
+[10.280510] (-) TimerEvent: {}
+[10.381068] (-) TimerEvent: {}
+[10.481589] (-) TimerEvent: {}
+[10.582037] (-) TimerEvent: {}
+[10.682516] (-) TimerEvent: {}
+[10.783042] (-) TimerEvent: {}
+[10.883503] (-) TimerEvent: {}
+[10.984075] (-) TimerEvent: {}
+[11.084556] (-) TimerEvent: {}
+[11.185198] (-) TimerEvent: {}
+[11.285804] (-) TimerEvent: {}
+[11.386335] (-) TimerEvent: {}
+[11.486827] (-) TimerEvent: {}
+[11.587347] (-) TimerEvent: {}
+[11.687951] (-) TimerEvent: {}
+[11.788640] (-) TimerEvent: {}
+[11.889216] (-) TimerEvent: {}
+[11.990557] (-) TimerEvent: {}
+[12.091431] (-) TimerEvent: {}
+[12.192093] (-) TimerEvent: {}
+[12.293116] (-) TimerEvent: {}
+[12.393968] (-) TimerEvent: {}
+[12.494579] (-) TimerEvent: {}
+[12.595496] (-) TimerEvent: {}
+[12.696355] (-) TimerEvent: {}
+[12.797195] (-) TimerEvent: {}
+[12.898045] (-) TimerEvent: {}
+[12.998707] (-) TimerEvent: {}
+[13.099640] (-) TimerEvent: {}
+[13.200776] (-) TimerEvent: {}
+[13.301622] (-) TimerEvent: {}
+[13.402245] (-) TimerEvent: {}
+[13.502990] (-) TimerEvent: {}
+[13.603867] (-) TimerEvent: {}
+[13.704809] (-) TimerEvent: {}
+[13.805509] (-) TimerEvent: {}
+[13.906323] (-) TimerEvent: {}
+[14.007046] (-) TimerEvent: {}
+[14.107793] (-) TimerEvent: {}
+[14.208898] (-) TimerEvent: {}
+[14.309759] (-) TimerEvent: {}
+[14.410554] (-) TimerEvent: {}
+[14.511215] (-) TimerEvent: {}
+[14.612128] (-) TimerEvent: {}
+[14.712704] (-) TimerEvent: {}
+[14.813381] (-) TimerEvent: {}
+[14.913912] (-) TimerEvent: {}
+[15.014365] (-) TimerEvent: {}
+[15.114968] (-) TimerEvent: {}
+[15.215456] (-) TimerEvent: {}
+[15.315944] (-) TimerEvent: {}
+[15.416490] (-) TimerEvent: {}
+[15.517045] (-) TimerEvent: {}
+[15.617619] (-) TimerEvent: {}
+[15.718114] (-) TimerEvent: {}
+[15.818598] (-) TimerEvent: {}
+[15.919581] (-) TimerEvent: {}
+[16.020344] (-) TimerEvent: {}
+[16.120842] (-) TimerEvent: {}
+[16.221441] (-) TimerEvent: {}
+[16.322150] (-) TimerEvent: {}
+[16.422714] (-) TimerEvent: {}
+[16.523243] (-) TimerEvent: {}
+[16.623802] (-) TimerEvent: {}
+[16.724320] (-) TimerEvent: {}
+[16.824818] (-) TimerEvent: {}
+[16.925365] (-) TimerEvent: {}
+[17.026200] (-) TimerEvent: {}
+[17.126728] (-) TimerEvent: {}
+[17.227264] (-) TimerEvent: {}
+[17.327785] (-) TimerEvent: {}
+[17.428362] (-) TimerEvent: {}
+[17.528902] (-) TimerEvent: {}
+[17.629479] (-) TimerEvent: {}
+[17.730014] (-) TimerEvent: {}
+[17.830616] (-) TimerEvent: {}
+[17.931302] (-) TimerEvent: {}
+[18.031793] (-) TimerEvent: {}
+[18.132570] (-) TimerEvent: {}
+[18.233320] (-) TimerEvent: {}
+[18.334168] (-) TimerEvent: {}
+[18.434766] (-) TimerEvent: {}
+[18.538684] (-) TimerEvent: {}
+[18.639260] (-) TimerEvent: {}
+[18.739786] (-) TimerEvent: {}
+[18.840451] (-) TimerEvent: {}
+[18.941081] (-) TimerEvent: {}
+[19.041627] (-) TimerEvent: {}
+[19.142157] (-) TimerEvent: {}
+[19.242631] (-) TimerEvent: {}
+[19.343118] (-) TimerEvent: {}
+[19.443650] (-) TimerEvent: {}
+[19.544139] (-) TimerEvent: {}
+[19.644617] (-) TimerEvent: {}
+[19.745084] (-) TimerEvent: {}
+[19.845664] (-) TimerEvent: {}
+[19.946162] (-) TimerEvent: {}
+[20.046720] (-) TimerEvent: {}
+[20.147291] (-) TimerEvent: {}
+[20.247989] (-) TimerEvent: {}
+[20.348452] (-) TimerEvent: {}
+[20.448925] (-) TimerEvent: {}
+[20.549411] (-) TimerEvent: {}
+[20.650046] (-) TimerEvent: {}
+[20.750542] (-) TimerEvent: {}
+[20.851093] (-) TimerEvent: {}
+[20.951883] (-) TimerEvent: {}
+[21.052350] (-) TimerEvent: {}
+[21.152880] (-) TimerEvent: {}
+[21.253439] (-) TimerEvent: {}
+[21.353918] (-) TimerEvent: {}
+[21.454460] (-) TimerEvent: {}
+[21.555023] (-) TimerEvent: {}
+[21.656873] (-) TimerEvent: {}
+[21.758917] (-) TimerEvent: {}
+[21.859879] (-) TimerEvent: {}
+[21.961356] (-) TimerEvent: {}
+[22.061988] (-) TimerEvent: {}
+[22.162976] (-) TimerEvent: {}
+[22.263845] (-) TimerEvent: {}
+[22.365092] (-) TimerEvent: {}
+[22.465654] (-) TimerEvent: {}
+[22.566228] (-) TimerEvent: {}
+[22.666832] (-) TimerEvent: {}
+[22.768560] (-) TimerEvent: {}
+[22.870397] (-) TimerEvent: {}
+[22.971149] (-) TimerEvent: {}
+[23.072090] (-) TimerEvent: {}
+[23.172649] (-) TimerEvent: {}
+[23.273521] (-) TimerEvent: {}
+[23.289374] (status_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[23.373653] (-) TimerEvent: {}
+[23.474216] (-) TimerEvent: {}
+[23.574732] (-) TimerEvent: {}
+[23.675600] (-) TimerEvent: {}
+[23.776534] (-) TimerEvent: {}
+[23.877120] (-) TimerEvent: {}
+[23.978616] (-) TimerEvent: {}
+[24.079738] (-) TimerEvent: {}
+[24.180415] (-) TimerEvent: {}
+[24.280939] (-) TimerEvent: {}
+[24.381787] (-) TimerEvent: {}
+[24.482356] (-) TimerEvent: {}
+[24.583585] (-) TimerEvent: {}
+[24.684395] (-) TimerEvent: {}
+[24.784895] (-) TimerEvent: {}
+[24.885473] (-) TimerEvent: {}
+[24.989832] (-) TimerEvent: {}
+[25.090939] (-) TimerEvent: {}
+[25.191496] (-) TimerEvent: {}
+[25.292553] (-) TimerEvent: {}
+[25.393104] (-) TimerEvent: {}
+[25.493764] (-) TimerEvent: {}
+[25.594254] (-) TimerEvent: {}
+[25.694823] (-) TimerEvent: {}
+[25.795259] (-) TimerEvent: {}
+[25.895877] (-) TimerEvent: {}
+[25.997173] (-) TimerEvent: {}
+[26.100939] (-) TimerEvent: {}
+[26.205434] (-) TimerEvent: {}
+[26.307616] (-) TimerEvent: {}
+[26.409465] (-) TimerEvent: {}
+[26.512122] (-) TimerEvent: {}
+[26.612658] (-) TimerEvent: {}
+[26.713125] (-) TimerEvent: {}
+[26.813615] (-) TimerEvent: {}
+[26.914154] (-) TimerEvent: {}
+[27.014709] (-) TimerEvent: {}
+[27.115249] (-) TimerEvent: {}
+[27.215826] (-) TimerEvent: {}
+[27.316347] (-) TimerEvent: {}
+[27.417211] (-) TimerEvent: {}
+[27.518054] (-) TimerEvent: {}
+[27.618918] (-) TimerEvent: {}
+[27.719342] (-) TimerEvent: {}
+[27.819830] (-) TimerEvent: {}
+[27.920409] (-) TimerEvent: {}
+[28.020913] (-) TimerEvent: {}
+[28.121567] (-) TimerEvent: {}
+[28.222145] (-) TimerEvent: {}
+[28.322685] (-) TimerEvent: {}
+[28.423626] (-) TimerEvent: {}
+[28.526299] (-) TimerEvent: {}
+[28.627361] (-) TimerEvent: {}
+[28.731165] (-) TimerEvent: {}
+[28.831740] (-) TimerEvent: {}
+[28.932289] (-) TimerEvent: {}
+[29.033248] (-) TimerEvent: {}
+[29.133722] (-) TimerEvent: {}
+[29.234223] (-) TimerEvent: {}
+[29.334748] (-) TimerEvent: {}
+[29.435295] (-) TimerEvent: {}
+[29.535847] (-) TimerEvent: {}
+[29.636341] (-) TimerEvent: {}
+[29.736860] (-) TimerEvent: {}
+[29.837327] (-) TimerEvent: {}
+[29.937889] (-) TimerEvent: {}
+[30.039302] (-) TimerEvent: {}
+[30.140801] (-) TimerEvent: {}
+[30.242637] (-) TimerEvent: {}
+[30.343459] (-) TimerEvent: {}
+[30.443984] (-) TimerEvent: {}
+[30.544599] (-) TimerEvent: {}
+[30.645282] (-) TimerEvent: {}
+[30.746295] (-) TimerEvent: {}
+[30.846795] (-) TimerEvent: {}
+[30.947726] (-) TimerEvent: {}
+[31.048922] (-) TimerEvent: {}
+[31.149833] (-) TimerEvent: {}
+[31.251224] (-) TimerEvent: {}
+[31.354252] (-) TimerEvent: {}
+[31.455258] (-) TimerEvent: {}
+[31.555775] (-) TimerEvent: {}
+[31.656440] (-) TimerEvent: {}
+[31.756941] (-) TimerEvent: {}
+[31.857447] (-) TimerEvent: {}
+[31.957925] (-) TimerEvent: {}
+[32.058788] (-) TimerEvent: {}
+[32.160055] (-) TimerEvent: {}
+[32.261253] (-) TimerEvent: {}
+[32.362146] (-) TimerEvent: {}
+[32.462909] (-) TimerEvent: {}
+[32.563665] (-) TimerEvent: {}
+[32.668592] (-) TimerEvent: {}
+[32.769558] (-) TimerEvent: {}
+[32.870555] (-) TimerEvent: {}
+[32.978371] (-) TimerEvent: {}
+[33.079214] (-) TimerEvent: {}
+[33.180108] (-) TimerEvent: {}
+[33.280559] (-) TimerEvent: {}
+[33.381021] (-) TimerEvent: {}
+[33.481542] (-) TimerEvent: {}
+[33.582630] (-) TimerEvent: {}
+[33.683812] (-) TimerEvent: {}
+[33.784611] (-) TimerEvent: {}
+[33.885086] (-) TimerEvent: {}
+[33.985672] (-) TimerEvent: {}
+[34.086204] (-) TimerEvent: {}
+[34.186750] (-) TimerEvent: {}
+[34.287272] (-) TimerEvent: {}
+[34.387750] (-) TimerEvent: {}
+[34.488268] (-) TimerEvent: {}
+[34.588790] (-) TimerEvent: {}
+[34.689333] (-) TimerEvent: {}
+[34.790158] (-) TimerEvent: {}
+[34.891095] (-) TimerEvent: {}
+[34.992044] (-) TimerEvent: {}
+[35.092892] (-) TimerEvent: {}
+[35.193515] (-) TimerEvent: {}
+[35.294331] (-) TimerEvent: {}
+[35.399458] (-) TimerEvent: {}
+[35.502159] (-) TimerEvent: {}
+[35.606998] (-) TimerEvent: {}
+[35.707604] (-) TimerEvent: {}
+[35.808175] (-) TimerEvent: {}
+[35.908761] (-) TimerEvent: {}
+[36.009543] (-) TimerEvent: {}
+[36.110368] (-) TimerEvent: {}
+[36.211477] (-) TimerEvent: {}
+[36.312159] (-) TimerEvent: {}
+[36.413160] (-) TimerEvent: {}
+[36.515137] (-) TimerEvent: {}
+[36.615912] (-) TimerEvent: {}
+[36.716729] (-) TimerEvent: {}
+[36.817413] (-) TimerEvent: {}
+[36.918261] (-) TimerEvent: {}
+[37.018863] (-) TimerEvent: {}
+[37.120574] (-) TimerEvent: {}
+[37.221391] (-) TimerEvent: {}
+[37.322315] (-) TimerEvent: {}
+[37.424612] (-) TimerEvent: {}
+[37.526301] (-) TimerEvent: {}
+[37.627076] (-) TimerEvent: {}
+[37.727934] (-) TimerEvent: {}
+[37.828652] (-) TimerEvent: {}
+[37.929435] (-) TimerEvent: {}
+[38.030361] (-) TimerEvent: {}
+[38.131427] (-) TimerEvent: {}
+[38.232240] (-) TimerEvent: {}
+[38.333076] (-) TimerEvent: {}
+[38.433887] (-) TimerEvent: {}
+[38.541389] (-) TimerEvent: {}
+[38.642155] (-) TimerEvent: {}
+[38.742908] (-) TimerEvent: {}
+[38.843714] (-) TimerEvent: {}
+[38.944550] (-) TimerEvent: {}
+[39.045398] (-) TimerEvent: {}
+[39.146281] (-) TimerEvent: {}
+[39.247043] (-) TimerEvent: {}
+[39.347816] (-) TimerEvent: {}
+[39.448322] (-) TimerEvent: {}
+[39.548818] (-) TimerEvent: {}
+[39.649324] (-) TimerEvent: {}
+[39.749786] (-) TimerEvent: {}
+[39.850308] (-) TimerEvent: {}
+[39.950810] (-) TimerEvent: {}
+[40.051570] (-) TimerEvent: {}
+[40.152115] (-) TimerEvent: {}
+[40.252662] (-) TimerEvent: {}
+[40.353146] (-) TimerEvent: {}
+[40.453631] (-) TimerEvent: {}
+[40.554148] (-) TimerEvent: {}
+[40.654700] (-) TimerEvent: {}
+[40.755188] (-) TimerEvent: {}
+[40.855723] (-) TimerEvent: {}
+[40.956302] (-) TimerEvent: {}
+[41.056915] (-) TimerEvent: {}
+[41.157911] (-) TimerEvent: {}
+[41.258861] (-) TimerEvent: {}
+[41.360618] (-) TimerEvent: {}
+[41.461535] (-) TimerEvent: {}
+[41.562246] (-) TimerEvent: {}
+[41.662787] (-) TimerEvent: {}
+[41.763337] (-) TimerEvent: {}
+[41.863808] (-) TimerEvent: {}
+[41.964291] (-) TimerEvent: {}
+[42.065003] (-) TimerEvent: {}
+[42.165445] (-) TimerEvent: {}
+[42.265949] (-) TimerEvent: {}
+[42.366517] (-) TimerEvent: {}
+[42.467011] (-) TimerEvent: {}
+[42.567505] (-) TimerEvent: {}
+[42.668024] (-) TimerEvent: {}
+[42.768489] (-) TimerEvent: {}
+[42.868975] (-) TimerEvent: {}
+[42.969429] (-) TimerEvent: {}
+[43.070003] (-) TimerEvent: {}
+[43.170858] (-) TimerEvent: {}
+[43.271364] (-) TimerEvent: {}
+[43.371998] (-) TimerEvent: {}
+[43.473144] (-) TimerEvent: {}
+[43.574026] (-) TimerEvent: {}
+[43.674483] (-) TimerEvent: {}
+[43.774967] (-) TimerEvent: {}
+[43.875454] (-) TimerEvent: {}
+[43.976045] (-) TimerEvent: {}
+[44.076551] (-) TimerEvent: {}
+[44.177382] (-) TimerEvent: {}
+[44.278270] (-) TimerEvent: {}
+[44.379318] (-) TimerEvent: {}
+[44.480032] (-) TimerEvent: {}
+[44.580742] (-) TimerEvent: {}
+[44.681247] (-) TimerEvent: {}
+[44.781715] (-) TimerEvent: {}
+[44.882193] (-) TimerEvent: {}
+[44.982671] (-) TimerEvent: {}
+[45.083175] (-) TimerEvent: {}
+[45.183750] (-) TimerEvent: {}
+[45.284245] (-) TimerEvent: {}
+[45.384707] (-) TimerEvent: {}
+[45.485146] (-) TimerEvent: {}
+[45.585585] (-) TimerEvent: {}
+[45.686114] (-) TimerEvent: {}
+[45.786577] (-) TimerEvent: {}
+[45.887013] (-) TimerEvent: {}
+[45.987473] (-) TimerEvent: {}
+[46.088029] (-) TimerEvent: {}
+[46.188527] (-) TimerEvent: {}
+[46.289128] (-) TimerEvent: {}
+[46.389605] (-) TimerEvent: {}
+[46.490120] (-) TimerEvent: {}
+[46.590588] (-) TimerEvent: {}
+[46.691086] (-) TimerEvent: {}
+[46.791594] (-) TimerEvent: {}
+[46.812283] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[46.891728] (-) TimerEvent: {}
+[46.992529] (-) TimerEvent: {}
+[47.094372] (-) TimerEvent: {}
+[47.195023] (-) TimerEvent: {}
+[47.295866] (-) TimerEvent: {}
+[47.396304] (-) TimerEvent: {}
+[47.496754] (-) TimerEvent: {}
+[47.597340] (-) TimerEvent: {}
+[47.697831] (-) TimerEvent: {}
+[47.798312] (-) TimerEvent: {}
+[47.898840] (-) TimerEvent: {}
+[47.999493] (-) TimerEvent: {}
+[48.100014] (-) TimerEvent: {}
+[48.200532] (-) TimerEvent: {}
+[48.301568] (-) TimerEvent: {}
+[48.403898] (-) TimerEvent: {}
+[48.506720] (-) TimerEvent: {}
+[48.607578] (-) TimerEvent: {}
+[48.708024] (-) TimerEvent: {}
+[48.808518] (-) TimerEvent: {}
+[48.908974] (-) TimerEvent: {}
+[49.009477] (-) TimerEvent: {}
+[49.110101] (-) TimerEvent: {}
+[49.210505] (-) TimerEvent: {}
+[49.311131] (-) TimerEvent: {}
+[49.411816] (-) TimerEvent: {}
+[49.512292] (-) TimerEvent: {}
+[49.612812] (-) TimerEvent: {}
+[49.713308] (-) TimerEvent: {}
+[49.813762] (-) TimerEvent: {}
+[49.914232] (-) TimerEvent: {}
+[50.014869] (-) TimerEvent: {}
+[50.116228] (-) TimerEvent: {}
+[50.217305] (-) TimerEvent: {}
+[50.318266] (-) TimerEvent: {}
+[50.419370] (-) TimerEvent: {}
+[50.520572] (-) TimerEvent: {}
+[50.621380] (-) TimerEvent: {}
+[50.721996] (-) TimerEvent: {}
+[50.822789] (-) TimerEvent: {}
+[50.923298] (-) TimerEvent: {}
+[51.023715] (-) TimerEvent: {}
+[51.124224] (-) TimerEvent: {}
+[51.224874] (-) TimerEvent: {}
+[51.325302] (-) TimerEvent: {}
+[51.425993] (-) TimerEvent: {}
+[51.526689] (-) TimerEvent: {}
+[51.627103] (-) TimerEvent: {}
+[51.727533] (-) TimerEvent: {}
+[51.828012] (-) TimerEvent: {}
+[51.928529] (-) TimerEvent: {}
+[52.029186] (-) TimerEvent: {}
+[52.129677] (-) TimerEvent: {}
+[52.230140] (-) TimerEvent: {}
+[52.330858] (-) TimerEvent: {}
+[52.431388] (-) TimerEvent: {}
+[52.532243] (-) TimerEvent: {}
+[52.632861] (-) TimerEvent: {}
+[52.733699] (-) TimerEvent: {}
+[52.834551] (-) TimerEvent: {}
+[52.935410] (-) TimerEvent: {}
+[53.036186] (-) TimerEvent: {}
+[53.137221] (-) TimerEvent: {}
+[53.238081] (-) TimerEvent: {}
+[53.339328] (-) TimerEvent: {}
+[53.440175] (-) TimerEvent: {}
+[53.541050] (-) TimerEvent: {}
+[53.642379] (-) TimerEvent: {}
+[53.743480] (-) TimerEvent: {}
+[53.845817] (-) TimerEvent: {}
+[53.946843] (-) TimerEvent: {}
+[54.038765] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[54.047091] (-) TimerEvent: {}
+[54.158147] (-) TimerEvent: {}
+[54.259344] (-) TimerEvent: {}
+[54.360285] (-) TimerEvent: {}
+[54.461234] (-) TimerEvent: {}
+[54.561760] (-) TimerEvent: {}
+[54.662555] (-) TimerEvent: {}
+[54.763285] (-) TimerEvent: {}
+[54.864244] (-) TimerEvent: {}
+[54.964970] (-) TimerEvent: {}
+[55.065569] (-) TimerEvent: {}
+[55.166239] (-) TimerEvent: {}
+[55.266823] (-) TimerEvent: {}
+[55.367426] (-) TimerEvent: {}
+[55.467915] (-) TimerEvent: {}
+[55.568442] (-) TimerEvent: {}
+[55.668916] (-) TimerEvent: {}
+[55.769564] (-) TimerEvent: {}
+[55.870027] (-) TimerEvent: {}
+[55.970513] (-) TimerEvent: {}
+[56.071027] (-) TimerEvent: {}
+[56.171469] (-) TimerEvent: {}
+[56.205671] (status_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[56.271609] (-) TimerEvent: {}
+[56.372234] (-) TimerEvent: {}
+[56.472921] (-) TimerEvent: {}
+[56.573588] (-) TimerEvent: {}
+[56.674510] (-) TimerEvent: {}
+[56.775293] (-) TimerEvent: {}
+[56.875973] (-) TimerEvent: {}
+[56.976685] (-) TimerEvent: {}
+[57.077438] (-) TimerEvent: {}
+[57.178385] (-) TimerEvent: {}
+[57.279473] (-) TimerEvent: {}
+[57.380095] (-) TimerEvent: {}
+[57.480872] (-) TimerEvent: {}
+[57.581723] (-) TimerEvent: {}
+[57.682574] (-) TimerEvent: {}
+[57.783718] (-) TimerEvent: {}
+[57.884613] (-) TimerEvent: {}
+[57.985372] (-) TimerEvent: {}
+[58.086285] (-) TimerEvent: {}
+[58.187166] (-) TimerEvent: {}
+[58.288189] (-) TimerEvent: {}
+[58.389429] (-) TimerEvent: {}
+[58.490364] (-) TimerEvent: {}
+[58.591164] (-) TimerEvent: {}
+[58.693668] (-) TimerEvent: {}
+[58.795135] (-) TimerEvent: {}
+[58.896027] (-) TimerEvent: {}
+[58.996752] (-) TimerEvent: {}
+[59.006003] (status_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[59.096876] (-) TimerEvent: {}
+[59.197545] (-) TimerEvent: {}
+[59.298390] (-) TimerEvent: {}
+[59.399291] (-) TimerEvent: {}
+[59.500162] (-) TimerEvent: {}
+[59.601442] (-) TimerEvent: {}
+[59.702074] (-) TimerEvent: {}
+[59.803161] (-) TimerEvent: {}
+[59.903974] (-) TimerEvent: {}
+[60.004683] (-) TimerEvent: {}
+[60.105221] (-) TimerEvent: {}
+[60.205831] (-) TimerEvent: {}
+[60.306532] (-) TimerEvent: {}
+[60.407403] (-) TimerEvent: {}
+[60.508033] (-) TimerEvent: {}
+[60.608812] (-) TimerEvent: {}
+[60.710084] (-) TimerEvent: {}
+[60.810944] (-) TimerEvent: {}
+[60.911576] (-) TimerEvent: {}
+[61.012250] (-) TimerEvent: {}
+[61.113450] (-) TimerEvent: {}
+[61.214352] (-) TimerEvent: {}
+[61.315208] (-) TimerEvent: {}
+[61.415893] (-) TimerEvent: {}
+[61.516536] (-) TimerEvent: {}
+[61.617222] (-) TimerEvent: {}
+[61.718206] (-) TimerEvent: {}
+[61.818804] (-) TimerEvent: {}
+[61.919487] (-) TimerEvent: {}
+[62.020035] (-) TimerEvent: {}
+[62.120518] (-) TimerEvent: {}
+[62.221445] (-) TimerEvent: {}
+[62.322070] (-) TimerEvent: {}
+[62.422542] (-) TimerEvent: {}
+[62.511144] (status_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[62.512198] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[62.513013] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[62.513643] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[62.522658] (-) TimerEvent: {}
+[62.623144] (-) TimerEvent: {}
+[62.723885] (-) TimerEvent: {}
+[62.824465] (-) TimerEvent: {}
+[62.924955] (-) TimerEvent: {}
+[63.025497] (-) TimerEvent: {}
+[63.126039] (-) TimerEvent: {}
+[63.226860] (-) TimerEvent: {}
+[63.327590] (-) TimerEvent: {}
+[63.428143] (-) TimerEvent: {}
+[63.528718] (-) TimerEvent: {}
+[63.632645] (-) TimerEvent: {}
+[63.736740] (-) TimerEvent: {}
+[63.837461] (-) TimerEvent: {}
+[63.937969] (-) TimerEvent: {}
+[64.007732] (status_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[64.038114] (-) TimerEvent: {}
+[64.138595] (-) TimerEvent: {}
+[64.239166] (-) TimerEvent: {}
+[64.340398] (-) TimerEvent: {}
+[64.445186] (-) TimerEvent: {}
+[64.545831] (-) TimerEvent: {}
+[64.649046] (-) TimerEvent: {}
+[64.749653] (-) TimerEvent: {}
+[64.850134] (-) TimerEvent: {}
+[64.950743] (-) TimerEvent: {}
+[65.051250] (-) TimerEvent: {}
+[65.151742] (-) TimerEvent: {}
+[65.286557] (-) TimerEvent: {}
+[65.387291] (-) TimerEvent: {}
+[65.487736] (-) TimerEvent: {}
+[65.588177] (-) TimerEvent: {}
+[65.688727] (-) TimerEvent: {}
+[65.789247] (-) TimerEvent: {}
+[65.889810] (-) TimerEvent: {}
+[65.990343] (-) TimerEvent: {}
+[66.091266] (-) TimerEvent: {}
+[66.191931] (-) TimerEvent: {}
+[66.292688] (-) TimerEvent: {}
+[66.393351] (-) TimerEvent: {}
+[66.494527] (-) TimerEvent: {}
+[66.597153] (-) TimerEvent: {}
+[66.698228] (-) TimerEvent: {}
+[66.799076] (-) TimerEvent: {}
+[66.903750] (-) TimerEvent: {}
+[67.008355] (-) TimerEvent: {}
+[67.108852] (-) TimerEvent: {}
+[67.209410] (-) TimerEvent: {}
+[67.310029] (-) TimerEvent: {}
+[67.410563] (-) TimerEvent: {}
+[67.511070] (-) TimerEvent: {}
+[67.611574] (-) TimerEvent: {}
+[67.712061] (-) TimerEvent: {}
+[67.812591] (-) TimerEvent: {}
+[67.913111] (-) TimerEvent: {}
+[68.013560] (-) TimerEvent: {}
+[68.114127] (-) TimerEvent: {}
+[68.214703] (-) TimerEvent: {}
+[68.315213] (-) TimerEvent: {}
+[68.415888] (-) TimerEvent: {}
+[68.516678] (-) TimerEvent: {}
+[68.617160] (-) TimerEvent: {}
+[68.717652] (-) TimerEvent: {}
+[68.818160] (-) TimerEvent: {}
+[68.918702] (-) TimerEvent: {}
+[69.019201] (-) TimerEvent: {}
+[69.119776] (-) TimerEvent: {}
+[69.220229] (-) TimerEvent: {}
+[69.320698] (-) TimerEvent: {}
+[69.421483] (-) TimerEvent: {}
+[69.521939] (-) TimerEvent: {}
+[69.622512] (-) TimerEvent: {}
+[69.723501] (-) TimerEvent: {}
+[69.824149] (-) TimerEvent: {}
+[69.924686] (-) TimerEvent: {}
+[70.025167] (-) TimerEvent: {}
+[70.125684] (-) TimerEvent: {}
+[70.226214] (-) TimerEvent: {}
+[70.326771] (-) TimerEvent: {}
+[70.427650] (-) TimerEvent: {}
+[70.528167] (-) TimerEvent: {}
+[70.628633] (-) TimerEvent: {}
+[70.729097] (-) TimerEvent: {}
+[70.829711] (-) TimerEvent: {}
+[70.860187] (status_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[70.929855] (-) TimerEvent: {}
+[71.030341] (-) TimerEvent: {}
+[71.130993] (-) TimerEvent: {}
+[71.231500] (-) TimerEvent: {}
+[71.332074] (-) TimerEvent: {}
+[71.432716] (-) TimerEvent: {}
+[71.533493] (-) TimerEvent: {}
+[71.633996] (-) TimerEvent: {}
+[71.734473] (-) TimerEvent: {}
+[71.835087] (-) TimerEvent: {}
+[71.935661] (-) TimerEvent: {}
+[72.036132] (-) TimerEvent: {}
+[72.136671] (-) TimerEvent: {}
+[72.237185] (-) TimerEvent: {}
+[72.337696] (-) TimerEvent: {}
+[72.438183] (-) TimerEvent: {}
+[72.538964] (-) TimerEvent: {}
+[72.639798] (-) TimerEvent: {}
+[72.740498] (-) TimerEvent: {}
+[72.841082] (-) TimerEvent: {}
+[72.941607] (-) TimerEvent: {}
+[73.042134] (-) TimerEvent: {}
+[73.142597] (-) TimerEvent: {}
+[73.243209] (-) TimerEvent: {}
+[73.344135] (-) TimerEvent: {}
+[73.444741] (-) TimerEvent: {}
+[73.545177] (-) TimerEvent: {}
+[73.645664] (-) TimerEvent: {}
+[73.746225] (-) TimerEvent: {}
+[73.846800] (-) TimerEvent: {}
+[73.947409] (-) TimerEvent: {}
+[74.047924] (-) TimerEvent: {}
+[74.148432] (-) TimerEvent: {}
+[74.249033] (-) TimerEvent: {}
+[74.349544] (-) TimerEvent: {}
+[74.450052] (-) TimerEvent: {}
+[74.550626] (-) TimerEvent: {}
+[74.651227] (-) TimerEvent: {}
+[74.752057] (-) TimerEvent: {}
+[74.852532] (-) TimerEvent: {}
+[74.953089] (-) TimerEvent: {}
+[75.053665] (-) TimerEvent: {}
+[75.154242] (-) TimerEvent: {}
+[75.254722] (-) TimerEvent: {}
+[75.355598] (-) TimerEvent: {}
+[75.456160] (-) TimerEvent: {}
+[75.556660] (-) TimerEvent: {}
+[75.657204] (-) TimerEvent: {}
+[75.757755] (-) TimerEvent: {}
+[75.858192] (-) TimerEvent: {}
+[75.958772] (-) TimerEvent: {}
+[76.059396] (-) TimerEvent: {}
+[76.160021] (-) TimerEvent: {}
+[76.260586] (-) TimerEvent: {}
+[76.361165] (-) TimerEvent: {}
+[76.461645] (-) TimerEvent: {}
+[76.562340] (-) TimerEvent: {}
+[76.662833] (-) TimerEvent: {}
+[76.763408] (-) TimerEvent: {}
+[76.863948] (-) TimerEvent: {}
+[76.964482] (-) TimerEvent: {}
+[77.065130] (-) TimerEvent: {}
+[77.165672] (-) TimerEvent: {}
+[77.266421] (-) TimerEvent: {}
+[77.368630] (-) TimerEvent: {}
+[77.469630] (-) TimerEvent: {}
+[77.570243] (-) TimerEvent: {}
+[77.670777] (-) TimerEvent: {}
+[77.771276] (-) TimerEvent: {}
+[77.871804] (-) TimerEvent: {}
+[77.972615] (-) TimerEvent: {}
+[78.073144] (-) TimerEvent: {}
+[78.173598] (-) TimerEvent: {}
+[78.274196] (-) TimerEvent: {}
+[78.374681] (-) TimerEvent: {}
+[78.475145] (-) TimerEvent: {}
+[78.575704] (-) TimerEvent: {}
+[78.676266] (-) TimerEvent: {}
+[78.776735] (-) TimerEvent: {}
+[78.877311] (-) TimerEvent: {}
+[78.977870] (-) TimerEvent: {}
+[79.078614] (-) TimerEvent: {}
+[79.179157] (-) TimerEvent: {}
+[79.279923] (-) TimerEvent: {}
+[79.380495] (-) TimerEvent: {}
+[79.481013] (-) TimerEvent: {}
+[79.581515] (-) TimerEvent: {}
+[79.682054] (-) TimerEvent: {}
+[79.782628] (-) TimerEvent: {}
+[79.883091] (-) TimerEvent: {}
+[79.983626] (-) TimerEvent: {}
+[80.084156] (-) TimerEvent: {}
+[80.184750] (-) TimerEvent: {}
+[80.286247] (-) TimerEvent: {}
+[80.386795] (-) TimerEvent: {}
+[80.487350] (-) TimerEvent: {}
+[80.588050] (-) TimerEvent: {}
+[80.688575] (-) TimerEvent: {}
+[80.789141] (-) TimerEvent: {}
+[80.889655] (-) TimerEvent: {}
+[80.990173] (-) TimerEvent: {}
+[81.043755] (status_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[81.090435] (-) TimerEvent: {}
+[81.190962] (-) TimerEvent: {}
+[81.291473] (-) TimerEvent: {}
+[81.392098] (-) TimerEvent: {}
+[81.492603] (-) TimerEvent: {}
+[81.593137] (-) TimerEvent: {}
+[81.692119] (status_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[81.693215] (-) TimerEvent: {}
+[81.793700] (-) TimerEvent: {}
+[81.894212] (-) TimerEvent: {}
+[81.994765] (-) TimerEvent: {}
+[82.095284] (-) TimerEvent: {}
+[82.196096] (-) TimerEvent: {}
+[82.296594] (-) TimerEvent: {}
+[82.397097] (-) TimerEvent: {}
+[82.497550] (-) TimerEvent: {}
+[82.598073] (-) TimerEvent: {}
+[82.636116] (status_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[82.698201] (-) TimerEvent: {}
+[82.798750] (-) TimerEvent: {}
+[82.899233] (-) TimerEvent: {}
+[82.999848] (-) TimerEvent: {}
+[83.100410] (-) TimerEvent: {}
+[83.201309] (-) TimerEvent: {}
+[83.302302] (-) TimerEvent: {}
+[83.403099] (-) TimerEvent: {}
+[83.503985] (-) TimerEvent: {}
+[83.606442] (-) TimerEvent: {}
+[83.711536] (-) TimerEvent: {}
+[83.812243] (-) TimerEvent: {}
+[83.917426] (-) TimerEvent: {}
+[84.018430] (-) TimerEvent: {}
+[84.119538] (-) TimerEvent: {}
+[84.220330] (-) TimerEvent: {}
+[84.321521] (-) TimerEvent: {}
+[84.422375] (-) TimerEvent: {}
+[84.523647] (-) TimerEvent: {}
+[84.624459] (-) TimerEvent: {}
+[84.725580] (-) TimerEvent: {}
+[84.829877] (-) TimerEvent: {}
+[84.930896] (-) TimerEvent: {}
+[85.033936] (-) TimerEvent: {}
+[85.134436] (-) TimerEvent: {}
+[85.235351] (-) TimerEvent: {}
+[85.336097] (-) TimerEvent: {}
+[85.436930] (-) TimerEvent: {}
+[85.537535] (-) TimerEvent: {}
+[85.638238] (-) TimerEvent: {}
+[85.742120] (-) TimerEvent: {}
+[85.846051] (-) TimerEvent: {}
+[85.950044] (-) TimerEvent: {}
+[86.050650] (-) TimerEvent: {}
+[86.154466] (-) TimerEvent: {}
+[86.255258] (-) TimerEvent: {}
+[86.356120] (-) TimerEvent: {}
+[86.414875] (status_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[86.456292] (-) TimerEvent: {}
+[86.556788] (-) TimerEvent: {}
+[86.660184] (-) TimerEvent: {}
+[86.760708] (-) TimerEvent: {}
+[86.861359] (-) TimerEvent: {}
+[86.961898] (-) TimerEvent: {}
+[87.062516] (-) TimerEvent: {}
+[87.163039] (-) TimerEvent: {}
+[87.266102] (-) TimerEvent: {}
+[87.366786] (-) TimerEvent: {}
+[87.467501] (-) TimerEvent: {}
+[87.568043] (-) TimerEvent: {}
+[87.579271] (status_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /mnt/e/practice_ros2/day4/build/status_interfaces\n'}
+[87.592517] (status_interfaces) CommandEnded: {'returncode': 0}
+[87.617019] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'build'}
+[87.653904] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/day4/build/status_interfaces', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/day4/build/status_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2/day4/src/status_interfaces'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-9d91a7ae-eb7c-483b-a47a-44816ae35e85.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install:/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/16127_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-58ace234cd0120a5.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-a62b703a53.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/day4/build/status_interfaces'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/practice_ros2/test01/install/pybag/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up')]), 'shell': False}
+[87.668308] (-) TimerEvent: {}
+[87.769146] (-) TimerEvent: {}
+[87.869805] (-) TimerEvent: {}
+[87.970366] (-) TimerEvent: {}
+[88.070891] (-) TimerEvent: {}
+[88.171389] (-) TimerEvent: {}
+[88.271931] (-) TimerEvent: {}
+[88.372382] (-) TimerEvent: {}
+[88.464419] (status_interfaces) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[88.472507] (-) TimerEvent: {}
+[88.574013] (-) TimerEvent: {}
+[88.611605] (status_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[88.656610] (status_interfaces) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[88.674126] (-) TimerEvent: {}
+[88.774977] (-) TimerEvent: {}
+[88.810469] (status_interfaces) StdoutLine: {'line': b'[  9%] Built target ament_cmake_python_copy_status_interfaces\n'}
+[88.875107] (-) TimerEvent: {}
+[88.976195] (-) TimerEvent: {}
+[89.077527] (-) TimerEvent: {}
+[89.178391] (-) TimerEvent: {}
+[89.279090] (-) TimerEvent: {}
+[89.380632] (-) TimerEvent: {}
+[89.481632] (-) TimerEvent: {}
+[89.583600] (-) TimerEvent: {}
+[89.684129] (-) TimerEvent: {}
+[89.785015] (-) TimerEvent: {}
+[89.885720] (-) TimerEvent: {}
+[89.986831] (-) TimerEvent: {}
+[90.087371] (-) TimerEvent: {}
+[90.187969] (-) TimerEvent: {}
+[90.288540] (-) TimerEvent: {}
+[90.389004] (-) TimerEvent: {}
+[90.489580] (-) TimerEvent: {}
+[90.590334] (-) TimerEvent: {}
+[90.692226] (-) TimerEvent: {}
+[90.794221] (-) TimerEvent: {}
+[90.897191] (-) TimerEvent: {}
+[90.998207] (-) TimerEvent: {}
+[91.099963] (-) TimerEvent: {}
+[91.201920] (-) TimerEvent: {}
+[91.302966] (-) TimerEvent: {}
+[91.404696] (-) TimerEvent: {}
+[91.505175] (-) TimerEvent: {}
+[91.609267] (-) TimerEvent: {}
+[91.710551] (-) TimerEvent: {}
+[91.811805] (-) TimerEvent: {}
+[91.912387] (-) TimerEvent: {}
+[92.013184] (-) TimerEvent: {}
+[92.114171] (-) TimerEvent: {}
+[92.214938] (-) TimerEvent: {}
+[92.316537] (-) TimerEvent: {}
+[92.417049] (-) TimerEvent: {}
+[92.517876] (-) TimerEvent: {}
+[92.618615] (-) TimerEvent: {}
+[92.719444] (-) TimerEvent: {}
+[92.820110] (-) TimerEvent: {}
+[92.921444] (-) TimerEvent: {}
+[93.022720] (-) TimerEvent: {}
+[93.123783] (-) TimerEvent: {}
+[93.224314] (-) TimerEvent: {}
+[93.324886] (-) TimerEvent: {}
+[93.425466] (-) TimerEvent: {}
+[93.526083] (-) TimerEvent: {}
+[93.627145] (-) TimerEvent: {}
+[93.729419] (-) TimerEvent: {}
+[93.830840] (-) TimerEvent: {}
+[93.931782] (-) TimerEvent: {}
+[93.990243] (status_interfaces) StdoutLine: {'line': b'[  9%] Built target status_interfaces__cpp\n'}
+[93.993111] (status_interfaces) StdoutLine: {'line': b'[  9%] Built target status_interfaces__rs\n'}
+[94.031913] (-) TimerEvent: {}
+[94.133137] (-) TimerEvent: {}
+[94.149745] (status_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[94.160689] (status_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[94.201945] (status_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[94.233277] (-) TimerEvent: {}
+[94.334313] (-) TimerEvent: {}
+[94.436939] (-) TimerEvent: {}
+[94.538435] (-) TimerEvent: {}
+[94.640375] (-) TimerEvent: {}
+[94.742155] (-) TimerEvent: {}
+[94.774504] (status_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_generator_c.dir/rosidl_generator_c/status_interfaces/msg/detail/system_status__functions.c.o\x1b[0m\n'}
+[94.842276] (-) TimerEvent: {}
+[94.942934] (-) TimerEvent: {}
+[95.044199] (-) TimerEvent: {}
+[95.144866] (-) TimerEvent: {}
+[95.245950] (-) TimerEvent: {}
+[95.347239] (-) TimerEvent: {}
+[95.448107] (-) TimerEvent: {}
+[95.549267] (-) TimerEvent: {}
+[95.555436] (status_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32m\x1b[1mLinking C shared library libstatus_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[95.649419] (-) TimerEvent: {}
+[95.750738] (-) TimerEvent: {}
+[95.851750] (-) TimerEvent: {}
+[95.952713] (-) TimerEvent: {}
+[96.053421] (-) TimerEvent: {}
+[96.154603] (-) TimerEvent: {}
+[96.255189] (-) TimerEvent: {}
+[96.356350] (-) TimerEvent: {}
+[96.457554] (-) TimerEvent: {}
+[96.559206] (-) TimerEvent: {}
+[96.660756] (-) TimerEvent: {}
+[96.662232] (status_interfaces) StdoutLine: {'line': b'[ 25%] Built target status_interfaces__rosidl_generator_c\n'}
+[96.760922] (-) TimerEvent: {}
+[96.862874] (-) TimerEvent: {}
+[96.891710] (status_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[96.897069] (status_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[96.962999] (-) TimerEvent: {}
+[96.987169] (status_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[97.063158] (-) TimerEvent: {}
+[97.164116] (-) TimerEvent: {}
+[97.265131] (-) TimerEvent: {}
+[97.366329] (-) TimerEvent: {}
+[97.467420] (-) TimerEvent: {}
+[97.569395] (-) TimerEvent: {}
+[97.671144] (-) TimerEvent: {}
+[97.771702] (-) TimerEvent: {}
+[97.872313] (-) TimerEvent: {}
+[97.973124] (-) TimerEvent: {}
+[98.074621] (-) TimerEvent: {}
+[98.175418] (-) TimerEvent: {}
+[98.276721] (-) TimerEvent: {}
+[98.378598] (-) TimerEvent: {}
+[98.385880] (status_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[98.413271] (status_interfaces) StdoutLine: {'line': b'creating status_interfaces.egg-info\n'}
+[98.424950] (status_interfaces) StdoutLine: {'line': b'writing status_interfaces.egg-info/PKG-INFO\n'}
+[98.454087] (status_interfaces) StdoutLine: {'line': b'writing dependency_links to status_interfaces.egg-info/dependency_links.txt\n'}
+[98.478849] (-) TimerEvent: {}
+[98.500393] (status_interfaces) StdoutLine: {'line': b'writing top-level names to status_interfaces.egg-info/top_level.txt\n'}
+[98.530530] (status_interfaces) StdoutLine: {'line': b"writing manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[98.578981] (-) TimerEvent: {}
+[98.589909] (status_interfaces) StdoutLine: {'line': b"reading manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[98.658363] (status_interfaces) StdoutLine: {'line': b"writing manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[98.679109] (-) TimerEvent: {}
+[98.780518] (-) TimerEvent: {}
+[98.881833] (-) TimerEvent: {}
+[98.975024] (status_interfaces) StdoutLine: {'line': b'[ 34%] Built target ament_cmake_python_build_status_interfaces_egg\n'}
+[98.981941] (-) TimerEvent: {}
+[99.082363] (-) TimerEvent: {}
+[99.182948] (-) TimerEvent: {}
+[99.283977] (-) TimerEvent: {}
+[99.384920] (-) TimerEvent: {}
+[99.485960] (-) TimerEvent: {}
+[99.587150] (-) TimerEvent: {}
+[99.687924] (-) TimerEvent: {}
+[99.788884] (-) TimerEvent: {}
+[99.890644] (-) TimerEvent: {}
+[99.991501] (-) TimerEvent: {}
+[100.093248] (-) TimerEvent: {}
+[100.195203] (-) TimerEvent: {}
+[100.297513] (-) TimerEvent: {}
+[100.399656] (-) TimerEvent: {}
+[100.461239] (status_interfaces) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/status_interfaces/msg/system_status__type_support.cpp.o\x1b[0m\n'}
+[100.495171] (status_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/status_interfaces/msg/detail/dds_fastrtps/system_status__type_support.cpp.o\x1b[0m\n'}
+[100.501211] (-) TimerEvent: {}
+[100.602729] (-) TimerEvent: {}
+[100.674043] (status_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/status_interfaces/msg/detail/system_status__type_support.cpp.o\x1b[0m\n'}
+[100.702846] (-) TimerEvent: {}
+[100.804090] (-) TimerEvent: {}
+[100.905499] (-) TimerEvent: {}
+[101.006778] (-) TimerEvent: {}
+[101.108246] (-) TimerEvent: {}
+[101.209343] (-) TimerEvent: {}
+[101.309988] (-) TimerEvent: {}
+[101.410731] (-) TimerEvent: {}
+[101.511907] (-) TimerEvent: {}
+[101.613051] (-) TimerEvent: {}
+[101.713860] (-) TimerEvent: {}
+[101.816475] (-) TimerEvent: {}
+[101.870989] (status_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[101.916629] (-) TimerEvent: {}
+[102.018029] (-) TimerEvent: {}
+[102.119469] (-) TimerEvent: {}
+[102.220310] (-) TimerEvent: {}
+[102.321340] (-) TimerEvent: {}
+[102.422720] (-) TimerEvent: {}
+[102.524031] (-) TimerEvent: {}
+[102.564932] (status_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[102.584991] (status_interfaces) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[102.624151] (-) TimerEvent: {}
+[102.725022] (-) TimerEvent: {}
+[102.826286] (-) TimerEvent: {}
+[102.933750] (-) TimerEvent: {}
+[103.035327] (-) TimerEvent: {}
+[103.125035] (status_interfaces) StdoutLine: {'line': b'[ 53%] Built target status_interfaces__rosidl_typesupport_cpp\n'}
+[103.135479] (-) TimerEvent: {}
+[103.237456] (-) TimerEvent: {}
+[103.338650] (-) TimerEvent: {}
+[103.352575] (status_interfaces) StdoutLine: {'line': b'[ 53%] Built target status_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[103.427266] (status_interfaces) StdoutLine: {'line': b'[ 53%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[103.438757] (-) TimerEvent: {}
+[103.540059] (status_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/status_interfaces/msg/system_status__type_support.cpp.o\x1b[0m\n'}
+[103.541037] (-) TimerEvent: {}
+[103.641451] (-) TimerEvent: {}
+[103.742408] (-) TimerEvent: {}
+[103.842216] (status_interfaces) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/status_interfaces/msg/detail/system_status__type_support_c.cpp.o\x1b[0m\n'}
+[103.845552] (-) TimerEvent: {}
+[103.932356] (status_interfaces) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[103.945677] (-) TimerEvent: {}
+[104.046731] (-) TimerEvent: {}
+[104.121867] (status_interfaces) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/status_interfaces/msg/detail/system_status__type_support.c.o\x1b[0m\n'}
+[104.146883] (-) TimerEvent: {}
+[104.247608] (-) TimerEvent: {}
+[104.348128] (-) TimerEvent: {}
+[104.457553] (-) TimerEvent: {}
+[104.559280] (-) TimerEvent: {}
+[104.660654] (-) TimerEvent: {}
+[104.761584] (-) TimerEvent: {}
+[104.817332] (status_interfaces) StdoutLine: {'line': b'[ 65%] Built target status_interfaces__rosidl_typesupport_c\n'}
+[104.861818] (-) TimerEvent: {}
+[104.923318] (status_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking C shared library libstatus_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[104.961955] (-) TimerEvent: {}
+[105.062534] (-) TimerEvent: {}
+[105.162606] (status_interfaces) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[105.163603] (-) TimerEvent: {}
+[105.264048] (-) TimerEvent: {}
+[105.366869] (-) TimerEvent: {}
+[105.403975] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces__rosidl_typesupport_introspection_c\n'}
+[105.467043] (-) TimerEvent: {}
+[105.567770] (-) TimerEvent: {}
+[105.668690] (-) TimerEvent: {}
+[105.769512] (-) TimerEvent: {}
+[105.870413] (-) TimerEvent: {}
+[105.971836] (-) TimerEvent: {}
+[106.061441] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[106.071950] (-) TimerEvent: {}
+[106.172650] (-) TimerEvent: {}
+[106.273517] (-) TimerEvent: {}
+[106.374956] (-) TimerEvent: {}
+[106.475930] (-) TimerEvent: {}
+[106.576812] (-) TimerEvent: {}
+[106.677689] (-) TimerEvent: {}
+[106.779012] (-) TimerEvent: {}
+[106.815398] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces\n'}
+[106.879317] (-) TimerEvent: {}
+[106.980806] (-) TimerEvent: {}
+[107.081764] (-) TimerEvent: {}
+[107.183096] (-) TimerEvent: {}
+[107.284483] (-) TimerEvent: {}
+[107.385679] (-) TimerEvent: {}
+[107.486943] (-) TimerEvent: {}
+[107.588367] (-) TimerEvent: {}
+[107.689156] (-) TimerEvent: {}
+[107.790427] (-) TimerEvent: {}
+[107.891195] (-) TimerEvent: {}
+[107.899041] (status_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[107.991314] (-) TimerEvent: {}
+[108.091816] (-) TimerEvent: {}
+[108.192336] (-) TimerEvent: {}
+[108.292819] (-) TimerEvent: {}
+[108.393513] (-) TimerEvent: {}
+[108.494057] (-) TimerEvent: {}
+[108.605119] (-) TimerEvent: {}
+[108.705723] (-) TimerEvent: {}
+[108.806373] (-) TimerEvent: {}
+[108.907193] (-) TimerEvent: {}
+[109.007837] (-) TimerEvent: {}
+[109.108441] (-) TimerEvent: {}
+[109.208989] (-) TimerEvent: {}
+[109.310665] (-) TimerEvent: {}
+[109.411496] (-) TimerEvent: {}
+[109.512547] (-) TimerEvent: {}
+[109.613092] (-) TimerEvent: {}
+[109.713838] (-) TimerEvent: {}
+[109.814323] (-) TimerEvent: {}
+[109.915319] (-) TimerEvent: {}
+[110.015846] (-) TimerEvent: {}
+[110.116433] (-) TimerEvent: {}
+[110.217005] (-) TimerEvent: {}
+[110.317792] (-) TimerEvent: {}
+[110.418750] (-) TimerEvent: {}
+[110.519787] (-) TimerEvent: {}
+[110.622748] (-) TimerEvent: {}
+[110.723541] (-) TimerEvent: {}
+[110.824067] (-) TimerEvent: {}
+[110.924564] (-) TimerEvent: {}
+[111.025075] (-) TimerEvent: {}
+[111.125548] (-) TimerEvent: {}
+[111.226042] (-) TimerEvent: {}
+[111.326729] (-) TimerEvent: {}
+[111.427446] (-) TimerEvent: {}
+[111.527890] (-) TimerEvent: {}
+[111.628431] (-) TimerEvent: {}
+[111.729073] (-) TimerEvent: {}
+[111.829645] (-) TimerEvent: {}
+[111.930175] (-) TimerEvent: {}
+[112.030742] (-) TimerEvent: {}
+[112.131247] (-) TimerEvent: {}
+[112.231939] (-) TimerEvent: {}
+[112.332517] (-) TimerEvent: {}
+[112.433365] (-) TimerEvent: {}
+[112.534186] (-) TimerEvent: {}
+[112.634698] (-) TimerEvent: {}
+[112.689602] (status_interfaces) StdoutLine: {'line': b'[ 75%] Built target status_interfaces__py\n'}
+[112.734828] (-) TimerEvent: {}
+[112.835450] (-) TimerEvent: {}
+[112.935968] (-) TimerEvent: {}
+[113.036483] (-) TimerEvent: {}
+[113.137017] (-) TimerEvent: {}
+[113.184564] (status_interfaces) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_generator_py.dir/rosidl_generator_py/status_interfaces/msg/_system_status_s.c.o\x1b[0m\n'}
+[113.237156] (-) TimerEvent: {}
+[113.338328] (-) TimerEvent: {}
+[113.439350] (-) TimerEvent: {}
+[113.540184] (-) TimerEvent: {}
+[113.640751] (-) TimerEvent: {}
+[113.741311] (-) TimerEvent: {}
+[113.841901] (-) TimerEvent: {}
+[113.942516] (-) TimerEvent: {}
+[114.043589] (-) TimerEvent: {}
+[114.144453] (-) TimerEvent: {}
+[114.244952] (-) TimerEvent: {}
+[114.344919] (status_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/status_interfaces/libstatus_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[114.346552] (-) TimerEvent: {}
+[114.447292] (-) TimerEvent: {}
+[114.548450] (-) TimerEvent: {}
+[114.649124] (-) TimerEvent: {}
+[114.749646] (-) TimerEvent: {}
+[114.850249] (-) TimerEvent: {}
+[114.950724] (-) TimerEvent: {}
+[115.006652] (status_interfaces) StdoutLine: {'line': b'[ 81%] Built target status_interfaces__rosidl_generator_py\n'}
+[115.050838] (-) TimerEvent: {}
+[115.151322] (-) TimerEvent: {}
+[115.199874] (status_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[115.228203] (status_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[115.251594] (-) TimerEvent: {}
+[115.300457] (status_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[115.351719] (-) TimerEvent: {}
+[115.452737] (-) TimerEvent: {}
+[115.554062] (-) TimerEvent: {}
+[115.655462] (-) TimerEvent: {}
+[115.756354] (-) TimerEvent: {}
+[115.857368] (-) TimerEvent: {}
+[115.958444] (-) TimerEvent: {}
+[116.059741] (-) TimerEvent: {}
+[116.160788] (-) TimerEvent: {}
+[116.261841] (-) TimerEvent: {}
+[116.314813] (status_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[116.356538] (status_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[116.361930] (-) TimerEvent: {}
+[116.463434] (-) TimerEvent: {}
+[116.564790] (-) TimerEvent: {}
+[116.667821] (-) TimerEvent: {}
+[116.769293] (-) TimerEvent: {}
+[116.818156] (status_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[116.869500] (-) TimerEvent: {}
+[116.970544] (-) TimerEvent: {}
+[117.071593] (-) TimerEvent: {}
+[117.159959] (status_interfaces) StdoutLine: {'line': b'[100%] Built target status_interfaces__rosidl_typesupport_c__pyext\n'}
+[117.171689] (-) TimerEvent: {}
+[117.272629] (-) TimerEvent: {}
+[117.373464] (status_interfaces) StdoutLine: {'line': b'[100%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[117.375283] (-) TimerEvent: {}
+[117.476016] (-) TimerEvent: {}
+[117.576944] (-) TimerEvent: {}
+[117.682591] (-) TimerEvent: {}
+[117.783629] (-) TimerEvent: {}
+[117.884721] (-) TimerEvent: {}
+[117.985605] (-) TimerEvent: {}
+[118.080560] (status_interfaces) StdoutLine: {'line': b'[100%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[118.085741] (-) TimerEvent: {}
+[118.186481] (-) TimerEvent: {}
+[118.287622] (-) TimerEvent: {}
+[118.388646] (-) TimerEvent: {}
+[118.489443] (-) TimerEvent: {}
+[118.508977] (status_interfaces) CommandEnded: {'returncode': 0}
+[118.522363] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'install'}
+[118.589545] (-) TimerEvent: {}
+[118.644720] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/e/practice_ros2/day4/build/status_interfaces'], 'cwd': '/mnt/e/practice_ros2/day4/build/status_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'yelle'), ('GIT_ASKPASS', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/mnt/e/ROS2/install/learning_interface/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2/day4/src/status_interfaces'), ('TERM_PROGRAM_VERSION', '1.140.0'), ('VSCODE_IPC_HOOK_CLI', '/mnt/wslg/runtime-dir/vscode-ipc-9d91a7ae-eb7c-483b-a47a-44816ae35e85.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install:/mnt/e/ROS2/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/16127_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/yelle/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/yelle/.vscode-server/bin/07f806f999227108933c2e30515b26eecc1fda74/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs/:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts/:/mnt/f/python/:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/snap/bin:/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/yelle/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-58ace234cd0120a5.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/yelle/.vscode-server/data/User/workspaceStorage/e6f41f86b35ede8c134856ea99565d88/ms-python.python/pythonrc.py'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/mnt/wslg/runtime-dir/vscode-git-a62b703a53.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_interface:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/mnt/e/practice_ros2/day4/build/status_interfaces'), ('COPILOT_DEBUG_NONCE', '16bded7a2933491874b4262f2c4d1054'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/mnt/e/practice_ros2/test01/install/pybag/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_urdf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_topic/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_tf/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_service/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_qos/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_pkg_python/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_parameter/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_node/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_launch/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_action/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_interface/local/lib/python3.10/dist-packages:/mnt/e/ROS2/install/learning_gazebo/lib/python3.10/site-packages:/mnt/e/ROS2/install/learning_cv/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/mnt/e/practice_ros2/test01/install/cppbag:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface:/mnt/e/practice_ros2/test01/install/pybag:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up')]), 'shell': False}
+[118.689664] (-) TimerEvent: {}
+[118.769385] (status_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[118.789790] (-) TimerEvent: {}
+[118.799104] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces\n'}
+[118.856290] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[118.875220] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[118.889877] (-) TimerEvent: {}
+[118.901857] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[118.939022] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c\n'}
+[118.990062] (-) TimerEvent: {}
+[119.059432] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h\n'}
+[119.090216] (-) TimerEvent: {}
+[119.145637] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h\n'}
+[119.190353] (-) TimerEvent: {}
+[119.242468] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h\n'}
+[119.290480] (-) TimerEvent: {}
+[119.323678] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[119.379436] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h\n'}
+[119.390567] (-) TimerEvent: {}
+[119.453913] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/library_path.sh\n'}
+[119.490902] (-) TimerEvent: {}
+[119.593032] (-) TimerEvent: {}
+[119.694189] (-) TimerEvent: {}
+[119.695305] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/library_path.dsv\n'}
+[119.794351] (-) TimerEvent: {}
+[119.833185] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so\n'}
+[119.894474] (-) TimerEvent: {}
+[119.922224] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so" to ""\n'}
+[119.929484] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[119.944876] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[119.963808] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[119.989194] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h\n'}
+[119.994568] (-) TimerEvent: {}
+[120.095129] (-) TimerEvent: {}
+[120.196158] (-) TimerEvent: {}
+[120.262144] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[120.296294] (-) TimerEvent: {}
+[120.398826] (-) TimerEvent: {}
+[120.444370] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[120.498970] (-) TimerEvent: {}
+[120.600167] (-) TimerEvent: {}
+[120.701663] (-) TimerEvent: {}
+[120.802838] (-) TimerEvent: {}
+[120.849730] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[120.881586] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[120.903094] (-) TimerEvent: {}
+[120.938762] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[120.976242] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[121.003360] (-) TimerEvent: {}
+[121.104276] (-) TimerEvent: {}
+[121.115017] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp\n'}
+[121.204399] (-) TimerEvent: {}
+[121.306052] (-) TimerEvent: {}
+[121.406919] (-) TimerEvent: {}
+[121.482015] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp\n'}
+[121.507032] (-) TimerEvent: {}
+[121.607926] (-) TimerEvent: {}
+[121.704742] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp\n'}
+[121.708049] (-) TimerEvent: {}
+[121.808813] (-) TimerEvent: {}
+[121.909804] (-) TimerEvent: {}
+[121.935902] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp\n'}
+[122.009973] (-) TimerEvent: {}
+[122.111293] (-) TimerEvent: {}
+[122.179273] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[122.211440] (-) TimerEvent: {}
+[122.312548] (-) TimerEvent: {}
+[122.383483] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp\n'}
+[122.412679] (-) TimerEvent: {}
+[122.513508] (-) TimerEvent: {}
+[122.554430] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[122.582547] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[122.607106] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[122.613587] (-) TimerEvent: {}
+[122.631331] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps\n'}
+[122.666750] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[122.713697] (-) TimerEvent: {}
+[122.734782] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[122.793426] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[122.813826] (-) TimerEvent: {}
+[122.863477] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[122.871779] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[122.889314] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[122.909259] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[122.913931] (-) TimerEvent: {}
+[122.935741] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h\n'}
+[123.005429] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c\n'}
+[123.014024] (-) TimerEvent: {}
+[123.086425] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[123.114129] (-) TimerEvent: {}
+[123.144400] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[123.213210] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[123.214215] (-) TimerEvent: {}
+[123.229008] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so\n'}
+[123.296489] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[123.308920] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[123.314336] (-) TimerEvent: {}
+[123.332110] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[123.352775] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[123.377733] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[123.414444] (-) TimerEvent: {}
+[123.467141] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp\n'}
+[123.514576] (-) TimerEvent: {}
+[123.543476] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[123.614727] (-) TimerEvent: {}
+[123.629633] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[123.655641] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so\n'}
+[123.714868] (-) TimerEvent: {}
+[123.752395] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[123.765487] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh\n'}
+[123.815018] (-) TimerEvent: {}
+[123.842343] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv\n'}
+[123.915303] (-) TimerEvent: {}
+[123.967256] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info\n'}
+[124.015437] (-) TimerEvent: {}
+[124.025516] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[124.114044] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[124.115539] (-) TimerEvent: {}
+[124.177051] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[124.215661] (-) TimerEvent: {}
+[124.242080] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[124.302137] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces\n'}
+[124.315756] (-) TimerEvent: {}
+[124.334596] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so\n'}
+[124.401593] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg\n'}
+[124.415856] (-) TimerEvent: {}
+[124.439744] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py\n'}
+[124.509355] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c\n'}
+[124.515958] (-) TimerEvent: {}
+[124.583112] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py\n'}
+[124.616114] (-) TimerEvent: {}
+[124.691311] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[124.716211] (-) TimerEvent: {}
+[124.780047] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[124.816332] (-) TimerEvent: {}
+[124.897008] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[124.916442] (-) TimerEvent: {}
+[125.010176] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[125.016565] (-) TimerEvent: {}
+[125.102471] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[125.116655] (-) TimerEvent: {}
+[125.217145] (-) TimerEvent: {}
+[125.222899] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[125.299483] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py\n'}
+[125.317228] (-) TimerEvent: {}
+[125.417624] (-) TimerEvent: {}
+[125.518140] (-) TimerEvent: {}
+[125.618716] (-) TimerEvent: {}
+[125.719379] (-) TimerEvent: {}
+[125.819888] (-) TimerEvent: {}
+[125.920300] (-) TimerEvent: {}
+[126.020786] (-) TimerEvent: {}
+[126.121239] (-) TimerEvent: {}
+[126.221675] (-) TimerEvent: {}
+[126.322178] (-) TimerEvent: {}
+[126.422639] (-) TimerEvent: {}
+[126.523086] (-) TimerEvent: {}
+[126.623692] (-) TimerEvent: {}
+[126.724157] (-) TimerEvent: {}
+[126.824615] (-) TimerEvent: {}
+[126.925081] (-) TimerEvent: {}
+[127.025520] (-) TimerEvent: {}
+[127.125952] (-) TimerEvent: {}
+[127.226434] (-) TimerEvent: {}
+[127.326966] (-) TimerEvent: {}
+[127.427568] (-) TimerEvent: {}
+[127.528049] (-) TimerEvent: {}
+[127.628647] (-) TimerEvent: {}
+[127.729169] (-) TimerEvent: {}
+[127.764209] (status_interfaces) StdoutLine: {'line': b"Listing '/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...\n"}
+[127.765848] (status_interfaces) StdoutLine: {'line': b"Compiling '/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py'...\n"}
+[127.766783] (status_interfaces) StdoutLine: {'line': b"Listing '/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...\n"}
+[127.767623] (status_interfaces) StdoutLine: {'line': b"Compiling '/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py'...\n"}
+[127.768514] (status_interfaces) StdoutLine: {'line': b"Compiling '/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py'...\n"}
+[127.829297] (-) TimerEvent: {}
+[127.832505] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[127.929446] (-) TimerEvent: {}
+[127.973504] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[128.029716] (-) TimerEvent: {}
+[128.054011] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[128.129820] (-) TimerEvent: {}
+[128.179460] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[128.229944] (-) TimerEvent: {}
+[128.258253] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[128.330103] (-) TimerEvent: {}
+[128.403815] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[128.418361] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so\n'}
+[128.430184] (-) TimerEvent: {}
+[128.530849] (-) TimerEvent: {}
+[128.542663] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so" to ""\n'}
+[128.608219] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/rust_packages/status_interfaces\n'}
+[128.630936] (-) TimerEvent: {}
+[128.666246] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust\n'}
+[128.688377] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/build.rs\n'}
+[128.731142] (-) TimerEvent: {}
+[128.742239] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/Cargo.toml\n'}
+[128.804128] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src\n'}
+[128.829166] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src/lib.rs\n'}
+[128.831217] (-) TimerEvent: {}
+[128.899981] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src/msg\n'}
+[128.931332] (-) TimerEvent: {}
+[128.932435] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src/msg/rmw.rs\n'}
+[129.006907] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/rust/src/msg.rs\n'}
+[129.031457] (-) TimerEvent: {}
+[129.128690] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl\n'}
+[129.131570] (-) TimerEvent: {}
+[129.201410] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg\n'}
+[129.231688] (-) TimerEvent: {}
+[129.301764] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces\n'}
+[129.331787] (-) TimerEvent: {}
+[129.377662] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces\n'}
+[129.431899] (-) TimerEvent: {}
+[129.435398] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh\n'}
+[129.494559] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv\n'}
+[129.532019] (-) TimerEvent: {}
+[129.543048] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/path.sh\n'}
+[129.592496] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/environment/path.dsv\n'}
+[129.632133] (-) TimerEvent: {}
+[129.644355] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/local_setup.bash\n'}
+[129.690380] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/local_setup.sh\n'}
+[129.732244] (-) TimerEvent: {}
+[129.733500] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/local_setup.zsh\n'}
+[129.799341] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/local_setup.dsv\n'}
+[129.832345] (-) TimerEvent: {}
+[129.856915] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/package.dsv\n'}
+[129.931221] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces\n'}
+[129.932435] (-) TimerEvent: {}
+[130.010919] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake\n'}
+[130.032534] (-) TimerEvent: {}
+[130.133027] (-) TimerEvent: {}
+[130.236021] (-) TimerEvent: {}
+[130.237498] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[130.336209] (-) TimerEvent: {}
+[130.437153] (-) TimerEvent: {}
+[130.446774] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[130.537461] (-) TimerEvent: {}
+[130.567565] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[130.637719] (-) TimerEvent: {}
+[130.713963] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake\n'}
+[130.737870] (-) TimerEvent: {}
+[130.803326] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[130.838012] (-) TimerEvent: {}
+[130.931157] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[130.938178] (-) TimerEvent: {}
+[131.038981] (-) TimerEvent: {}
+[131.090956] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[131.139298] (-) TimerEvent: {}
+[131.231024] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[131.239404] (-) TimerEvent: {}
+[131.301000] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[131.339530] (-) TimerEvent: {}
+[131.365630] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[131.431567] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[131.439599] (-) TimerEvent: {}
+[131.502455] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[131.539705] (-) TimerEvent: {}
+[131.574705] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[131.639827] (-) TimerEvent: {}
+[131.645620] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[131.723215] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake\n'}
+[131.739956] (-) TimerEvent: {}
+[131.801198] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[131.840070] (-) TimerEvent: {}
+[131.873225] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[131.925388] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[131.940167] (-) TimerEvent: {}
+[131.985477] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[132.040288] (-) TimerEvent: {}
+[132.059504] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[132.140424] (-) TimerEvent: {}
+[132.141554] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[132.234700] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[132.240521] (-) TimerEvent: {}
+[132.334168] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[132.340688] (-) TimerEvent: {}
+[132.393886] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake\n'}
+[132.440828] (-) TimerEvent: {}
+[132.447743] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake\n'}
+[132.528358] (status_interfaces) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4/install/status_interfaces/share/status_interfaces/package.xml\n'}
+[132.541109] (-) TimerEvent: {}
+[132.599107] (status_interfaces) CommandEnded: {'returncode': 0}
+[132.641213] (-) TimerEvent: {}
+[132.741701] (-) TimerEvent: {}
+[132.842165] (-) TimerEvent: {}
+[132.942731] (-) TimerEvent: {}
+[133.043237] (-) TimerEvent: {}
+[133.144453] (-) TimerEvent: {}
+[133.245045] (-) TimerEvent: {}
+[133.345872] (-) TimerEvent: {}
+[133.446596] (-) TimerEvent: {}
+[133.547095] (-) TimerEvent: {}
+[133.647637] (-) TimerEvent: {}
+[133.748102] (-) TimerEvent: {}
+[133.848596] (-) TimerEvent: {}
+[133.949120] (-) TimerEvent: {}
+[133.999769] (status_interfaces) JobEnded: {'identifier': 'status_interfaces', 'rc': 0}
+[134.011134] (-) EventReactorShutdown: {}

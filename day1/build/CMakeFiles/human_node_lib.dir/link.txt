@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhuman_node_lib.a CMakeFiles/human_node_lib.dir/src/human_node.cpp.o
+/usr/bin/ranlib libhuman_node_lib.a

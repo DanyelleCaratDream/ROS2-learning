@@ -1,0 +1,24 @@
+[24.503s] Invoking command in '/mnt/e/practice_ros2/child_missing_ws/src/status_display_py': CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/practice_ros2/child_missing_ws/install/status_display:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface PYTHONPATH=/mnt/e/practice_ros2/child_missing_ws/build/status_display_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_display_py build --build-base /mnt/e/practice_ros2/child_missing_ws/build/status_display_py/build install --record /mnt/e/practice_ros2/child_missing_ws/build/status_display_py/install.log --single-version-externally-managed install_data
+[29.812s] running egg_info
+[29.816s] writing ../../build/status_display_py/status_display_py.egg-info/PKG-INFO
+[29.825s] writing dependency_links to ../../build/status_display_py/status_display_py.egg-info/dependency_links.txt
+[29.831s] writing entry points to ../../build/status_display_py/status_display_py.egg-info/entry_points.txt
+[29.835s] writing requirements to ../../build/status_display_py/status_display_py.egg-info/requires.txt
+[29.839s] writing top-level names to ../../build/status_display_py/status_display_py.egg-info/top_level.txt
+[29.869s] reading manifest file '../../build/status_display_py/status_display_py.egg-info/SOURCES.txt'
+[30.018s] writing manifest file '../../build/status_display_py/status_display_py.egg-info/SOURCES.txt'
+[30.027s] running build
+[30.031s] running build_py
+[30.066s] copying status_display_py/status_display_node.py -> /mnt/e/practice_ros2/child_missing_ws/build/status_display_py/build/lib/status_display_py
+[30.147s] running install
+[30.149s] running install_lib
+[30.237s] copying /mnt/e/practice_ros2/child_missing_ws/build/status_display_py/build/lib/status_display_py/status_display_node.py -> /mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages/status_display_py
+[30.448s] byte-compiling /mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages/status_display_py/status_display_node.py to status_display_node.cpython-310.pyc
+[30.555s] running install_data
+[30.612s] running install_egg_info
+[30.680s] removing '/mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages/status_display_py-0.0.0-py3.10.egg-info' (and everything under it)
+[30.792s] Copying ../../build/status_display_py/status_display_py.egg-info to /mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages/status_display_py-0.0.0-py3.10.egg-info
+[31.031s] running install_scripts
+[31.519s] Installing sys_status_display script to /mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/status_display_py
+[31.529s] writing list of installed files to '/mnt/e/practice_ros2/child_missing_ws/build/status_display_py/install.log'
+[31.551s] Invoked command in '/mnt/e/practice_ros2/child_missing_ws/src/status_display_py' returned '0': CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/child_missing_ws/install/status_interfaces:/mnt/e/practice_ros2/child_missing_ws/install/status_display:/mnt/e/ROS2/install/learning_topic_cpp:/mnt/e/ROS2/install/learning_service_cpp:/mnt/e/ROS2/install/learning_pkg_c:/mnt/e/ROS2/install/learning_parameter_cpp:/mnt/e/ROS2/install/learning_node_cpp:/mnt/e/ROS2/install/learning_action_cpp:/mnt/e/ROS2/install/learning_interface PYTHONPATH=/mnt/e/practice_ros2/child_missing_ws/build/status_display_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/child_missing_ws/install/status_display_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_display_py build --build-base /mnt/e/practice_ros2/child_missing_ws/build/status_display_py/build install --record /mnt/e/practice_ros2/child_missing_ws/build/status_display_py/install.log --single-version-externally-managed install_data

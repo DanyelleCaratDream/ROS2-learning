@@ -1,0 +1,11 @@
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/uninstall.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/status_display_uninstall.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/hello_qt.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/sys_status_display.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/test.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/edit_cache.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/rebuild_cache.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/list_install_components.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/install.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/install/local.dir
+/mnt/e/practice_ros2/day4/build/status_display/CMakeFiles/install/strip.dir

@@ -1,0 +1,49 @@
+[3.545s] Invoking command in '/mnt/e/practice_ros2/day4/src/demo_python_service': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages:/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /mnt/e/practice_ros2/day4/build/demo_python_service/build install --record /mnt/e/practice_ros2/day4/build/demo_python_service/install.log --single-version-externally-managed install_data
+[4.890s] running egg_info
+[4.893s] creating ../../build/demo_python_service/demo_python_service.egg-info
+[4.896s] writing ../../build/demo_python_service/demo_python_service.egg-info/PKG-INFO
+[4.913s] writing dependency_links to ../../build/demo_python_service/demo_python_service.egg-info/dependency_links.txt
+[4.929s] writing entry points to ../../build/demo_python_service/demo_python_service.egg-info/entry_points.txt
+[4.936s] writing requirements to ../../build/demo_python_service/demo_python_service.egg-info/requires.txt
+[4.944s] writing top-level names to ../../build/demo_python_service/demo_python_service.egg-info/top_level.txt
+[4.960s] writing manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[5.007s] reading manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[5.036s] adding license file 'LICENSE'
+[5.063s] writing manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[5.066s] running build
+[5.070s] running build_py
+[5.079s] creating /mnt/e/practice_ros2/day4/build/demo_python_service/build
+[5.087s] creating /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib
+[5.091s] creating /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service
+[5.109s] copying demo_python_service/face_detect_client_node.py -> /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service
+[5.178s] copying demo_python_service/face_detect_node.py -> /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service
+[5.238s] copying demo_python_service/learn_face_detect.py -> /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service
+[5.300s] copying demo_python_service/__init__.py -> /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service
+[5.327s] running install
+[5.332s] running install_lib
+[5.376s] creating /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service
+[5.407s] copying /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service/face_detect_client_node.py -> /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service
+[5.478s] copying /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service/face_detect_node.py -> /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service
+[5.546s] copying /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service/learn_face_detect.py -> /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service
+[5.619s] copying /mnt/e/practice_ros2/day4/build/demo_python_service/build/lib/demo_python_service/__init__.py -> /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service
+[5.706s] byte-compiling /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service/face_detect_client_node.py to face_detect_client_node.cpython-310.pyc
+[5.810s] byte-compiling /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service/face_detect_node.py to face_detect_node.cpython-310.pyc
+[5.902s] byte-compiling /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service/learn_face_detect.py to learn_face_detect.cpython-310.pyc
+[5.987s] byte-compiling /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service/__init__.py to __init__.cpython-310.pyc
+[6.055s] running install_data
+[6.066s] creating /mnt/e/practice_ros2/day4/install/demo_python_service/share/ament_index
+[6.070s] creating /mnt/e/practice_ros2/day4/install/demo_python_service/share/ament_index/resource_index
+[6.074s] creating /mnt/e/practice_ros2/day4/install/demo_python_service/share/ament_index/resource_index/packages
+[6.096s] copying resource/demo_python_service -> /mnt/e/practice_ros2/day4/install/demo_python_service/share/ament_index/resource_index/packages
+[6.153s] copying package.xml -> /mnt/e/practice_ros2/day4/install/demo_python_service/share/demo_python_service
+[6.193s] creating /mnt/e/practice_ros2/day4/install/demo_python_service/share/demo_python_service/resource
+[6.215s] copying resource/5d.jpg -> /mnt/e/practice_ros2/day4/install/demo_python_service/share/demo_python_service/resource
+[6.297s] copying resource/6d.jpg -> /mnt/e/practice_ros2/day4/install/demo_python_service/share/demo_python_service/resource
+[6.377s] running install_egg_info
+[6.421s] Copying ../../build/demo_python_service/demo_python_service.egg-info to /mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info
+[6.982s] running install_scripts
+[7.190s] Installing face_detect_client_node script to /mnt/e/practice_ros2/day4/install/demo_python_service/lib/demo_python_service
+[7.233s] Installing face_detect_node script to /mnt/e/practice_ros2/day4/install/demo_python_service/lib/demo_python_service
+[7.253s] Installing learn_face_detect script to /mnt/e/practice_ros2/day4/install/demo_python_service/lib/demo_python_service
+[7.282s] writing list of installed files to '/mnt/e/practice_ros2/day4/build/demo_python_service/install.log'
+[7.307s] Invoked command in '/mnt/e/practice_ros2/day4/src/demo_python_service' returned '0': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4/install/demo_python_service/lib/python3.10/site-packages:/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /mnt/e/practice_ros2/day4/build/demo_python_service/build install --record /mnt/e/practice_ros2/day4/build/demo_python_service/install.log --single-version-externally-managed install_data

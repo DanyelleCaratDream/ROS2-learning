@@ -1,0 +1,122 @@
+[0.303s] Invoking command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/demo_cpp_service -- -j24 -l24
+[0.918s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.212s] -- Found chapt4_interfaces: 0.0.0 (/mnt/e/practice_ros2/day4/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[1.505s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.509s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.519s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.539s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.561s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.141s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.187s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.196s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[11.110s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[11.164s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[11.216s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[12.479s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[12.480s] -- Configured cppcheck include dirs: 
+[12.481s] -- Configured cppcheck exclude dirs and/or files: 
+[12.574s] -- Added test 'lint_cmake' to check CMake code style
+[13.030s] -- Added test 'uncrustify' to check C / C++ code style
+[13.032s] -- Configured uncrustify additional arguments: 
+[13.095s] -- Added test 'xmllint' to check XML markup files
+[13.157s] -- Configuring done
+[14.188s] -- Generating done
+[14.763s] -- Build files have been written to: /mnt/e/practice_ros2/day4/build/demo_cpp_service
+[15.174s] [ 25%] Building CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o
+[15.501s] Consolidate compiler generated dependencies of target turtle_contorl
+[15.675s] [ 75%] Built target turtle_contorl
+[25.028s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:11:20: error: ‘Patrol’ was not declared in this scope; did you mean ‘chapt4_interfaces::srv::Patrol’?
+[25.028s]    11 |     rclcpp::Client<Patrol>::SharedPtr svc_;
+[25.029s]       |                    ^~~~~~
+[25.030s]       |                    chapt4_interfaces::srv::Patrol
+[25.031s] In file included from /mnt/e/practice_ros2/day4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.hpp:7,
+[25.031s]                  from /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:2:
+[25.032s] /mnt/e/practice_ros2/day4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.hpp:280:8: note: ‘chapt4_interfaces::srv::Patrol’ declared here
+[25.034s]   280 | struct Patrol
+[25.035s]       |        ^~~~~~
+[25.036s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:11:26: error: template argument 1 is invalid
+[25.036s]    11 |     rclcpp::Client<Patrol>::SharedPtr svc_;
+[25.037s]       |                          ^
+[25.037s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:11:29: error: expected ‘;’ at end of member declaration
+[25.038s]    11 |     rclcpp::Client<Patrol>::SharedPtr svc_;
+[25.038s]       |                             ^~~~~~~~~
+[25.040s]       |                                      ;
+[25.041s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:11:39: error: ‘svc_’ does not name a type
+[25.041s]    11 |     rclcpp::Client<Patrol>::SharedPtr svc_;
+[25.042s]       |                                       ^~~~
+[25.042s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp: In constructor ‘PatrolNode::PatrolNode(const string&)’:
+[25.043s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:16:9: error: ‘patrol_client_’ was not declared in this scope; did you mean ‘rcl_client_t’?
+[25.043s]    16 |         patrol_client_=this->create_client<Patrol>("Patrol");
+[25.044s]       |         ^~~~~~~~~~~~~~
+[25.045s]       |         rcl_client_t
+[25.045s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:16:44: error: ‘Patrol’ was not declared in this scope; did you mean ‘chapt4_interfaces::srv::Patrol’?
+[25.047s]    16 |         patrol_client_=this->create_client<Patrol>("Patrol");
+[25.047s]       |                                            ^~~~~~
+[25.048s]       |                                            chapt4_interfaces::srv::Patrol
+[25.048s] In file included from /mnt/e/practice_ros2/day4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.hpp:7,
+[25.049s]                  from /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:2:
+[25.050s] /mnt/e/practice_ros2/day4/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.hpp:280:8: note: ‘chapt4_interfaces::srv::Patrol’ declared here
+[25.051s]   280 | struct Patrol
+[25.051s]       |        ^~~~~~
+[25.052s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:16:51: error: no matching function for call to ‘PatrolNode::create_client<<expression error> >(const char [7])’
+[25.052s]    16 |         patrol_client_=this->create_client<Patrol>("Patrol");
+[25.053s]       |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+[25.053s] In file included from /opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28,
+[25.054s]                  from /opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22,
+[25.055s]                  from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155,
+[25.055s]                  from /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:1:
+[25.056s] /opt/ros/humble/include/rclcpp/rclcpp/node.hpp:252:3: note: candidate: ‘template<class ServiceT> typename rclcpp::Client<ServiceT>::SharedPtr rclcpp::Node::create_client(const string&, const rmw_qos_profile_t&, rclcpp::CallbackGroup::SharedPtr)’
+[25.056s]   252 |   create_client(
+[25.056s]       |   ^~~~~~~~~~~~~
+[25.057s] /opt/ros/humble/include/rclcpp/rclcpp/node.hpp:252:3: note:   template argument deduction/substitution failed:
+[25.058s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:16:51: error: template argument 1 is invalid
+[25.058s]    16 |         patrol_client_=this->create_client<Patrol>("Patrol");
+[25.059s]       |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+[25.059s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:17:53: error: expected unqualified-id before numeric constant
+[25.060s]    17 |         timer_=this->create_wall_timer(std::chrono::10s,[&]()->void
+[25.061s]       |                                                     ^~~
+[25.061s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp: In lambda function:
+[25.062s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:19:27: error: ‘class PatrolNode’ has no member named ‘patrol_client_’
+[25.062s]    19 |             while (!this->patrol_client_->wait_for_service(1s))
+[25.063s]       |                           ^~~~~~~~~~~~~~
+[25.064s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:27:23: error: ‘TIME’ was not declared in this scope; did you mean ‘ETIME’?
+[25.064s]    27 |                 srand(TIME(NULL));
+[25.065s]       |                       ^~~~
+[25.065s]       |                       ETIME
+[25.066s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:30:31: error: parse error in template argument list
+[25.067s]    30 |             auto request=std::make_shared<Patrol::Request>();
+[25.067s]       |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[25.068s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:30:59: error: no matching function for call to ‘make_shared<<expression error> >()’
+[25.068s]    30 |             auto request=std::make_shared<Patrol::Request>();
+[25.069s]       |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+[25.069s] In file included from /usr/include/c++/11/memory:77,
+[25.070s]                  from /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153,
+[25.070s]                  from /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:1:
+[25.071s] /usr/include/c++/11/bits/shared_ptr.h:875:5: note: candidate: ‘template<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)’
+[25.071s]   875 |     make_shared(_Args&&... __args)
+[25.072s]       |     ^~~~~~~~~~~
+[25.072s] /usr/include/c++/11/bits/shared_ptr.h:875:5: note:   template argument deduction/substitution failed:
+[25.073s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:30:59: error: template argument 1 is invalid
+[25.073s]    30 |             auto request=std::make_shared<Patrol::Request>();
+[25.074s]       |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+[25.074s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:35:19: error: ‘class PatrolNode’ has no member named ‘partrol_client_’
+[25.075s]    35 |             this->partrol_client_->async_send_request(request,[&]()->void
+[25.075s]       |                   ^~~~~~~~~~~~~~~
+[25.076s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp: In lambda function:
+[25.076s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:37:31: error: ‘result_future’ was not declared in this scope
+[25.077s]    37 |                 auto response=result_future.get();
+[25.077s]       |                               ^~~~~~~~~~~~~
+[25.078s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:38:39: error: ‘Patrol’ is not a class, namespace, or enumeration
+[25.078s]    38 |                 if (response->result==Patrol::Response::SUCCESS)
+[25.079s]       |                                       ^~~~~~
+[25.079s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:42:39: error: ‘Patrol’ is not a class, namespace, or enumeration
+[25.080s]    42 |                 if (response->result==Patrol::Response::FAIL)
+[25.082s]       |                                       ^~~~~~
+[25.083s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp: At global scope:
+[25.084s] /mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:5:14: error: two or more data types in declaration of ‘type name’
+[25.084s]     5 | using Patrol=chapt4_interfaces::srv::Patrol
+[25.085s]       |              ^~~~~~~~~~~~~~~~~
+[25.450s] gmake[2]: *** [CMakeFiles/patrol_client.dir/build.make:76: CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o] Error 1
+[25.453s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/patrol_client.dir/all] Error 2
+[25.453s] gmake: *** [Makefile:146: all] Error 2
+[25.455s] Invoked command in '/mnt/e/practice_ros2/day4/build/demo_cpp_service' returned '2': AMENT_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/mnt/e/practice_ros2/day4/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /mnt/e/practice_ros2/day4/build/demo_cpp_service -- -j24 -l24

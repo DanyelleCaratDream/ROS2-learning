@@ -1,0 +1,7 @@
+[01m[K/mnt/e/practice_ros2/day4/src/status_display/src/hello_qt.cpp:2:10:[m[K [01;31m[Kfatal error: [m[KQlabel: No such file or directory
+    2 | #include [01;31m[K<Qlabel>[m[K
+      |          [01;31m[K^~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/hello_qt.dir/build.make:76: CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/hello_qt.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

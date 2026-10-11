@@ -1,0 +1,46 @@
+[0.573s] Invoking command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4_test/build/cpp_pubsub -- -j24 -l24
+[1.329s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[7.863s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[8.486s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[8.500s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[8.503s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[8.579s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.661s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.914s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[8.987s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[9.104s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[9.198s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[9.212s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[9.269s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[13.215s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[13.216s] -- Configured cppcheck include dirs: 
+[13.216s] -- Configured cppcheck exclude dirs and/or files: 
+[13.427s] -- Added test 'lint_cmake' to check CMake code style
+[13.999s] -- Added test 'uncrustify' to check C / C++ code style
+[14.000s] -- Configured uncrustify additional arguments: 
+[14.060s] -- Added test 'xmllint' to check XML markup files
+[14.117s] -- Configuring done
+[15.009s] -- Generating done
+[15.575s] -- Build files have been written to: /mnt/e/practice_ros2/day4_test/build/cpp_pubsub
+[15.964s] [35m[1mConsolidate compiler generated dependencies of target turtle_circle[0m
+[16.724s] [100%] Built target turtle_circle
+[16.877s] Invoked command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4_test/build/cpp_pubsub -- -j24 -l24
+[17.031s] Invoking command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/day4_test/build/cpp_pubsub
+[17.177s] -- Install configuration: ""
+[17.209s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_circle
+[17.278s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub
+[17.305s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub
+[17.328s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh
+[17.348s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv
+[17.422s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh
+[17.460s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv
+[17.552s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash
+[17.574s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh
+[17.590s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh
+[17.608s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv
+[17.662s] -- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/package.dsv
+[17.731s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub
+[17.751s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake
+[17.768s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake
+[17.786s] -- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/package.xml
+[17.795s] Invoked command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/e/practice_ros2/day4_test/install/py_pubsub:/mnt/e/ROS2/install/learning_urdf:/mnt/e/ROS2/install/learning_topic:/mnt/e/ROS2/install/learning_tf:/mnt/e/ROS2/install/learning_service:/mnt/e/ROS2/install/learning_qos:/mnt/e/ROS2/install/learning_pkg_python:/mnt/e/ROS2/install/learning_parameter:/mnt/e/ROS2/install/learning_node:/mnt/e/ROS2/install/learning_launch:/mnt/e/ROS2/install/learning_action:/mnt/e/ROS2/install/learning_gazebo:/mnt/e/ROS2/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /mnt/e/practice_ros2/day4_test/build/cpp_pubsub

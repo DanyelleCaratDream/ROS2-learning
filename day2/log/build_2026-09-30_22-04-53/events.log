@@ -1,0 +1,192 @@
+[0.000000] (-) TimerEvent: {}
+[0.000274] (-) JobUnselected: {'identifier': 'py_pubsub'}
+[0.000581] (cpp_pubsub) JobQueued: {'identifier': 'cpp_pubsub', 'dependencies': OrderedDict()}
+[0.000820] (cpp_pubsub) JobStarted: {'identifier': 'cpp_pubsub'}
+[0.053711] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'cmake'}
+[0.098455] (-) TimerEvent: {}
+[0.124205] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'build'}
+[0.129858] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub', '--', '-j24', '-l24'], 'cwd': '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub', 'env': OrderedDict([('USER', 'yelle'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/9189_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Yelle/.local/bin:/mnt/c/Users/Yelle/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/local/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/bin:/mnt/c/Users/Yelle/bin:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0:/mnt/c/windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts:/mnt/f/python:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/mnt/f/Git/usr/bin/vendor_perl:/mnt/f/Git/usr/bin/core_perl'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.198594] (-) TimerEvent: {}
+[0.299114] (-) TimerEvent: {}
+[0.399730] (-) TimerEvent: {}
+[0.501652] (-) TimerEvent: {}
+[0.577943] (cpp_pubsub) StdoutLine: {'line': b'[ 50%] Built target turtle_circle\n'}
+[0.601845] (-) TimerEvent: {}
+[0.702527] (-) TimerEvent: {}
+[0.803130] (-) TimerEvent: {}
+[0.903478] (-) TimerEvent: {}
+[0.962749] (cpp_pubsub) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target turtle_control\n'}
+[1.003821] (-) TimerEvent: {}
+[1.049183] (cpp_pubsub) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o\n'}
+[1.103986] (-) TimerEvent: {}
+[1.247377] (-) TimerEvent: {}
+[1.348012] (-) TimerEvent: {}
+[1.448590] (-) TimerEvent: {}
+[1.549186] (-) TimerEvent: {}
+[1.649812] (-) TimerEvent: {}
+[1.750827] (-) TimerEvent: {}
+[1.851538] (-) TimerEvent: {}
+[1.952261] (-) TimerEvent: {}
+[2.052949] (-) TimerEvent: {}
+[2.153491] (-) TimerEvent: {}
+[2.254238] (-) TimerEvent: {}
+[2.354940] (-) TimerEvent: {}
+[2.455572] (-) TimerEvent: {}
+[2.556387] (-) TimerEvent: {}
+[2.657410] (-) TimerEvent: {}
+[2.758313] (-) TimerEvent: {}
+[2.859317] (-) TimerEvent: {}
+[2.960042] (-) TimerEvent: {}
+[3.060812] (-) TimerEvent: {}
+[3.161771] (-) TimerEvent: {}
+[3.262701] (-) TimerEvent: {}
+[3.363495] (-) TimerEvent: {}
+[3.464302] (-) TimerEvent: {}
+[3.564904] (-) TimerEvent: {}
+[3.665589] (-) TimerEvent: {}
+[3.766403] (-) TimerEvent: {}
+[3.867200] (-) TimerEvent: {}
+[3.967880] (-) TimerEvent: {}
+[4.068465] (-) TimerEvent: {}
+[4.169113] (-) TimerEvent: {}
+[4.269886] (-) TimerEvent: {}
+[4.370600] (-) TimerEvent: {}
+[4.471330] (-) TimerEvent: {}
+[4.572181] (-) TimerEvent: {}
+[4.672811] (-) TimerEvent: {}
+[4.773547] (-) TimerEvent: {}
+[4.874284] (-) TimerEvent: {}
+[4.975174] (-) TimerEvent: {}
+[5.077835] (-) TimerEvent: {}
+[5.178516] (-) TimerEvent: {}
+[5.279252] (-) TimerEvent: {}
+[5.380216] (-) TimerEvent: {}
+[5.481005] (-) TimerEvent: {}
+[5.581666] (-) TimerEvent: {}
+[5.682563] (-) TimerEvent: {}
+[5.788441] (-) TimerEvent: {}
+[5.889168] (-) TimerEvent: {}
+[5.989890] (-) TimerEvent: {}
+[6.090640] (-) TimerEvent: {}
+[6.191405] (-) TimerEvent: {}
+[6.292161] (-) TimerEvent: {}
+[6.392919] (-) TimerEvent: {}
+[6.493532] (-) TimerEvent: {}
+[6.594139] (-) TimerEvent: {}
+[6.694898] (-) TimerEvent: {}
+[6.795578] (-) TimerEvent: {}
+[6.896366] (-) TimerEvent: {}
+[6.997200] (-) TimerEvent: {}
+[7.098212] (-) TimerEvent: {}
+[7.198938] (-) TimerEvent: {}
+[7.300277] (-) TimerEvent: {}
+[7.423387] (-) TimerEvent: {}
+[7.524106] (-) TimerEvent: {}
+[7.625019] (-) TimerEvent: {}
+[7.725790] (-) TimerEvent: {}
+[7.826555] (-) TimerEvent: {}
+[7.927343] (-) TimerEvent: {}
+[8.028166] (-) TimerEvent: {}
+[8.128876] (-) TimerEvent: {}
+[8.229623] (-) TimerEvent: {}
+[8.330265] (-) TimerEvent: {}
+[8.430785] (-) TimerEvent: {}
+[8.531427] (-) TimerEvent: {}
+[8.634659] (-) TimerEvent: {}
+[8.740649] (-) TimerEvent: {}
+[8.841082] (-) TimerEvent: {}
+[8.941405] (-) TimerEvent: {}
+[9.041779] (-) TimerEvent: {}
+[9.142171] (-) TimerEvent: {}
+[9.242519] (-) TimerEvent: {}
+[9.342957] (-) TimerEvent: {}
+[9.479522] (-) TimerEvent: {}
+[9.557321] (cpp_pubsub) StdoutLine: {'line': b'[100%] Linking CXX executable turtle_control\n'}
+[9.579740] (-) TimerEvent: {}
+[9.680953] (-) TimerEvent: {}
+[9.781851] (-) TimerEvent: {}
+[9.882318] (-) TimerEvent: {}
+[9.982705] (-) TimerEvent: {}
+[10.083094] (-) TimerEvent: {}
+[10.183470] (-) TimerEvent: {}
+[10.283837] (-) TimerEvent: {}
+[10.384399] (-) TimerEvent: {}
+[10.485013] (-) TimerEvent: {}
+[10.585633] (-) TimerEvent: {}
+[10.685965] (-) TimerEvent: {}
+[10.786454] (-) TimerEvent: {}
+[10.887131] (-) TimerEvent: {}
+[10.987854] (-) TimerEvent: {}
+[11.088504] (-) TimerEvent: {}
+[11.189423] (-) TimerEvent: {}
+[11.290409] (-) TimerEvent: {}
+[11.391089] (-) TimerEvent: {}
+[11.491541] (-) TimerEvent: {}
+[11.591867] (-) TimerEvent: {}
+[11.692190] (-) TimerEvent: {}
+[11.792635] (-) TimerEvent: {}
+[11.892981] (-) TimerEvent: {}
+[11.993345] (-) TimerEvent: {}
+[12.093711] (-) TimerEvent: {}
+[12.194060] (-) TimerEvent: {}
+[12.294402] (-) TimerEvent: {}
+[12.394782] (-) TimerEvent: {}
+[12.495237] (-) TimerEvent: {}
+[12.529295] (cpp_pubsub) StdoutLine: {'line': b'[100%] Built target turtle_control\n'}
+[12.558246] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[12.595347] (-) TimerEvent: {}
+[12.595929] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'install'}
+[12.608531] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub'], 'cwd': '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub', 'env': OrderedDict([('USER', 'yelle'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/yelle'), ('OLDPWD', '/mnt/e/practice_ros2'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'yelle'), ('NAME', 'localhost'), ('WSL_INTEROP', '/run/WSL/9189_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Yelle/.local/bin:/mnt/c/Users/Yelle/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/local/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/usr/bin:/mnt/f/Git/mingw64/bin:/mnt/f/Git/usr/bin:/mnt/c/Users/Yelle/bin:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0:/mnt/c/windows/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/f/Git/cmd:/mnt/f/nodejs:/mnt/f/TortoiseGit/bin:/mnt/c/msys64/ucrt64/bin:/mnt/f/python/Scripts:/mnt/f/python:/mnt/f/anaconda:/mnt/f/anaconda/Library/mingw-w64/bin:/mnt/f/anaconda/Library/usr/bin:/mnt/f/anaconda/Library/bin:/mnt/f/anaconda/Scripts:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WindowsApps:/mnt/f/cursor/resources/app/bin:/mnt/f/PyCharm/bin:/mnt/f/claude/bin:/mnt/f/npm_dev/npm-global:/mnt/c/Users/Yelle/AppData/Roaming/npm:/mnt/f/DataGrip 2026.1.3/bin:/mnt/c/Users/Yelle/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/f/flutter/bin:/mnt/f/CodeBuddy CN/bin:/mnt/c/Users/Yelle/bin:/mnt/c/Users/Yelle/AppData/Local/Microsoft/WinGet/Links:/mnt/f/pi-dev:/mnt/f/texlive/2026/bin/windows:/mnt/f/WinRAR:/mnt/f/7-Zip:/mnt/f/CLion 2026.2.2/bin:/mnt/f/Git/usr/bin/vendor_perl:/mnt/f/Git/usr/bin/core_perl'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[12.648124] (cpp_pubsub) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.695541] (-) TimerEvent: {}
+[12.733365] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_circle\n'}
+[12.795730] (-) TimerEvent: {}
+[12.896524] (-) TimerEvent: {}
+[12.940300] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_control\n'}
+[12.996682] (-) TimerEvent: {}
+[13.097387] (-) TimerEvent: {}
+[13.198129] (-) TimerEvent: {}
+[13.298840] (-) TimerEvent: {}
+[13.399489] (-) TimerEvent: {}
+[13.500083] (-) TimerEvent: {}
+[13.578372] (cpp_pubsub) StdoutLine: {'line': b'-- Set runtime path of "/mnt/e/practice_ros2/day4_test/install/cpp_pubsub/lib/cpp_pubsub/turtle_control" to ""\n'}
+[13.600199] (-) TimerEvent: {}
+[13.630934] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub\n'}
+[13.691018] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub\n'}
+[13.700289] (-) TimerEvent: {}
+[13.723208] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh\n'}
+[13.758240] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv\n'}
+[13.785716] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh\n'}
+[13.800405] (-) TimerEvent: {}
+[13.820750] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv\n'}
+[13.857520] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash\n'}
+[13.894548] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh\n'}
+[13.900499] (-) TimerEvent: {}
+[13.924688] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh\n'}
+[13.955311] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv\n'}
+[13.984578] (cpp_pubsub) StdoutLine: {'line': b'-- Installing: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/package.dsv\n'}
+[14.000594] (-) TimerEvent: {}
+[14.101239] (-) TimerEvent: {}
+[14.121895] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub\n'}
+[14.160518] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake\n'}
+[14.186856] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake\n'}
+[14.201374] (-) TimerEvent: {}
+[14.223772] (cpp_pubsub) StdoutLine: {'line': b'-- Up-to-date: /mnt/e/practice_ros2/day4_test/install/cpp_pubsub/share/cpp_pubsub/package.xml\n'}
+[14.266344] (cpp_pubsub) CommandEnded: {'returncode': 0}
+[14.301532] (-) TimerEvent: {}
+[14.402423] (-) TimerEvent: {}
+[14.503057] (-) TimerEvent: {}
+[14.603775] (-) TimerEvent: {}
+[14.729450] (-) TimerEvent: {}
+[14.830507] (-) TimerEvent: {}
+[14.931633] (-) TimerEvent: {}
+[15.032626] (-) TimerEvent: {}
+[15.133951] (-) TimerEvent: {}
+[15.235182] (-) TimerEvent: {}
+[15.335907] (-) TimerEvent: {}
+[15.436870] (-) TimerEvent: {}
+[15.537865] (-) TimerEvent: {}
+[15.638484] (-) TimerEvent: {}
+[15.739283] (-) TimerEvent: {}
+[15.780991] (cpp_pubsub) JobEnded: {'identifier': 'cpp_pubsub', 'rc': 0}
+[15.794112] (-) EventReactorShutdown: {}

@@ -1,0 +1,38 @@
+[17.993s] Invoking command in '/mnt/e/practice_ros2/day4/src/status_publisher': PYTHONPATH=/mnt/e/practice_ros2/day4/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /mnt/e/practice_ros2/day4/build/status_publisher/build install --record /mnt/e/practice_ros2/day4/build/status_publisher/install.log --single-version-externally-managed install_data
+[26.089s] running egg_info
+[26.093s] creating ../../build/status_publisher/status_publisher.egg-info
+[26.096s] writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[26.105s] writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[26.111s] writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[26.139s] writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt
+[26.147s] writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt
+[26.193s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[26.253s] reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[26.311s] adding license file 'LICENSE'
+[26.349s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[26.357s] running build
+[26.361s] running build_py
+[26.385s] creating /mnt/e/practice_ros2/day4/build/status_publisher/build
+[26.388s] creating /mnt/e/practice_ros2/day4/build/status_publisher/build/lib
+[26.390s] creating /mnt/e/practice_ros2/day4/build/status_publisher/build/lib/status_publisher
+[26.399s] copying status_publisher/sys_status_pub.py -> /mnt/e/practice_ros2/day4/build/status_publisher/build/lib/status_publisher
+[26.417s] copying status_publisher/__init__.py -> /mnt/e/practice_ros2/day4/build/status_publisher/build/lib/status_publisher
+[26.428s] running install
+[26.429s] running install_lib
+[26.447s] creating /mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[26.464s] copying /mnt/e/practice_ros2/day4/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[26.509s] copying /mnt/e/practice_ros2/day4/build/status_publisher/build/lib/status_publisher/__init__.py -> /mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[26.582s] byte-compiling /mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc
+[26.620s] byte-compiling /mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages/status_publisher/__init__.py to __init__.cpython-310.pyc
+[26.652s] running install_data
+[26.667s] creating /mnt/e/practice_ros2/day4/install/status_publisher/share/ament_index
+[26.669s] creating /mnt/e/practice_ros2/day4/install/status_publisher/share/ament_index/resource_index
+[26.672s] creating /mnt/e/practice_ros2/day4/install/status_publisher/share/ament_index/resource_index/packages
+[26.689s] copying resource/status_publisher -> /mnt/e/practice_ros2/day4/install/status_publisher/share/ament_index/resource_index/packages
+[26.714s] copying package.xml -> /mnt/e/practice_ros2/day4/install/status_publisher/share/status_publisher
+[26.744s] running install_egg_info
+[26.817s] Copying ../../build/status_publisher/status_publisher.egg-info to /mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[27.155s] running install_scripts
+[27.662s] Installing self_define_node script to /mnt/e/practice_ros2/day4/install/status_publisher/lib/status_publisher
+[27.686s] writing list of installed files to '/mnt/e/practice_ros2/day4/build/status_publisher/install.log'
+[27.733s] Invoked command in '/mnt/e/practice_ros2/day4/src/status_publisher' returned '0': PYTHONPATH=/mnt/e/practice_ros2/day4/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /mnt/e/practice_ros2/day4/build/status_publisher/build install --record /mnt/e/practice_ros2/day4/build/status_publisher/install.log --single-version-externally-managed install_data

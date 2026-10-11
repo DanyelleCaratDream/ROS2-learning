@@ -1,0 +1,25 @@
+[12.222s] Invoking command in '/mnt/e/practice_ros2/day4_test/src/py_pubsub': PYTHONPATH=/mnt/e/practice_ros2/day4_test/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /mnt/e/practice_ros2/day4_test/build/py_pubsub/build install --record /mnt/e/practice_ros2/day4_test/build/py_pubsub/install.log --single-version-externally-managed install_data
+[17.495s] running egg_info
+[17.499s] writing ../../build/py_pubsub/py_pubsub.egg-info/PKG-INFO
+[17.506s] writing dependency_links to ../../build/py_pubsub/py_pubsub.egg-info/dependency_links.txt
+[17.511s] writing entry points to ../../build/py_pubsub/py_pubsub.egg-info/entry_points.txt
+[17.515s] writing requirements to ../../build/py_pubsub/py_pubsub.egg-info/requires.txt
+[17.522s] writing top-level names to ../../build/py_pubsub/py_pubsub.egg-info/top_level.txt
+[17.552s] reading manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[17.590s] adding license file 'LICENSE'
+[17.607s] writing manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[17.611s] running build
+[17.611s] running build_py
+[17.624s] copying py_pubsub/pub_node.py -> /mnt/e/practice_ros2/day4_test/build/py_pubsub/build/lib/py_pubsub
+[17.652s] running install
+[17.653s] running install_lib
+[17.686s] copying /mnt/e/practice_ros2/day4_test/build/py_pubsub/build/lib/py_pubsub/pub_node.py -> /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages/py_pubsub
+[17.772s] byte-compiling /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/pub_node.py to pub_node.cpython-310.pyc
+[17.839s] running install_data
+[17.862s] running install_egg_info
+[17.899s] removing '/mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info' (and everything under it)
+[17.991s] Copying ../../build/py_pubsub/py_pubsub.egg-info to /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info
+[18.208s] running install_scripts
+[18.618s] Installing py_pub script to /mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/py_pubsub
+[18.631s] writing list of installed files to '/mnt/e/practice_ros2/day4_test/build/py_pubsub/install.log'
+[18.654s] Invoked command in '/mnt/e/practice_ros2/day4_test/src/py_pubsub' returned '0': PYTHONPATH=/mnt/e/practice_ros2/day4_test/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/e/practice_ros2/day4_test/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /mnt/e/practice_ros2/day4_test/build/py_pubsub/build install --record /mnt/e/practice_ros2/day4_test/build/py_pubsub/install.log --single-version-externally-managed install_data
