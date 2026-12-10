@@ -1,4 +1,0 @@
-Invoking command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /mnt/e/practice_ros2/day4_test/src/cpp_pubsub -DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/day4_test/install/cpp_pubsub
-Invoked command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /mnt/e/practice_ros2/day4_test/src/cpp_pubsub -DCMAKE_INSTALL_PREFIX=/mnt/e/practice_ros2/day4_test/install/cpp_pubsub
-Invoking command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4_test/build/cpp_pubsub -- -j24 -l24
-Invoked command in '/mnt/e/practice_ros2/day4_test/build/cpp_pubsub' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/e/practice_ros2/day4_test/build/cpp_pubsub -- -j24 -l24

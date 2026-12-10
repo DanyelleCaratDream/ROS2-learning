@@ -1,0 +1,38 @@
+# ROS 2 / colcon outputs
+**/build/
+**/install/
+**/log/
+
+# CMake and compiled artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Third-party repositories cloned inside the workspace
+gazebo_models/
+day1/src/demo_cpp_pkg/include/demo_cpp_pkg/cpp-httplib/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+*.log

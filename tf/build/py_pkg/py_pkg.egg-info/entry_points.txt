@@ -1,5 +1,0 @@
-[console_scripts]
-dynamic = py_pkg.dynamic:main
-echo = py_pkg.echo:main
-static = py_pkg.static:main
-

@@ -1,6 +1,0 @@
-[01m[K/mnt/e/practice_ros2/tf/src/cpp_pkg/src/static.cpp:12:5:[m[K [01;31m[Kerror: [m[Knon-static data member declared with placeholder ‘[01m[Kauto[m[K’
-   12 |     [01;31m[Kauto[m[K broadcaster_=std::make_shared<tf2_ros::StaticTransformBroadcaster>(this);
-      |     [01;31m[K^~~~[m[K
-gmake[2]: *** [CMakeFiles/static.dir/build.make:76: CMakeFiles/static.dir/src/static.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/static.dir/all] Error 2
-gmake: *** [Makefile:146: all] Error 2

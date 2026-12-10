@@ -29,7 +29,6 @@ class FaceDetectorNode(Node):
                 self.number_of_times_to_upsample=parameter.value
             if parameter.name=="model":
                 self.model=parameter.value
-
         return SetParametersResult(successful=True)
 
     def detect_face_callback(self,request,response):

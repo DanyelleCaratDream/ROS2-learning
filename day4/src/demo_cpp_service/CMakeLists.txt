@@ -31,4 +31,6 @@ endif()
 
 install(TARGETS turtle_contorl patrol_client DESTINATION lib/${PROJECT_NAME})
 
+install(DIRECTORY launch DESTINATION lib/${PROJECT_NAME})
+
 ament_package()

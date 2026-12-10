@@ -1,4 +1,0 @@
-[ 50%] Built target hello_qt
-Consolidate compiler generated dependencies of target sys_status_display
-[ 75%] Building CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o
-[100%] Linking CXX executable sys_status_display

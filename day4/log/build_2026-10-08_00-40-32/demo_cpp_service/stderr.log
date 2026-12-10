@@ -1,8 +1,0 @@
-/mnt/e/practice_ros2/day4/src/demo_cpp_service/src/patrol_client.cpp:2:10: fatal error: chapt4_interfaces/srv/patrol.hpp: No such file or directory
-    2 | #include <chapt4_interfaces/srv/patrol.hpp>
-      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-compilation terminated.
-gmake[2]: *** [CMakeFiles/patrol_client.dir/build.make:76: CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/patrol_client.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
-gmake: *** [Makefile:146: all] Error 2

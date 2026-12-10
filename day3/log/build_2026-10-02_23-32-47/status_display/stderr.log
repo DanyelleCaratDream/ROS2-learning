@@ -1,3 +1,0 @@
-gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Interrupt
-gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sys_status_display.dir/all] Interrupt
-gmake: *** [Makefile:146: all] Interrupt

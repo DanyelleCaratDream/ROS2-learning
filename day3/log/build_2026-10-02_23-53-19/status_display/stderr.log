@@ -1,9 +1,0 @@
-/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp: In constructor ‘SysStatusDisplay::SysStatusDisplay()’:
-/mnt/e/practice_ros2/day4/src/status_display/src/sys_status_display.cpp:17:40: error: cannot convert ‘std::shared_ptr<QLabel>’ to ‘QLabel*’ in assignment
-   17 |         label_=std::make_shared<QLabel>();
-      |                ~~~~~~~~~~~~~~~~~~~~~~~~^~
-      |                                        |
-      |                                        std::shared_ptr<QLabel>
-gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sys_status_display.dir/all] Error 2
-gmake: *** [Makefile:146: all] Error 2

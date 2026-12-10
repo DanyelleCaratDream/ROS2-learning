@@ -1,2 +1,0 @@
-/usr/bin/ar qc libperson_lib.a CMakeFiles/person_lib.dir/src/person.cpp.o
-/usr/bin/ranlib libperson_lib.a

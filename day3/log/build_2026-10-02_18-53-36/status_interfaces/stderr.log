@@ -1,4 +1,0 @@
-[31mCMake Error at CMakeLists.txt:13 (rosidl_generators_interfaces):
-  Unknown CMake command "rosidl_generators_interfaces".
-
-[0m

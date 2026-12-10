@@ -1,6 +1,0 @@
-{
-  "package_name": "status_interfaces",
-  "non_idl_tuples": [
-    "/mnt/e/practice_ros2/day4/src/status_interfaces:msg/SystemStatus.msg"
-  ]
-}

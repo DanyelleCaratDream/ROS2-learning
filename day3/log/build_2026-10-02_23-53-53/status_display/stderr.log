@@ -1,6 +1,0 @@
-/usr/bin/ld: cannot find -lrclcpp: No such file or directory
-/usr/bin/ld: cannot find -lstatus_interfaces: No such file or directory
-collect2: error: ld returned 1 exit status
-gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:162: sys_status_display] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sys_status_display.dir/all] Error 2
-gmake: *** [Makefile:146: all] Error 2

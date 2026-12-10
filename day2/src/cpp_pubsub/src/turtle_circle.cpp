@@ -13,7 +13,7 @@ public:
     TurtleCircleNode(const string & nodename):Node(nodename)
     {
         publisher_=this->create_publisher<geometry_msgs::msg::Twist>("/turtle1/cmd_vel",10);
-        timer_=this->create_wall_timer(1000ms,bind(&TurtleCircleNode::time_callback,this));
+        timer_=this->create_wall_timer(1s,bind(&TurtleCircleNode::time_callback,this));
     };
 
     void time_callback()

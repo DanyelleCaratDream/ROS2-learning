@@ -1,7 +1,0 @@
-{
-  "package_name": "chapt4_interfaces",
-  "non_idl_tuples": [
-    "/mnt/e/practice_ros2/test1/src/chapt4_interfaces:srv/FaceDetector.srv",
-    "/mnt/e/practice_ros2/test1/src/chapt4_interfaces:srv/Patrol.srv"
-  ]
-}
