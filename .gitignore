@@ -28,6 +28,10 @@ venv/
 .env.*
 !.env.example
 
+# Local editor and project metadata
+.vscode/
+PROJECT_STATE.md
+
 # Third-party repositories cloned inside the workspace
 gazebo_models/
 day1/src/demo_cpp_pkg/include/demo_cpp_pkg/cpp-httplib/
