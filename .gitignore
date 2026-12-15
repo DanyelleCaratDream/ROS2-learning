@@ -31,6 +31,8 @@ venv/
 # Local editor and project metadata
 .vscode/
 PROJECT_STATE.md
+README.md
+docs/
 
 # Third-party repositories cloned inside the workspace
 gazebo_models/

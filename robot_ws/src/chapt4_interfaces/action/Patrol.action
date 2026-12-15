@@ -1,0 +1,24 @@
+# 巡逻目标点
+float32 target_x  # 目标x值
+float32 target_y  # 目标y值
+float32 tolerance  # 到达容差（米）
+float32 timeout_sec  # 超时时间（秒）
+---
+# 处理结果
+int8 SUCCESS = 1
+int8 INVALID_TARGET = 0
+int8 TIMEOUT = 2
+int8 CANCELED = 3
+
+int8 result  # 处理结果
+float32 final_distance  # 结束时距离目标点的距离
+float32 elapsed_time  # 任务耗时（秒）
+int32 detect_number  # 到点后检测到的目标数量
+float32 detect_use_time  # 检测耗时（秒）
+string message  # 结果说明
+---
+# 过程反馈
+float32 current_x
+float32 current_y
+float32 remaining_distance  # 剩余距离
+float32 heading_error  # 带符号航向误差（弧度，归一化到 -pi~pi）

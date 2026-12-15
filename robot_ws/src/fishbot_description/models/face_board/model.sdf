@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="face_board">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>0.02 0.48 0.36</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.02 0.48 0.36</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://face_board/materials/scripts</uri>
+            <uri>model://face_board/materials/textures</uri>
+            <name>face_board/FaceBoard</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
