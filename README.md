@@ -1,0 +1,72 @@
+# ROS 2 移动机器人巡逻与视觉检测
+
+基于 **ROS 2 Humble + Gazebo Classic 11** 的差速移动机器人项目：自定义 `Patrol` Action 实现目标点闭环移动、超时与取消处理；到达目标后抓取相机图像并调用人脸检测服务；运行状态通过 Qt 界面实时显示。
+
+`ROS 2 Humble` · `Gazebo 11` · `C++ / Python` · `WSL2 Ubuntu 22.04`
+
+> 演示视频与 Qt/节点截图正在补录，录制说明见 [docs/media/README.md](docs/media/README.md)；当前可先查看下方架构图与实测证据。
+
+## 项目亮点
+
+- **自定义 Action 闭环控制**：`/patrol` 提供 Goal / Feedback / Result；服务端用 `/odom` 反馈完成“原地转向 + 直线前进”的比例控制，支持容差、减速、停车，以及 `INVALID_TARGET`、`TIMEOUT`、`CANCELED` 三类异常分支。
+- **到点触发视觉检测**：到达目标后取 `/camera/image_raw` 最新帧，调用 `/FaceDetector`（`face_recognition`），返回检测数量、类别与耗时。
+- **可观测**：`status_publisher` 发布 CPU、内存、网络与机器人状态到 `/sys_status`，Qt/C++ 界面实时显示。
+- **可复现**：`scripts/run_batch.sh` 一条命令完成无界面启动、10 组批量任务、日志与 CSV 保存；干净工作区重新构建验证通过。
+- **实测证据齐全**：批量 10/10 成功，三类失败场景均有终端记录，节点/话题列表与 Qt、节点关系截图可查。
+
+## 系统架构
+
+![系统结构](docs/media/architecture.png)
+
+## 实测结果（2026-12-21）
+
+| 验收项 | 结果 | 证据 |
+|---|---|---|
+| 干净工作区构建 | 7/7 包构建通过，安装内容含 `launch urdf world models config` | [clean_build.log](robot_ws/results/evidence/clean_build.log) |
+| 干净构建单点冒烟 | `SUCCESS`，误差 0.190 m，耗时 2.73 s，检测 1 张人脸 | [clean_clone_smoke.txt](robot_ws/results/evidence/clean_clone_smoke.txt) |
+| 批量 10 组目标 | 10/10 成功；平均误差 0.1930 m，最大 0.1990 m；平均耗时 5.32 s | [batch_results.csv](robot_ws/results/batch_results.csv) · [运行日志](robot_ws/results/runs/20261221_205903/batch_client.log) |
+| 异常分支 | `INVALID_TARGET`、`TIMEOUT`（2.00 s）、`CANCELED`（result=3）均符合预期 | [failure_cases.txt](robot_ws/results/evidence/failure_cases.txt) |
+| 状态与节点 | `/patrol`、`/FaceDetector`、`/odom`、`/camera/image_raw`、`/sys_status` 等正常；状态发布日志正常，Qt 界面截图待补录 | [runtime_nodes.txt](robot_ws/results/evidence/runtime_nodes.txt) · [failure_server.log](robot_ws/results/evidence/failure_server.log) |
+
+## 快速开始
+
+完整环境、依赖和故障排查见 **[robot_ws/README.md](robot_ws/README.md)**（10 分钟内可完成构建和首次运行）：
+
+```bash
+git clone https://gitee.com/DanyelleCaratDream/ros2-learning-library.git
+cd ros2-learning-library/robot_ws
+source /opt/ros/humble/setup.bash
+colcon build --symlink-install
+source install/setup.bash
+
+# 启动 Gazebo + 小车 + 视觉服务 + Action 服务端 + Qt 监控
+ros2 launch fishbot_description robot_demo.launch.py
+
+# 另开终端，下发单点目标 (1.5, 0)
+ros2 run demo_cpp_service patrol_action_client 1.5 0.0 0.2 30
+
+# 或一键跑完 10 组批量任务并保存日志与 CSV
+bash scripts/run_batch.sh
+```
+
+> GitHub 镜像：<https://github.com/DanyelleCaratDream/ROS2-learning>（目录名为 `ROS2-learning`，命令相同）。
+
+## 演示与证据
+
+| 内容 | 位置 |
+|---|---|
+| 架构图 | [docs/media/architecture.png](docs/media/architecture.png) |
+| 演示视频与截图 | 待补录（命名与录制步骤见 [docs/media/README.md](docs/media/README.md)） |
+| 批量 CSV / 日志 | [robot_ws/results/batch_results.csv](robot_ws/results/batch_results.csv) · [runs/](robot_ws/results/runs/) |
+| 失败场景与冒烟记录 | [robot_ws/results/evidence/](robot_ws/results/evidence/) |
+| 录制说明 | [docs/media/README.md](docs/media/README.md) |
+
+## 仓库结构
+
+| 路径 | 说明 |
+|---|---|
+| **`robot_ws/`** | **当前交付的 ROS 2 工作区**（7 个包、启动文件、一键脚本、测试结果） |
+| **`docs/media/`** | 架构图与录制说明（演示视频、截图待补录） |
+| `day1/` – `day6/`、`test1/`、`test2/`、`child_missing_ws/`、`模板/` | ROS 2 学习过程记录与旧练习，保留原样，不参与 `robot_ws` 构建 |
+
+> 看项目只需关注 `robot_ws/` 和 `docs/media/`；其余目录是学习阶段的原始记录。

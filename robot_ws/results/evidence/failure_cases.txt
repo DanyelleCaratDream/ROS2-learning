@@ -1,0 +1,90 @@
+验证环境：Ubuntu 22.04 / ROS 2 Humble / Gazebo 11.10.2；2026-12-21；无界面（gui:=false enable_monitor:=false）
+
+===== 1. 非法目标 INVALID_TARGET =====
+$ ros2 run demo_cpp_service patrol_action_client 99 0 0.2 5
+[INFO] [1797858241.830880696] [patrol_action_client]: 等待巡逻Action服务端上线中……
+[INFO] [1797858241.909796963] [patrol_action_client]: 单点任务：目标(99.00, 0.00) 容差0.20 超时5.0
+[INFO] [1797858241.911648099] [patrol_action_client]: 结果：INVALID_TARGET 最终距离0.000m 耗时0.00s 检测数量0 检测耗时0.000s 说明：目标点超出可活动范围，任务无效
+
+===== 2. 短超时 TIMEOUT =====
+$ ros2 run demo_cpp_service patrol_action_client 4.0 4.0 0.2 2.0
+[INFO] [1797858244.330818473] [patrol_action_client]: 单点任务：目标(4.00, 4.00) 容差0.20 超时2.0
+[INFO] [1797858244.331511121] [patrol_action_client]: 反馈：当前位置(-0.00, -0.00) 剩余距离5.66m 航向误差0.79rad
+[INFO] [1797858244.431778504] [patrol_action_client]: 反馈：当前位置(-0.00, -0.00) 剩余距离5.66m 航向误差0.76rad
+[INFO] [1797858244.531702381] [patrol_action_client]: 反馈：当前位置(-0.00, -0.00) 剩余距离5.66m 航向误差0.67rad
+[INFO] [1797858244.631979333] [patrol_action_client]: 反馈：当前位置(-0.00, -0.00) 剩余距离5.66m 航向误差0.59rad
+[INFO] [1797858244.781862499] [patrol_action_client]: 反馈：当前位置(-0.00, -0.00) 剩余距离5.66m 航向误差0.49rad
+[INFO] [1797858244.931793462] [patrol_action_client]: 反馈：当前位置(0.00, 0.00) 剩余距离5.66m 航向误差0.39rad
+[INFO] [1797858245.082096108] [patrol_action_client]: 反馈：当前位置(0.00, 0.00) 剩余距离5.66m 航向误差0.32rad
+[INFO] [1797858245.182037400] [patrol_action_client]: 反馈：当前位置(0.00, 0.00) 剩余距离5.66m 航向误差0.27rad
+[INFO] [1797858245.331781594] [patrol_action_client]: 反馈：当前位置(0.00, 0.00) 剩余距离5.66m 航向误差0.22rad
+[INFO] [1797858245.482002090] [patrol_action_client]: 反馈：当前位置(0.00, 0.00) 剩余距离5.66m 航向误差0.15rad
+[INFO] [1797858245.582178380] [patrol_action_client]: 反馈：当前位置(0.01, 0.01) 剩余距离5.65m 航向误差0.06rad
+[INFO] [1797858245.731721011] [patrol_action_client]: 反馈：当前位置(0.03, 0.03) 剩余距离5.62m 航向误差-0.07rad
+[INFO] [1797858245.831974632] [patrol_action_client]: 反馈：当前位置(0.05, 0.05) 剩余距离5.59m 航向误差-0.17rad
+[INFO] [1797858245.931976726] [patrol_action_client]: 反馈：当前位置(0.07, 0.09) 剩余距离5.54m 航向误差-0.26rad
+[INFO] [1797858246.081845212] [patrol_action_client]: 反馈：当前位置(0.10, 0.14) 剩余距离5.48m 航向误差-0.37rad
+[INFO] [1797858246.181706898] [patrol_action_client]: 反馈：当前位置(0.11, 0.18) 剩余距离5.45m 航向误差-0.47rad
+[INFO] [1797858246.332609474] [patrol_action_client]: 结果：TIMEOUT 最终距离5.423m 耗时2.00s 检测数量0 检测耗时0.000s 说明：到达目标点超时
+
+===== 3. 主动取消 CANCELED =====
+$ ros2 action send_goal /patrol chapt4_interfaces/action/Patrol "{target_x: 4.0, target_y: -4.0, tolerance: 0.2, timeout_sec: 30.0}" --feedback
+（约 3 秒后在新终端按 Ctrl-C；下面记录客户端终止前的输出来自同一命令的 SIGINT 处理）
+Waiting for an action server to become available...
+Sending goal:
+     target_x: 4.0
+target_y: -4.0
+tolerance: 0.2
+timeout_sec: 30.0
+
+Goal accepted with ID: c8586882eaf3420999cfcb9e9b5bc898
+
+Feedback:
+    current_x: 0.12335509061813354
+current_y: 0.22517074644565582
+remaining_distance: 5.734147071838379
+heading_error: -2.311795234680176
+
+Feedback:
+    current_x: 0.12335201352834702
+current_y: 0.2251809537410736
+remaining_distance: 5.734156608581543
+heading_error: -2.283907413482666
+
+Feedback:
+    current_x: 0.12334474176168442
+current_y: 0.2251293957233429
+remaining_distance: 5.734123706817627
+heading_error: -2.142512321472168
+
+Feedback:
+    current_x: 0.12334463745355606
+current_y: 0.2251286655664444
+remaining_distance: 5.734123229980469
+heading_error: -2.029118061065674
+
+Canceling goal...
+Feedback:
+    current_x: 0.12334553152322769
+current_y: 0.2251315712928772
+remaining_distance: 5.734124660491943
+heading_error: -1.9157346487045288
+
+Goal canceled.
+Result:
+    result: 3
+final_distance: 5.734124660491943
+elapsed_time: 0.6001485586166382
+detect_number: 0
+detect_use_time: 0.0
+message: 目标已取消
+
+Goal finished with status: CANCELED
+
+----- 服务端日志摘录（CANCELED 相关） -----
+[patrol_action_server-5] [INFO] [1797858241.910252250] [patrol_action_server]: 收到目标点：(99.00, 0.00) 容差=0.20 超时=5.0
+[patrol_action_server-5] [INFO] [1797858244.331104275] [patrol_action_server]: 收到目标点：(4.00, 4.00) 容差=0.20 超时=2.0
+[patrol_action_server-5] [INFO] [1797858246.331661153] [patrol_action_server]: 到达目标点超时
+[patrol_action_server-5] [INFO] [1797858250.025526187] [patrol_action_server]: 收到目标点：(4.00, -4.00) 容差=0.20 超时=30.0
+[patrol_action_server-5] [INFO] [1797858250.577075681] [patrol_action_server]: 收到取消目标请求
+[patrol_action_server-5] [INFO] [1797858250.626041138] [patrol_action_server]: 目标已取消

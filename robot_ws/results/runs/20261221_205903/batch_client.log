@@ -1,0 +1,24 @@
+[INFO] [1797857982.393321237] [patrol_action_client]: 批量任务 1/10：目标点(1.50, 0.00)
+[INFO] [1797857985.317002790] [patrol_action_client]: 任务1结果：SUCCESS 最终距离0.191m 耗时2.92s
+[INFO] [1797857985.317135828] [patrol_action_client]: 批量任务 2/10：目标点(1.20, 0.80)
+[INFO] [1797857991.054316066] [patrol_action_client]: 任务2结果：SUCCESS 最终距离0.187m 耗时5.74s
+[INFO] [1797857991.054406203] [patrol_action_client]: 批量任务 3/10：目标点(0.50, 1.00)
+[INFO] [1797857995.657514023] [patrol_action_client]: 任务3结果：SUCCESS 最终距离0.198m 耗时4.60s
+[INFO] [1797857995.657675496] [patrol_action_client]: 批量任务 4/10：目标点(0.00, 0.60)
+[INFO] [1797857998.557261964] [patrol_action_client]: 任务4结果：SUCCESS 最终距离0.199m 耗时2.90s
+[INFO] [1797857998.557305657] [patrol_action_client]: 批量任务 5/10：目标点(0.80, -0.50)
+[INFO] [1797858006.540334675] [patrol_action_client]: 任务5结果：SUCCESS 最终距离0.195m 耗时7.98s
+[INFO] [1797858006.540444892] [patrol_action_client]: 批量任务 6/10：目标点(1.50, -0.80)
+[INFO] [1797858009.296390878] [patrol_action_client]: 任务6结果：SUCCESS 最终距离0.187m 耗时2.76s
+[INFO] [1797858009.296456126] [patrol_action_client]: 批量任务 7/10：目标点(0.30, -1.00)
+[INFO] [1797858017.576095437] [patrol_action_client]: 任务7结果：SUCCESS 最终距离0.188m 耗时8.28s
+[INFO] [1797858017.576183537] [patrol_action_client]: 批量任务 8/10：目标点(-0.50, -0.50)
+[INFO] [1797858022.203380971] [patrol_action_client]: 任务8结果：SUCCESS 最终距离0.198m 耗时4.63s
+[INFO] [1797858022.203434433] [patrol_action_client]: 批量任务 9/10：目标点(-0.50, 0.50)
+[INFO] [1797858029.179018919] [patrol_action_client]: 任务9结果：SUCCESS 最终距离0.188m 耗时6.97s
+[INFO] [1797858029.179137845] [patrol_action_client]: 批量任务 10/10：目标点(0.50, 0.00)
+[INFO] [1797858035.592375314] [patrol_action_client]: 任务10结果：SUCCESS 最终距离0.199m 耗时6.41s
+[INFO] [1797858035.595720216] [patrol_action_client]: ========== 批量任务汇总 ==========
+[INFO] [1797858035.595804968] [patrol_action_client]: 总任务数：10，成功：10，成功率：100.0%
+[INFO] [1797858035.595817279] [patrol_action_client]: 成功任务平均最终误差：0.1930m，最大最终误差：0.1990m，平均耗时：5.32s
+[INFO] [1797858035.595824433] [patrol_action_client]: 结果已写入：results/batch_results.csv

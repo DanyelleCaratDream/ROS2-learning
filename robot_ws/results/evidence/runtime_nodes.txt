@@ -1,0 +1,32 @@
+$ ros2 node list
+/FaceDetector
+/camera_controller
+/fishbot_diff_drive
+/fishbot_joint_state_publisher
+/gazebo
+/patrol_action_server
+/robot_state_publisher
+/self_define_node
+
+$ ros2 action list
+/patrol
+
+$ ros2 topic list
+/camera/camera_info
+/camera/image_raw
+/clock
+/cmd_vel
+/joint_states
+/odom
+/parameter_events
+/performance_metrics
+/robot_description
+/robot_state
+/rosout
+/sys_status
+/tf
+/tf_static
+
+$ ros2 service list (筛选项目接口)
+/FaceDetector
+/spawn_entity

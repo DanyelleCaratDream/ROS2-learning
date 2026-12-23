@@ -1,0 +1,6 @@
+* text=auto
+
+# 脚本和 ROS 2 源码在 WSL/Linux 下运行，固定使用 LF
+*.sh text eol=lf
+*.py text eol=lf
+*.log text eol=lf
