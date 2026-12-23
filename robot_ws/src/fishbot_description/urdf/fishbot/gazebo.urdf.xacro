@@ -79,4 +79,23 @@
             </plugin>
         </sensor>
     </gazebo>
+
+    <!-- 导航模式才启用的底盘接触传感器，发布 /bumper_states 用于碰撞计数 -->
+    <xacro:if value="$(arg enable_nav_sensors)">
+        <gazebo reference="base_link">
+            <sensor name="base_contact" type="contact">
+                <always_on>true</always_on>
+                <update_rate>30</update_rate>
+                <contact>
+                    <collision>base_link_collision</collision>
+                </contact>
+                <plugin name="gazebo_ros_bumper_controller" filename="libgazebo_ros_bumper.so">
+                    <ros>
+                        <namespace>/</namespace>
+                    </ros>
+                    <frame_name>base_link</frame_name>
+                </plugin>
+            </sensor>
+        </gazebo>
+    </xacro:if>
 </robot>

@@ -25,6 +25,10 @@ def generate_launch_description():
     action_declare_arg_server = launch.actions.DeclareLaunchArgument(
         name="server", default_value="true", description="是否启动Gazebo服务端"
     )
+    action_declare_arg_nav_sensors = launch.actions.DeclareLaunchArgument(
+        name="enable_nav_sensors", default_value="false",
+        description="是否加载导航用雷达与碰撞传感器（默认关闭，旧演示不受影响）"
+    )
 
     # 让Gazebo能找到包里的人脸展板模型
     action_append_model_path = AppendEnvironmentVariable(
@@ -32,7 +36,12 @@ def generate_launch_description():
     )
 
     substitutions_robot_description = launch.substitutions.Command(
-        ["xacro ", LaunchConfiguration("model")]
+        [
+            "xacro ",
+            LaunchConfiguration("model"),
+            " enable_nav_sensors:=",
+            LaunchConfiguration("enable_nav_sensors"),
+        ]
     )
     robot_description_value = launch_ros.parameter_descriptions.ParameterValue(
         substitutions_robot_description, value_type=str
@@ -78,6 +87,7 @@ def generate_launch_description():
         action_declare_arg_world,
         action_declare_arg_gui,
         action_declare_arg_server,
+        action_declare_arg_nav_sensors,
         action_append_model_path,
         action_robot_state_publisher,
         action_gazebo,

@@ -1,0 +1,40 @@
+[INFO] [launch]: All log files can be found below /home/yelle/.ros/log/2026-12-23-20-43-20-981159-localhost-3298
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [3301]
+[INFO] [gzserver-2]: process started with pid [3303]
+[INFO] [spawn_entity.py-3]: process started with pid [3305]
+[INFO] [async_slam_toolbox_node-4]: process started with pid [3307]
+[async_slam_toolbox_node-4] [INFO] [1798029830.834479301] [slam_toolbox]: Node using stack size 40000000
+[robot_state_publisher-1] [INFO] [1798029830.975100771] [robot_state_publisher]: got segment back_caster_link
+[robot_state_publisher-1] [INFO] [1798029830.975242500] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-1] [INFO] [1798029830.975251191] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1798029830.975255194] [robot_state_publisher]: got segment camera_link
+[robot_state_publisher-1] [INFO] [1798029830.975258323] [robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-1] [INFO] [1798029830.975261684] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-1] [INFO] [1798029830.975264738] [robot_state_publisher]: got segment laser_cylinder_link
+[robot_state_publisher-1] [INFO] [1798029830.975267890] [robot_state_publisher]: got segment laser_link
+[robot_state_publisher-1] [INFO] [1798029830.975270989] [robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-1] [INFO] [1798029830.975274214] [robot_state_publisher]: got segment right_wheel_link
+[async_slam_toolbox_node-4] [INFO] [1798029832.085184791] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-4] [INFO] [1798029832.085608682] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[spawn_entity.py-3] [INFO] [1798029835.811313380] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1798029835.811815954] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-3] [INFO] [1798029835.860076187] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-3] [INFO] [1798029835.872009976] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1798029835.872274632] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1798029835.949335900] [spawn_entity]: Calling service /spawn_entity
+[gzserver-2] [INFO] [1798029836.139480575] [gazebo_ros_bumper_controller]: Publishing contact states to [/bumper_states]
+[gzserver-2] [INFO] [1798029837.246958483] [camera_controller]: Publishing camera info to [/camera/camera_info]
+[spawn_entity.py-3] [INFO] [1798029837.253570955] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [fishbot]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 3305]
+[gzserver-2] [INFO] [1798029837.572071984] [fishbot_diff_drive]: Wheel pair 1 separation set to [0.200000m]
+[gzserver-2] [INFO] [1798029837.572149407] [fishbot_diff_drive]: Wheel pair 1 diameter set to [0.064000m]
+[gzserver-2] [INFO] [1798029837.573434035] [fishbot_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-2] [INFO] [1798029837.597895442] [fishbot_diff_drive]: Advertise odometry on [/odom]
+[gzserver-2] [INFO] [1798029837.664885043] [fishbot_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-2] [INFO] [1798029837.664979744] [fishbot_diff_drive]: Publishing wheel transforms between [base_footprint], [left_wheel_joint] and [right_wheel_joint]
+[gzserver-2] [INFO] [1798029837.716871082] [fishbot_joint_state_publisher]: Going to publish joint [left_wheel_joint]
+[gzserver-2] [INFO] [1798029837.716941086] [fishbot_joint_state_publisher]: Going to publish joint [right_wheel_joint]
+[async_slam_toolbox_node-4] [WARN] [1798029837.823748348] [slam_toolbox]: minimum laser range setting (0.0 m) exceeds the capabilities of the used Lidar (0.1 m)
+[async_slam_toolbox_node-4] [WARN] [1798029837.824043216] [slam_toolbox]: maximum laser range setting (20.0 m) exceeds the capabilities of the used Lidar (12.0 m)
+[async_slam_toolbox_node-4] Registering sensor: [Custom Described Lidar]

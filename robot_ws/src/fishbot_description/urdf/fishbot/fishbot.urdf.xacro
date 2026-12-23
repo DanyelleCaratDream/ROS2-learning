@@ -1,5 +1,6 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="fishbot">
+    <xacro:arg name="enable_nav_sensors" default="false"/>
     <!-- 基础部分 -->
     <xacro:include filename="$(find fishbot_description)/urdf/fishbot/base.urdf.xacro"/>
     <!-- 传感器部分 -->
