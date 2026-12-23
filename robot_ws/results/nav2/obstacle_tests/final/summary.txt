@@ -1,0 +1,5 @@
+场景A 重规划+代价地图成功：1/1
+场景B 移障重试成功率：3/3
+场景B 检测到恢复行为次数：3/3
+总碰撞次数：0
+CSV：/mnt/e/practice_ros2/robot_ws/results/nav2/obstacle_tests/final/results.csv
