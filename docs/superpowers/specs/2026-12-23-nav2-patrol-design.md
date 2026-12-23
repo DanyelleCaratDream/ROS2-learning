@@ -74,7 +74,7 @@
 - `nav2_params.yaml` 以 Humble 官方 `nav2_params.yaml` 为基线，仅改必要项：
   - `amcl`：`set_initial_pose: true`，`initial_pose` 与世界固定初始位姿一致；`robot_base_frame: base_footprint`；`scan_topic: /scan`。
   - `bt_navigator`：`robot_base_frame: base_footprint`，`global_frame: map`；全局规划 `navfn`，局部控制 `DWB`（官方默认）。
-  - `goal_checker`：位置容差与 yaw 容差（约 0.3 rad）同时生效，配合 4.5 的朝向设计。
+  - `goal_checker`：固定位置容差 0.2 m 与 yaw 容差 0.3 rad 同时生效，配合 4.5 的朝向设计。
   - 代价地图：`voxel_layer`/`obstacle_layer` 订阅 `/scan`，`global_frame: map`/`odom`，`robot_radius` 按底盘尺寸设置；`inflation_layer` 参数适配小房间。
   - `controller_server`/`local_costmap` 的 `base_footprint` 与速度上限（差速 0.5–1.0 m/s、角速度 1.0 rad/s 量级）对齐底盘限制。
   - `behavior_server`：保留官方 recoveries（spin、backup、wait、clear costmap）。
@@ -99,7 +99,7 @@
 
 - 到点朝向：`NavigateToPose` 的 pose 带朝向 face_board 的 yaw；Nav2 goal checker 启用 yaw 容差（约 0.3 rad，实施时微调），使得到点时相机朝向人脸板。`Patrol.action` 不加字段。
 - 成功口径：沿用旧逻辑——Nav2 `SUCCEEDED` 且检测流程结束即 `SUCCESS`；检测服务未上线/超时记 `detect_number=-1`，不改变 `SUCCESS` 判定。
-- 到达判定以 Nav2 `SUCCEEDED` 为准；`goal_tolerance` 传给 Nav2 goal checker；`final_distance` 用 TF（`map` 下机器人位姿）计算。
+- 到达判定以 Nav2 `SUCCEEDED` 为准；Nav2 goal checker 固定 `xy=0.2 m / yaw=0.3 rad`，服务端参数 `nav_xy_tolerance=0.2` 保持一致：请求容差 `<0.2 m` 明确返回 `INVALID_TARGET`，`>=0.2 m` 按 0.2 m 到点（满足请求）；`final_distance` 用 TF（`map` 下机器人位姿）计算。
 - 反馈：`current_x/current_y/remaining_distance/heading_error` 从 TF（`map` 下机器人位姿）取，保持字段语义；`/robot_state` 日志状态更新为 `NAVIGATING`/`DETECTING`/`IDLE` 等。
 - 新节点不发布 `/cmd_vel`；导航运行态下 `/cmd_vel` 唯一发布者为 Nav2 controller/velocity_smoother。
 - 多点巡逻不改 Action 定义：客户端串行发送多个单点 Patrol Goal，每个 Goal 内部完成“导航 → 检测”；新批量客户端/目标套件（含 face_board 参数与导航套件配置）放在新包或新脚本中，旧客户端默认行为不变。

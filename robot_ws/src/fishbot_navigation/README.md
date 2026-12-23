@@ -28,7 +28,8 @@ sudo apt install -y ros-humble-navigation2 ros-humble-nav2-bringup ros-humble-sl
 
 - `patrol_nav2_server`：提供 `/patrol`（`chapt4_interfaces/action/Patrol`，字段不变），发布 `/robot_state`；不发布 `/cmd_vel`。
 - 内部调用 `/navigate_to_pose`（`nav2_msgs/action/NavigateToPose`）；目标朝向 `yaw=atan2(face_board_y-y, face_board_x-x)`，默认 face_board `(1.25, 0.0)`，通过 launch 参数 `face_board_x/y` 可改。
-- 参数：`goal_tolerance=0.2`、`timeout=30.0`、`world_limit=5.0`、`face_board_x=1.25`、`face_board_y=0.0`、`nav_ready_timeout=10.0`。
+- 参数：`goal_tolerance=0.2`、`nav_xy_tolerance=0.2`、`timeout=30.0`、`world_limit=5.0`、`face_board_x=1.25`、`face_board_y=0.0`、`nav_ready_timeout=10.0`。
+- 容差语义：Nav2 goal checker 固定 `xy=0.2 m / yaw=0.3 rad`（与 `nav2_params.yaml` 的 `general_goal_checker` 一致）；`goal.tolerance` 为 0/缺省时用 `goal_tolerance=0.2`；请求容差 `< nav_xy_tolerance`（0.2 m）返回 `INVALID_TARGET` 并提示不支持；请求容差 `>= 0.2 m` 按 0.2 m 到点（满足请求）。
 - 结果映射：非法目标 → `INVALID_TARGET`/ABORTED；取消 → `CANCELED`；Nav2 超时或 ABORTED（含阻塞恢复耗尽）→ `TIMEOUT`/ABORTED；Nav2 SUCCEEDED → 调视觉服务，沿用旧成功口径（检测服务异常记 `detect_number=-1`，仍 SUCCESS）。
 
 ## 仿真布局

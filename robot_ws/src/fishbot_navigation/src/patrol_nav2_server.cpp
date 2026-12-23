@@ -44,6 +44,7 @@ private:
     atomic<bool> active_goal_{false};
 
     double goal_tolerance_{0.2};
+    double nav_xy_tolerance_{0.2};
     double timeout_{30.0};
     double world_limit_{5.0};
     double face_board_x_{1.25};
@@ -54,12 +55,14 @@ public:
     explicit PatrolNav2Server(const string & nodename) : Node(nodename)
     {
         this->declare_parameter("goal_tolerance", 0.2);
+        this->declare_parameter("nav_xy_tolerance", 0.2);
         this->declare_parameter("timeout", 30.0);
         this->declare_parameter("world_limit", 5.0);
         this->declare_parameter("face_board_x", 1.25);
         this->declare_parameter("face_board_y", 0.0);
         this->declare_parameter("nav_ready_timeout", 10.0);
         this->get_parameter("goal_tolerance", goal_tolerance_);
+        this->get_parameter("nav_xy_tolerance", nav_xy_tolerance_);
         this->get_parameter("timeout", timeout_);
         this->get_parameter("world_limit", world_limit_);
         this->get_parameter("face_board_x", face_board_x_);
@@ -238,9 +241,71 @@ public:
             return;
         }
 
-        if (!nav_client_->wait_for_action_server(
-                chrono::duration<double>(nav_ready_timeout_)))
-        {
+        // Nav2 目标检查器使用固定容差（与 nav2_params.yaml 的 general_goal_checker 一致）。
+        // 请求容差小于该值时无法保证到达精度，直接拒绝；大于时到点必满足请求。
+        if (tolerance + 1e-4 < nav_xy_tolerance_) {
+            result->result = Patrol::Result::INVALID_TARGET;
+            result->final_distance = 0.0;
+            result->elapsed_time = 0.0;
+            result->detect_number = 0;
+            result->detect_use_time = 0.0;
+            char buf[160];
+            snprintf(
+                buf, sizeof(buf),
+                "目标容差 %.2fm 小于 Nav2 固定容差 %.2fm，任务无效",
+                tolerance, nav_xy_tolerance_);
+            result->message = buf;
+            finish_with(result->message, rclcpp_action::ResultCode::ABORTED);
+            return;
+        }
+        if (tolerance > nav_xy_tolerance_ + 1e-4) {
+            RCLCPP_INFO(
+                this->get_logger(),
+                "请求容差 %.2fm 大于 Nav2 固定容差 %.2fm，将按固定容差到达（满足请求）",
+                tolerance, nav_xy_tolerance_);
+        }
+
+        auto nav_deadline = chrono::steady_clock::now() +
+            chrono::duration_cast<chrono::steady_clock::duration>(
+            chrono::duration<double>(timeout));
+        auto ready_deadline = chrono::steady_clock::now() +
+            chrono::duration_cast<chrono::steady_clock::duration>(
+            chrono::duration<double>(nav_ready_timeout_));
+        bool nav_ready = false;
+        while (rclcpp::ok()) {
+            if (goal_handle->is_canceling()) {
+                result->result = Patrol::Result::CANCELED;
+                result->final_distance = 0.0;
+                result->elapsed_time = static_cast<float>(elapsed_now());
+                result->detect_number = 0;
+                result->detect_use_time = 0.0;
+                result->message = "目标已取消";
+                finish_with(result->message, rclcpp_action::ResultCode::CANCELED);
+                return;
+            }
+            auto now = chrono::steady_clock::now();
+            if (now >= nav_deadline) {
+                result->result = Patrol::Result::TIMEOUT;
+                result->final_distance = 0.0;
+                result->elapsed_time = static_cast<float>(elapsed_now());
+                result->detect_number = 0;
+                result->detect_use_time = 0.0;
+                result->message = "导航超时：等待 Nav2 服务期间超时";
+                finish_with(result->message, rclcpp_action::ResultCode::ABORTED);
+                return;
+            }
+            if (now >= ready_deadline) {
+                break;
+            }
+            if (nav_client_->wait_for_action_server(chrono::milliseconds(100))) {
+                nav_ready = true;
+                break;
+            }
+        }
+        if (!rclcpp::ok()) {
+            return;
+        }
+        if (!nav_ready) {
             result->result = Patrol::Result::TIMEOUT;
             result->final_distance = 0.0;
             result->elapsed_time = static_cast<float>(elapsed_now());
@@ -270,15 +335,22 @@ public:
         auto send_goal_options = rclcpp_action::Client<NavigateToPose>::SendGoalOptions();
         auto send_future = nav_client_->async_send_goal(nav_goal, send_goal_options);
 
-        auto deadline = chrono::steady_clock::now() +
-            chrono::duration_cast<chrono::steady_clock::duration>(
-            chrono::duration<double>(timeout));
+        // 取消或超时发生在“等待 Nav2 接受目标”阶段时，有界等待接受结果，
+        // 若已被接受立即取消内部 NavigateToPose，避免机器人在 Patrol 结束后继续移动。
+        auto cancel_if_accepted = [&](auto & fut) {
+                if (fut.wait_for(chrono::seconds(2)) == future_status::ready) {
+                    auto handle = fut.get();
+                    if (handle) {
+                        auto cancel_future = nav_client_->async_cancel_goal(handle);
+                        cancel_future.wait_for(chrono::seconds(2));
+                    }
+                }
+            };
 
         // 等待 Nav2 接受目标
-        while (rclcpp::ok() && send_future.wait_for(chrono::milliseconds(100)) !=
-            future_status::ready)
-        {
+        while (rclcpp::ok()) {
             if (goal_handle->is_canceling()) {
+                cancel_if_accepted(send_future);
                 result->result = Patrol::Result::CANCELED;
                 result->final_distance = 0.0;
                 result->elapsed_time = static_cast<float>(elapsed_now());
@@ -288,7 +360,8 @@ public:
                 finish_with(result->message, rclcpp_action::ResultCode::CANCELED);
                 return;
             }
-            if (chrono::steady_clock::now() >= deadline) {
+            if (chrono::steady_clock::now() >= nav_deadline) {
+                cancel_if_accepted(send_future);
                 result->result = Patrol::Result::TIMEOUT;
                 result->final_distance = 0.0;
                 result->elapsed_time = static_cast<float>(elapsed_now());
@@ -297,6 +370,9 @@ public:
                 result->message = "导航超时：Nav2 未接受目标";
                 finish_with(result->message, rclcpp_action::ResultCode::ABORTED);
                 return;
+            }
+            if (send_future.wait_for(chrono::milliseconds(100)) == future_status::ready) {
+                break;
             }
         }
         if (!rclcpp::ok()) {
@@ -317,6 +393,18 @@ public:
 
         auto result_future = nav_client_->async_get_result(nav_goal_handle);
 
+        // 取消/超时后等待 Nav2 终态（有界），避免旧目标尚未停止就释放 active_goal_。
+        auto cancel_nav_and_wait = [&]() {
+                auto cancel_future = nav_client_->async_cancel_goal(nav_goal_handle);
+                cancel_future.wait_for(chrono::seconds(2));
+                auto end = chrono::steady_clock::now() + chrono::seconds(3);
+                while (rclcpp::ok() &&
+                    result_future.wait_for(chrono::milliseconds(100)) != future_status::ready &&
+                    chrono::steady_clock::now() < end)
+                {
+                }
+            };
+
         publish_robot_state("NAVIGATING 正在自主导航");
         auto last_feedback_time = chrono::steady_clock::now() - chrono::milliseconds(200);
         double distance = 0.0;
@@ -326,8 +414,7 @@ public:
             double elapsed = elapsed_now();
 
             if (goal_handle->is_canceling()) {
-                auto cancel_future = nav_client_->async_cancel_goal(nav_goal_handle);
-                cancel_future.wait_for(chrono::seconds(2));
+                cancel_nav_and_wait();
                 result->result = Patrol::Result::CANCELED;
                 result->final_distance = static_cast<float>(distance);
                 result->elapsed_time = static_cast<float>(elapsed);
@@ -339,8 +426,7 @@ public:
             }
 
             if (elapsed > timeout) {
-                auto cancel_future = nav_client_->async_cancel_goal(nav_goal_handle);
-                cancel_future.wait_for(chrono::seconds(2));
+                cancel_nav_and_wait();
                 result->result = Patrol::Result::TIMEOUT;
                 result->final_distance = static_cast<float>(distance);
                 result->elapsed_time = static_cast<float>(elapsed);
@@ -421,7 +507,6 @@ public:
 
         result->result = Patrol::Result::SUCCESS;
         result->elapsed_time = static_cast<float>(elapsed_now());
-        (void)tolerance;
 
         char state_buf[200];
         snprintf(

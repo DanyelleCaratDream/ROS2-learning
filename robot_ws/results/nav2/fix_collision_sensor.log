@@ -1,0 +1,4 @@
+odom_ready=1
+BUMPER_MSGS=425 NONEMPTY=30
+odom_x=
+/mnt/e/practice_ros2/.superpowers/sdd/2026-12-23-nav2-patrol/test_collision.sh: line 7: 14958 Killed                  ros2 launch fishbot_description gazebo.launch.py gui:=false world:=/mnt/e/practice_ros2/robot_ws/install/fishbot_description/share/fishbot_description/world/nav2_room.world enable_nav_sensors:=true > /tmp/collision_launch.log 2>&1

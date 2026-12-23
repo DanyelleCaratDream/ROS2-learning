@@ -1,5 +1,5 @@
 scenario,obstacle_x,obstacle_y,first_attempt_result,recovery_triggered,replan_observed,retry_result,success,elapsed_time,collisions,costmap_marked
-A_replan,2.5,1.05,1,0,1,,1,14.628,0,1
-B_block_trial1,1.6,0.8,2,1,0,1,1,37.795,0,1
-B_block_trial2,1.6,0.8,2,1,0,1,1,33.833,0,1
-B_block_trial3,1.6,0.8,2,1,0,1,1,35.747,0,1
+A_replan,2.5,1.05,1,0,1,,1,13.766,0,1
+B_block_trial1,1.6,0.8,2,1,0,1,1,33.999,0,1
+B_block_trial2,1.6,0.8,2,1,0,1,1,35.101,0,1
+B_block_trial3,1.6,0.8,2,1,0,1,1,34.101,0,1

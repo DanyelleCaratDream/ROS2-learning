@@ -1,0 +1,14 @@
+--- tolerance 0.05 ---
+
+Result:
+    result: 0
+final_distance: 0.0
+elapsed_time: 0.0
+detect_number: 0
+detect_use_time: 0.0
+message: 目标容差 0.05m 小于 Nav2 固定容差 0.20m，任务无效
+
+Goal finished with status: ABORTED
+/mnt/e/practice_ros2/.superpowers/sdd/2026-12-23-nav2-patrol/test_tol.sh: line 8: 15524 Killed                  ros2 run fishbot_navigation patrol_nav2_server > /tmp/tol_server.log 2>&1
+/mnt/e/practice_ros2/.superpowers/sdd/2026-12-23-nav2-patrol/test_tol.sh: line 8: 15289 Killed                  ros2 launch fishbot_navigation nav2_sim.launch.py gui:=false > /tmp/tol_sim.log 2>&1
+your 131072x1 screen size is bogus. expect trouble

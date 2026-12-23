@@ -35,7 +35,7 @@
 |---|---|---|
 | SLAM 建图 | slam_toolbox 保存地图 101×81 @0.05 m，外墙/隔断/门洞/face_board 完整 | [nav2_room.yaml](robot_ws/src/fishbot_navigation/maps/nav2_room.yaml) · [建图日志](robot_ws/results/nav2/day1_mapping.log) |
 | Nav2 最小链路 | AMCL/planner/controller/bt_navigator active，`map→base_footprint` TF 连续，单目标 SUCCEEDED | [day1_nav2.log](robot_ws/results/nav2/day1_nav2.log) |
-| 批量完成率 | 10/10 成功；平均纯导航耗时 8.69 s；碰撞 0 | [batch_results.csv](robot_ws/results/nav2/runs/first/batch_results.csv) |
+| 批量完成率 | 10/10 成功；平均纯导航耗时 9.35 s；碰撞 0（接触传感器已实测可触发） | [batch_results.csv](robot_ws/results/nav2/runs/first/batch_results.csv) |
 | 障碍重规划 / 恢复 | 场景 A 重规划 + 代价地图 1/1；场景 B 恢复行为 3/3、移障重试 3/3 | [results/nav2/README.md](robot_ws/results/nav2/README.md) · [障碍实验说明](robot_ws/results/nav2/obstacle_tests/README.md) |
 | 旧版回归 | 旧 launch/旧 `run_batch.sh` 仍 10/10，旧场景不加载导航传感器 | [old_regression_batch_results.csv](robot_ws/results/nav2/old_regression_batch_results.csv) |
 

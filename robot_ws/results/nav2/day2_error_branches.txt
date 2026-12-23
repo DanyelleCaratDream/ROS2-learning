@@ -15,3 +15,12 @@ Nav2 巡逻异常分支实测（2026-12-23，无界面）
 4) 视觉服务缺失（运行中 kill face_detect_node 进程后发目标 (0.2, 0.0)）
    result: 1 (SUCCESS), detect_number: -1, message: 成功到达目标点，但视觉检测服务响应超时
    说明：导航成功口径不变，检测失败按旧逻辑记 -1 且不挂死。
+
+5) 容差小于 Nav2 固定值：tolerance=0.05，target=(-0.3, 0.0)
+   修复后 result: 0 (INVALID_TARGET), ABORTED
+   message: 目标容差 0.05m 小于 Nav2 固定容差 0.20m，任务无效
+   原始记录：fix_tolerance.log
+
+6) 等待 Nav2 阶段取消（Nav2 未上线，nav_ready_timeout=12s，5s 时 Ctrl-C/SIGINT）
+   修复后 result: 3 (CANCELED), CANCELED, elapsed_time≈3.01s, 不再等到 12s 返回 TIMEOUT
+   原始记录：fix_cancel_while_waiting.log

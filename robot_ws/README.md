@@ -104,6 +104,7 @@ bash scripts/run_batch.sh
 - 传感器按 xacro 参数 `enable_nav_sensors` 隔离，默认 `false`；旧 launch 不传参，模型/话题与之前一致（无 `/scan`、`/bumper_states`）。新导航 launch 传 `true`，加载 `/scan`（`laser_link`，10 Hz）与接触传感器 `/bumper_states`。
 - TF：AMCL `map→odom`、diff_drive `odom→base_footprint`、robot_state_publisher `base_footprint→base_link`。
 - `fishbot_navigation/patrol_nav2_server`：对外仍是 `/patrol`（Action 字段不变）；内部调用 Nav2 `/navigate_to_pose`，到点朝向 face_board（yaw 容差 0.3 rad），再调用 `/FaceDetector`；不发布 `/cmd_vel`。`demo_cpp_service` 旧服务保留为 odom 后端。
+- 容差语义：Nav2 goal checker 固定 `xy=0.2 m / yaw=0.3 rad`；`goal.tolerance` 为空/0 时用默认 `goal_tolerance=0.2`，请求容差 <0.2 m 返回 `INVALID_TARGET`（不做虚假成功），≥0.2 m 时按 0.2 m 到点（满足请求）。
 - 导航栈使用 Nav2 Humble 官方 `nav2_bringup` 与官方 `nav2_params.yaml` 基线（AMCL / NavFn / DWB / behavior_server），仅调整小房间适配项（`robot_radius 0.16`、`inflation_radius 0.25`、速度上限 0.4 m/s、goal checker 0.2m/0.3rad）。
 
 ### 复现
@@ -133,13 +134,13 @@ bash scripts/run_batch.sh
 |---|---|---|
 | 建图 | slam_toolbox 生成并保存地图：101×81 @0.05 m，origin `[-1.51, -2, 0]`，外墙/隔断/门洞/face_board 完整 | [nav2_room.yaml](src/fishbot_navigation/maps/nav2_room.yaml)、[day1_mapping.log](results/nav2/day1_mapping.log) |
 | 最小导航链路 | `amcl/planner_server/controller_server/bt_navigator` 全 active；`map→base_footprint` TF 连续；单目标 `NavigateToPose` SUCCEEDED（4.1 s） | [day1_nav2.log](results/nav2/day1_nav2.log) |
-| 批量完成率 | 10/10 SUCCESS；平均纯导航耗时 8.69 s（5.12–10.40 s），平均最终误差 0.177 m（最大 0.204 m）；碰撞次数 0 | [batch_results.csv](results/nav2/runs/first/batch_results.csv)、[summary.txt](results/nav2/runs/first/summary.txt) |
-| 异常分支 | 非法目标 `INVALID_TARGET`(0)；取消 `CANCELED`(3) 且内部 NavigateToPose 取消；无 Nav2 时 4 s 内 `TIMEOUT`(2)；视觉服务缺失仍 SUCCESS 且 `detect_number=-1` | [day2_error_branches.txt](results/nav2/day2_error_branches.txt) |
-| 障碍部分阻塞（A） | 代价地图标记障碍；重规划绕行（路径到障碍最小距离 0.48–0.55 m）；SUCCESS，14.63 s | [obstacle_tests/final/results.csv](results/nav2/obstacle_tests/final/results.csv) |
+| 批量完成率 | 10/10 SUCCESS；平均纯导航耗时 9.35 s（5.28–11.61 s），平均最终误差 0.175 m（最大 0.197 m）；碰撞次数 0（接触传感器已实测可触发） | [batch_results.csv](results/nav2/runs/first/batch_results.csv)、[summary.txt](results/nav2/runs/first/summary.txt) |
+| 异常分支 | 非法目标 `INVALID_TARGET`(0)；取消 `CANCELED`(3) 且内部 NavigateToPose 取消（含等待 Nav2 阶段）；无 Nav2 时 4 s 内 `TIMEOUT`(2)；视觉服务缺失仍 SUCCESS 且 `detect_number=-1`；请求容差 <0.2 m 明确拒绝 | [day2_error_branches.txt](results/nav2/day2_error_branches.txt)、[fix_cancel_while_waiting.log](results/nav2/fix_cancel_while_waiting.log)、[fix_tolerance.log](results/nav2/fix_tolerance.log) |
+| 障碍部分阻塞（A） | 代价地图标记障碍；重规划绕行（重规划后路径到障碍最小距离 0.44–0.55 m）；SUCCESS，13.77 s | [obstacle_tests/final/results.csv](results/nav2/obstacle_tests/final/results.csv) |
 | 障碍完全堵塞（B） | 首次 3/3 触发恢复行为（NavigateRecovery/Spin/Wait/ClearingActions）并返回 TIMEOUT；移障重试 3/3 SUCCESS；阻塞恢复成功率 3/3 | [obstacle_tests/README.md](results/nav2/obstacle_tests/README.md) |
 | 旧版本回归 | 旧 launch 不加载导航传感器；旧 `run_batch.sh` 10/10 成功（平均耗时 5.63 s） | [old_regression_batch_results.csv](results/nav2/old_regression_batch_results.csv)、[day1_old_demo_check.log](results/nav2/day1_old_demo_check.log) |
 
-> 指标口径：碰撞次数由 `/bumper_states` 接触消息按 1 s 去抖计数；纯导航耗时 = `elapsed_time - detect_use_time`；阻塞恢复成功率 = 移除障碍后重发同一目标成功次数 / 试验次数。视觉检测在本轮批量中目标较远时 `detect_number` 多为 0（靠近展板的目标出现 1），成功判定沿用旧口径不依赖检测数量。
+> 指标口径：碰撞次数由 `/bumper_states` 接触消息按 1 s 去抖计数（`enable_nav_sensors=true` 时为底盘+相机接触传感器；已通过顶撞展板测试断言 states 非空，见 [fix_collision_sensor.log](results/nav2/fix_collision_sensor.log)）；纯导航耗时 = `elapsed_time - detect_use_time`；阻塞恢复成功率 = 移除障碍后重发同一目标成功次数 / 试验次数。视觉检测在本轮批量中目标较远时 `detect_number` 多为 0（靠近展板的目标出现 1），成功判定沿用旧口径不依赖检测数量。
 
 ## 失败场景验证
 
