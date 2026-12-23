@@ -1,0 +1,17 @@
+Nav2 巡逻异常分支实测（2026-12-23，无界面）
+
+1) 非法目标 target_x=9.0（超过 world_limit=5.0）
+   result: 0 (INVALID_TARGET), Goal finished with status: ABORTED
+   message: 目标点超出可活动范围，任务无效
+
+2) 主动取消：发目标 (2.5, 0.8) 约 3s 后 Ctrl-C/SIGINT
+   Goal canceled; result: 3 (CANCELED), Goal finished with status: CANCELED
+   message: 目标已取消（内部 NavigateToPose 已 cancel）
+
+3) Nav2 未启动（仅运行 patrol_nav2_server，nav_ready_timeout=4.0）
+   result: 2 (TIMEOUT), Goal finished with status: ABORTED
+   message: Nav2 navigate_to_pose 服务未上线
+
+4) 视觉服务缺失（运行中 kill face_detect_node 进程后发目标 (0.2, 0.0)）
+   result: 1 (SUCCESS), detect_number: -1, message: 成功到达目标点，但视觉检测服务响应超时
+   说明：导航成功口径不变，检测失败按旧逻辑记 -1 且不挂死。

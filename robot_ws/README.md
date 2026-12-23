@@ -30,6 +30,9 @@ sudo apt install -y \
   ros-humble-robot-state-publisher \
   ros-humble-joint-state-publisher \
   ros-humble-cv-bridge \
+  ros-humble-navigation2 \
+  ros-humble-nav2-bringup \
+  ros-humble-slam-toolbox \
   python3-colcon-common-extensions \
   python3-pip qtbase5-dev \
   build-essential cmake libboost-all-dev
@@ -52,7 +55,7 @@ colcon build --symlink-install
 source install/setup.bash
 ```
 
-工作区包含 7 个包：`fishbot_description`、`chapt4_interfaces`、`demo_cpp_service`、`demo_python_service`、`status_interfaces`、`status_publisher`、`status_display`。
+工作区包含 8 个包：`fishbot_description`、`chapt4_interfaces`、`demo_cpp_service`、`demo_python_service`、`status_interfaces`、`status_publisher`、`status_display`、`fishbot_navigation`（Nav2 升级，分支 `nav2-patrol` 新增）。
 
 ### 3. 启动仿真与节点
 
@@ -90,6 +93,53 @@ bash scripts/run_batch.sh
 - `batch_results.csv`：10 组结果，同时更新 `results/batch_results.csv`
 
 脚本只有在 10/10 成功时返回 0；若已有 `/patrol` 在运行会直接报错退出。
+
+## Nav2 自主导航与地图巡逻（2026-12-23 新增，分支 `nav2-patrol`）
+
+在保留原 odom 直控版本不动的前提下，新增基于 **slam_toolbox + AMCL + Nav2 + 自定义 Patrol Action 调度**的地图导航链路。旧 `robot_demo.launch.py`、旧 `patrol_action_server`、旧 `run_batch.sh` 继续可用且回归 10/10。
+
+### 架构与约定
+
+- 新世界 `fishbot_description/world/nav2_room.world`：带外墙的房间 + x=1.6 隔断 + 0.8 m 门洞 + face_board `(1.25, 0)`；机器人出生/AMCL 初始位姿 `(0, 0, yaw=0)`。
+- 传感器按 xacro 参数 `enable_nav_sensors` 隔离，默认 `false`；旧 launch 不传参，模型/话题与之前一致（无 `/scan`、`/bumper_states`）。新导航 launch 传 `true`，加载 `/scan`（`laser_link`，10 Hz）与接触传感器 `/bumper_states`。
+- TF：AMCL `map→odom`、diff_drive `odom→base_footprint`、robot_state_publisher `base_footprint→base_link`。
+- `fishbot_navigation/patrol_nav2_server`：对外仍是 `/patrol`（Action 字段不变）；内部调用 Nav2 `/navigate_to_pose`，到点朝向 face_board（yaw 容差 0.3 rad），再调用 `/FaceDetector`；不发布 `/cmd_vel`。`demo_cpp_service` 旧服务保留为 odom 后端。
+- 导航栈使用 Nav2 Humble 官方 `nav2_bringup` 与官方 `nav2_params.yaml` 基线（AMCL / NavFn / DWB / behavior_server），仅调整小房间适配项（`robot_radius 0.16`、`inflation_radius 0.25`、速度上限 0.4 m/s、goal checker 0.2m/0.3rad）。
+
+### 复现
+
+```bash
+cd robot_ws
+source /opt/ros/humble/setup.bash && colcon build --symlink-install && source install/setup.bash
+
+# GUI 演示（Gazebo + Nav2 + 视觉 + 状态监控 + 巡逻调度）
+ros2 launch fishbot_navigation nav2_patrol.launch.py
+# 另开终端下发单点（与旧接口一致）
+ros2 action send_goal /patrol chapt4_interfaces/action/Patrol "{target_x: 0.3, target_y: 0.3, tolerance: 0.2, timeout_sec: 30.0}" --feedback
+
+# 无界面 10 点批量（自动就绪等待、保存日志/CSV/summary）
+bash scripts/run_batch_nav2.sh
+# 障碍重规划 + 阻塞恢复实验（场景 A 1 次 + 场景 B 3 次）
+bash scripts/run_obstacle_tests.sh
+# 旧版本回归
+bash scripts/run_batch.sh
+```
+
+建图/参数/节点接口详见 [fishbot_navigation/README.md](src/fishbot_navigation/README.md)；证据索引见 [results/nav2/README.md](results/nav2/README.md)。
+
+### Nav2 实测结果（2026-12-23）
+
+| 验收项 | 实测结果 | 证据 |
+|---|---|---|
+| 建图 | slam_toolbox 生成并保存地图：101×81 @0.05 m，origin `[-1.51, -2, 0]`，外墙/隔断/门洞/face_board 完整 | [nav2_room.yaml](src/fishbot_navigation/maps/nav2_room.yaml)、[day1_mapping.log](results/nav2/day1_mapping.log) |
+| 最小导航链路 | `amcl/planner_server/controller_server/bt_navigator` 全 active；`map→base_footprint` TF 连续；单目标 `NavigateToPose` SUCCEEDED（4.1 s） | [day1_nav2.log](results/nav2/day1_nav2.log) |
+| 批量完成率 | 10/10 SUCCESS；平均纯导航耗时 8.69 s（5.12–10.40 s），平均最终误差 0.177 m（最大 0.204 m）；碰撞次数 0 | [batch_results.csv](results/nav2/runs/first/batch_results.csv)、[summary.txt](results/nav2/runs/first/summary.txt) |
+| 异常分支 | 非法目标 `INVALID_TARGET`(0)；取消 `CANCELED`(3) 且内部 NavigateToPose 取消；无 Nav2 时 4 s 内 `TIMEOUT`(2)；视觉服务缺失仍 SUCCESS 且 `detect_number=-1` | [day2_error_branches.txt](results/nav2/day2_error_branches.txt) |
+| 障碍部分阻塞（A） | 代价地图标记障碍；重规划绕行（路径到障碍最小距离 0.48–0.55 m）；SUCCESS，14.63 s | [obstacle_tests/final/results.csv](results/nav2/obstacle_tests/final/results.csv) |
+| 障碍完全堵塞（B） | 首次 3/3 触发恢复行为（NavigateRecovery/Spin/Wait/ClearingActions）并返回 TIMEOUT；移障重试 3/3 SUCCESS；阻塞恢复成功率 3/3 | [obstacle_tests/README.md](results/nav2/obstacle_tests/README.md) |
+| 旧版本回归 | 旧 launch 不加载导航传感器；旧 `run_batch.sh` 10/10 成功（平均耗时 5.63 s） | [old_regression_batch_results.csv](results/nav2/old_regression_batch_results.csv)、[day1_old_demo_check.log](results/nav2/day1_old_demo_check.log) |
+
+> 指标口径：碰撞次数由 `/bumper_states` 接触消息按 1 s 去抖计数；纯导航耗时 = `elapsed_time - detect_use_time`；阻塞恢复成功率 = 移除障碍后重发同一目标成功次数 / 试验次数。视觉检测在本轮批量中目标较远时 `detect_number` 多为 0（靠近展板的目标出现 1），成功判定沿用旧口径不依赖检测数量。
 
 ## 失败场景验证
 
@@ -138,6 +188,7 @@ bash scripts/run_batch.sh
 | `status_interfaces` | 系统状态消息 `SystemStatus`（含 `robot_state`） |
 | `status_publisher` | 发布 CPU、内存、网络与机器人状态 |
 | `status_display` | Qt5/C++ 状态显示窗口 |
+| `fishbot_navigation` | Nav2 升级：建图/导航 launch、地图、Nav2 参数、C++ `patrol_nav2_server`、批量与障碍实验脚本 |
 
 ## 演示素材
 
@@ -149,7 +200,8 @@ bash scripts/run_batch.sh
 
 ## 已知限制
 
-- 未引入 Nav2/SLAM/ros2_control；运动控制为“原地转向 + 直线前进”的比例闭环，无避障和路径规划。
+- Nav2 版本为独立分支链路：旧 odom 直控服务仍保留且仍是旧 `robot_demo.launch.py` 的默认后端；未引入 ros2_control、EKF、动态障碍（障碍测试为静态方块动态生成/删除）、视觉伺服与通用 YOLO。
+- 旧 odom 直控链路本身无避障和路径规划；避障、重规划与恢复行为仅在 Nav2 链路提供。
 - 视觉是 `face_recognition` 人脸检测演示，不是通用 YOLO 多类别检测；`classes` 固定输出 `"face"`。
 - `justaworld.world` 精简为地面、光源和人脸展板，未使用原建筑墙体场景。
 - WSL 无界面下相机帧率约 4 Hz，满足到点抓拍，不适合高速视觉任务。
@@ -158,9 +210,12 @@ bash scripts/run_batch.sh
 
 ## 目录
 
-- `src/`：7 个 ROS 2 包源码
-- `scripts/run_batch.sh`：一键无界面批量测试
-- `results/batch_results.csv`：最近一次 10 组批量结果
-- `results/runs/`：每次脚本运行的日志与 CSV
+- `src/`：8 个 ROS 2 包源码（旧 7 个 + `fishbot_navigation`）
+- `scripts/run_batch.sh`：旧 odom 版本一键无界面批量测试
+- `scripts/run_batch_nav2.sh`：Nav2 版本一键无界面 10 点批量测试
+- `scripts/run_obstacle_tests.sh`：Nav2 障碍重规划与阻塞恢复实验
+- `results/batch_results.csv`：旧版最近一次 10 组批量结果
+- `results/runs/`：旧版每次脚本运行的日志与 CSV
+- `results/nav2/`：Nav2 地图导航、障碍实验、旧回归证据与索引（见 `results/nav2/README.md`）
 - `results/evidence/`：失败场景、干净构建冒烟、节点列表等文本证据
 - `../docs/media/`：架构图与录制说明（演示视频、截图待补录）

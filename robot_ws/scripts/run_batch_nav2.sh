@@ -66,31 +66,24 @@ deadline=$((SECONDS + READY_TIMEOUT))
 while (( SECONDS < deadline )); do
   if ! kill -0 "$LAUNCH_PID" 2>/dev/null; then
     echo "启动进程提前退出，查看日志：$LAUNCH_LOG" >&2
-    tail -30 "$LAUNCH_LOG" >&2 || true
+    grep -E "\[ERROR\]|\[FATAL\]" "$LAUNCH_LOG" | tail -5 >&2 || true
     exit 1
   fi
-  if ros2 action list 2>/dev/null | grep -qxF "/patrol" \
-    && ros2 action list 2>/dev/null | grep -qxF "/navigate_to_pose" \
-    && ros2 service list 2>/dev/null | grep -qxF "/FaceDetector"; then
-    amcl_state="$(ros2 lifecycle get /amcl 2>/dev/null | awk '{print $1}' || true)"
-    tf_ok="$(timeout 5s ros2 run tf2_ros tf2_echo map base_footprint 2>/dev/null \
-      | grep -m1 -c "Translation" || true)"
-    if [[ "$amcl_state" == "active" && "$tf_ok" -ge 1 ]]; then
-      ready=1
-      break
-    fi
+  if grep -q "lifecycle_manager_navigation.*Managed nodes are active" "$LAUNCH_LOG" 2>/dev/null; then
+    ready=1
+    break
   fi
   sleep 2
 done
 
 if (( ! ready )); then
   echo "等待 Nav2/AMCL 就绪超时（${READY_TIMEOUT}s），查看日志：$LAUNCH_LOG" >&2
-  tail -30 "$LAUNCH_LOG" >&2 || true
+  grep -E "\[ERROR\]|\[FATAL\]" "$LAUNCH_LOG" | tail -5 >&2 || true
   exit 1
 fi
 
 # 等待相机/视觉服务完成初始化
-sleep 3
+sleep 5
 
 set +e
 ros2 run fishbot_navigation batch_patrol_nav2.py --output-dir "$RUN_DIR" 2>&1 | tee "$CLIENT_LOG"
