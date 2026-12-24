@@ -1,24 +1,24 @@
-[INFO] [1798035405.575270698] [batch_patrol_nav2]: 批量任务 1/10：目标点(-0.80, 0.00)
-[INFO] [1798035416.676559931] [batch_patrol_nav2]: 任务1结果：SUCCESS 最终距离0.172m 耗时11.06s 检测0
-[INFO] [1798035416.710919684] [batch_patrol_nav2]: 批量任务 2/10：目标点(-0.80, 0.60)
-[INFO] [1798035425.903337694] [batch_patrol_nav2]: 任务2结果：SUCCESS 最终距离0.197m 耗时9.12s 检测0
-[INFO] [1798035425.984416522] [batch_patrol_nav2]: 批量任务 3/10：目标点(-0.80, -0.60)
-[INFO] [1798035437.877727256] [batch_patrol_nav2]: 任务3结果：SUCCESS 最终距离0.180m 耗时11.81s 检测0
-[INFO] [1798035437.951779028] [batch_patrol_nav2]: 批量任务 4/10：目标点(-0.30, 0.80)
-[INFO] [1798035447.452887270] [batch_patrol_nav2]: 任务4结果：SUCCESS 最终距离0.181m 耗时9.46s 检测0
-[INFO] [1798035447.487426423] [batch_patrol_nav2]: 批量任务 5/10：目标点(-0.30, -0.80)
-[INFO] [1798035456.738467313] [batch_patrol_nav2]: 任务5结果：SUCCESS 最终距离0.131m 耗时9.22s 检测0
-[INFO] [1798035456.774644456] [batch_patrol_nav2]: 批量任务 6/10：目标点(0.20, 0.60)
-[INFO] [1798035466.034328349] [batch_patrol_nav2]: 任务6结果：SUCCESS 最终距离0.191m 耗时9.22s 检测0
-[INFO] [1798035466.072021618] [batch_patrol_nav2]: 批量任务 7/10：目标点(0.20, -0.60)
-[INFO] [1798035475.530000668] [batch_patrol_nav2]: 任务7结果：SUCCESS 最终距离0.162m 耗时9.42s 检测0
-[INFO] [1798035475.565756637] [batch_patrol_nav2]: 批量任务 8/10：目标点(-0.40, 0.00)
-[INFO] [1798035485.203285414] [batch_patrol_nav2]: 任务8结果：SUCCESS 最终距离0.183m 耗时9.56s 检测0
-[INFO] [1798035485.239219745] [batch_patrol_nav2]: 批量任务 9/10：目标点(0.40, 0.30)
-[INFO] [1798035490.728775436] [batch_patrol_nav2]: 任务9结果：SUCCESS 最终距离0.188m 耗时5.45s 检测0
-[INFO] [1798035490.766266770] [batch_patrol_nav2]: 批量任务 10/10：目标点(0.40, -0.30)
-[INFO] [1798035501.917766257] [batch_patrol_nav2]: 任务10结果：SUCCESS 最终距离0.169m 耗时11.12s 检测1
+[INFO] [1798088270.389598793] [batch_patrol_nav2]: 批量任务 1/10：目标点(-0.80, 0.00)
+[INFO] [1798088281.420417198] [batch_patrol_nav2]: 任务1结果：SUCCESS 最终距离0.176m 耗时10.95s 检测0
+[INFO] [1798088281.509410378] [batch_patrol_nav2]: 批量任务 2/10：目标点(-0.80, 0.60)
+[INFO] [1798088295.955114231] [batch_patrol_nav2]: 任务2结果：SUCCESS 最终距离0.204m 耗时14.18s 检测0
+[INFO] [1798088296.197567659] [batch_patrol_nav2]: 批量任务 3/10：目标点(-0.80, -0.60)
+[INFO] [1798088305.768737197] [batch_patrol_nav2]: 任务3结果：SUCCESS 最终距离0.178m 耗时9.40s 检测0
+[INFO] [1798088305.993228640] [batch_patrol_nav2]: 批量任务 4/10：目标点(-0.30, 0.80)
+[INFO] [1798088315.431950200] [batch_patrol_nav2]: 任务4结果：SUCCESS 最终距离0.175m 耗时9.40s 检测0
+[INFO] [1798088315.470082195] [batch_patrol_nav2]: 批量任务 5/10：目标点(-0.30, -0.80)
+[INFO] [1798088325.781216023] [batch_patrol_nav2]: 任务5结果：SUCCESS 最终距离0.183m 耗时10.16s 检测0
+[INFO] [1798088325.838419193] [batch_patrol_nav2]: 批量任务 6/10：目标点(0.20, 0.60)
+[INFO] [1798088334.933949547] [batch_patrol_nav2]: 任务6结果：SUCCESS 最终距离0.189m 耗时9.05s 检测0
+[INFO] [1798088334.971603611] [batch_patrol_nav2]: 批量任务 7/10：目标点(0.20, -0.60)
+[INFO] [1798088346.680288938] [batch_patrol_nav2]: 任务7结果：SUCCESS 最终距离0.194m 耗时11.66s 检测0
+[INFO] [1798088346.735315702] [batch_patrol_nav2]: 批量任务 8/10：目标点(-0.40, 0.00)
+[INFO] [1798088361.389285723] [batch_patrol_nav2]: 任务8结果：SUCCESS 最终距离0.187m 耗时14.41s 检测0
+[INFO] [1798088361.440316292] [batch_patrol_nav2]: 批量任务 9/10：目标点(0.40, 0.30)
+[INFO] [1798088367.651721968] [batch_patrol_nav2]: 任务9结果：SUCCESS 最终距离0.198m 耗时6.03s 检测0
+[INFO] [1798088367.707138895] [batch_patrol_nav2]: 批量任务 10/10：目标点(0.40, -0.30)
+[INFO] [1798088375.174998546] [batch_patrol_nav2]: 任务10结果：SUCCESS 最终距离0.127m 耗时7.32s 检测1
 批量结果：10/10 成功（100.0%）
-平均导航耗时：9.35s
+平均导航耗时：9.97s
 碰撞次数：0（/bumper_states 去抖计数）
-CSV：/mnt/e/practice_ros2/robot_ws/results/nav2/runs/first/batch_results.csv
+CSV：/mnt/e/practice_ros2/robot_ws/results/nav2/runs/recheck/batch_results.csv

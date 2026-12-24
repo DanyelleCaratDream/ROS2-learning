@@ -9,11 +9,11 @@
 ## 项目亮点
 
 - **自定义 Action 闭环控制**：`/patrol` 提供 Goal / Feedback / Result；服务端用 `/odom` 反馈完成“原地转向 + 直线前进”的比例控制，支持容差、减速、停车，以及 `INVALID_TARGET`、`TIMEOUT`、`CANCELED` 三类异常分支。
-- **到点触发视觉检测**：到达目标后取 `/camera/image_raw` 最新帧，调用 `/FaceDetector`（`face_recognition`），返回检测数量、类别与耗时。
+- **到点触发视觉检测**：到达目标后取 `/camera/image_raw` 图像，调用 `/FaceDetector`（`face_recognition`），返回检测数量、类别与耗时；Nav2 链路在到达后等待 ≤1 s 的新帧，无新鲜图像时返回 `detect_number=-1`，视觉服务端拒绝空图像、不回退测试图。
 - **可观测**：`status_publisher` 发布 CPU、内存、网络与机器人状态到 `/sys_status`，Qt/C++ 界面实时显示。
 - **可复现**：`scripts/run_batch.sh` 一条命令完成无界面启动、10 组批量任务、日志与 CSV 保存；干净工作区重新构建验证通过。
-- **实测证据齐全**：批量 10/10 成功，三类失败场景均有终端记录，节点/话题列表与 Qt、节点关系截图可查。
-- **Nav2 地图导航升级（`nav2-patrol` 分支）**：新世界 + 可开关雷达/碰撞传感器；`patrol_nav2_server` 把 `/patrol` 变成任务调度层（内部 `NavigateToPose` → 到点调 `FaceDetector`，不直接发 `/cmd_vel`）；Nav2 批量 10/10、障碍重规划 1/1、阻塞恢复行为 3/3 且移障重试 3/3；旧版回归仍 10/10。
+- **实测证据齐全**：批量 10/10 成功，三类失败场景均有终端记录，节点/话题列表与干净构建日志可查（演示视频与 Qt/节点截图待补录）。
+- **Nav2 地图导航升级（`nav2-patrol` 分支）**：新世界 + 可开关雷达/碰撞传感器；`patrol_nav2_server` 把 `/patrol` 变成任务调度层（内部 `NavigateToPose` → 到点调 `FaceDetector`，不直接发 `/cmd_vel`）；Nav2 批量 10/10；场景 A 障碍进入代价地图后出现指纹不同的新路径（最小距离 0.488 m）；场景 B 首次完全阻塞 0/3 完成（TIMEOUT，符合预期）、恢复行为触发 3/3、移障后重新发目标 3/3；旧版回归仍 10/10。
 
 ## 系统架构
 
@@ -23,7 +23,7 @@
 
 | 验收项 | 结果 | 证据 |
 |---|---|---|
-| 干净工作区构建 | 7/7 包构建通过，安装内容含 `launch urdf world models config` | [clean_build.log](robot_ws/results/evidence/clean_build.log) |
+| 干净工作区构建 | 2026-12-24 重跑：8/8 包构建通过（含 `fishbot_navigation`，约 1 分 22 秒），安装内容含 `launch urdf world models config` | [clean_build.log](robot_ws/results/evidence/clean_build.log) |
 | 干净构建单点冒烟 | `SUCCESS`，误差 0.190 m，耗时 2.73 s，检测 1 张人脸 | [clean_clone_smoke.txt](robot_ws/results/evidence/clean_clone_smoke.txt) |
 | 批量 10 组目标 | 10/10 成功；平均误差 0.1930 m，最大 0.1990 m；平均耗时 5.32 s | [batch_results.csv](robot_ws/results/batch_results.csv) · [运行日志](robot_ws/results/runs/20261221_205903/batch_client.log) |
 | 异常分支 | `INVALID_TARGET`、`TIMEOUT`（2.00 s）、`CANCELED`（result=3）均符合预期 | [failure_cases.txt](robot_ws/results/evidence/failure_cases.txt) |
@@ -35,8 +35,8 @@
 |---|---|---|
 | SLAM 建图 | slam_toolbox 保存地图 101×81 @0.05 m，外墙/隔断/门洞/face_board 完整 | [nav2_room.yaml](robot_ws/src/fishbot_navigation/maps/nav2_room.yaml) · [建图日志](robot_ws/results/nav2/day1_mapping.log) |
 | Nav2 最小链路 | AMCL/planner/controller/bt_navigator active，`map→base_footprint` TF 连续，单目标 SUCCEEDED | [day1_nav2.log](robot_ws/results/nav2/day1_nav2.log) |
-| 批量完成率 | 10/10 成功；平均纯导航耗时 9.35 s；碰撞 0（接触传感器已实测可触发） | [batch_results.csv](robot_ws/results/nav2/runs/first/batch_results.csv) |
-| 障碍重规划 / 恢复 | 场景 A 重规划 + 代价地图 1/1；场景 B 恢复行为 3/3、移障重试 3/3 | [results/nav2/README.md](robot_ws/results/nav2/README.md) · [障碍实验说明](robot_ws/results/nav2/obstacle_tests/README.md) |
+| 批量完成率 | 10/10 成功；平均纯导航耗时 9.97 s（5.86–14.15 s）；平均最终误差 0.181 m（最大 0.204 m）；碰撞 0（接触传感器已实测可触发） | [batch_results.csv](robot_ws/results/nav2/runs/first/batch_results.csv) |
+| 障碍重规划 / 恢复 | 场景 A：代价地图标记障碍后出现指纹不同的新路径（最小距离 0.488 m，延迟 0.073 s），SUCCESS；场景 B：首次完全阻塞 0/3 完成（TIMEOUT，符合预期）、恢复行为触发 3/3、移障后重发目标成功 3/3 | [results/nav2/README.md](robot_ws/results/nav2/README.md) · [障碍实验说明](robot_ws/results/nav2/obstacle_tests/README.md) |
 | 旧版回归 | 旧 launch/旧 `run_batch.sh` 仍 10/10，旧场景不加载导航传感器 | [old_regression_batch_results.csv](robot_ws/results/nav2/old_regression_batch_results.csv) |
 
 详细架构、节点接口与复现命令见 [robot_ws/README.md](robot_ws/README.md) 的 Nav2 章节和 [fishbot_navigation/README.md](robot_ws/src/fishbot_navigation/README.md)。
@@ -63,6 +63,9 @@ bash scripts/run_batch.sh
 
 # Nav2 地图导航版本（需先安装 navigation2/nav2-bringup/slam-toolbox）
 ros2 launch fishbot_navigation nav2_patrol.launch.py
+# 另开终端打开 RViz（地图 / AMCL 粒子 / 代价地图 / 全局路径）
+rviz2 -d $(ros2 pkg prefix nav2_bringup)/share/nav2_bringup/rviz/nav2_default_view.rviz
+# 一键脚本只清理本次 setsid 进程组，并在客户端启动前逐项检查话题/TF/服务/Action
 bash scripts/run_batch_nav2.sh
 bash scripts/run_obstacle_tests.sh
 ```

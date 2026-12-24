@@ -1,43 +1,18 @@
-$ colcon build --symlink-install
 Starting >>> chapt4_interfaces
 Starting >>> status_interfaces
 Starting >>> fishbot_description
-Finished <<< fishbot_description [5.21s]
-Finished <<< status_interfaces [10.4s]
+Finished <<< fishbot_description [8.37s]
+Finished <<< status_interfaces [16.8s]
 Starting >>> status_display
 Starting >>> status_publisher
-Finished <<< status_publisher [1.16s]
-Finished <<< chapt4_interfaces [28.9s]
+Finished <<< status_publisher [1.73s]
+Finished <<< chapt4_interfaces [47.4s]
 Starting >>> demo_cpp_service
 Starting >>> demo_python_service
-Finished <<< demo_python_service [1.48s]
-Finished <<< status_display [28.4s]
-Finished <<< demo_cpp_service [32.0s]
+Starting >>> fishbot_navigation
+Finished <<< demo_python_service [1.76s]
+Finished <<< status_display [48.8s]
+Finished <<< fishbot_navigation [32.9s]
+Finished <<< demo_cpp_service [34.2s]
 
-Summary: 7 packages finished [1min 1s]
-
-exit_code: 0
-
-$ ls install/fishbot_description/share/fishbot_description/
-cmake
-config
-environment
-hook
-launch
-local_setup.bash
-local_setup.dsv
-local_setup.sh
-local_setup.zsh
-models
-package.bash
-package.dsv
-package.ps1
-package.sh
-package.xml
-package.zsh
-urdf
-world
-
-$ ls install/demo_python_service/share/demo_python_service/resource/
-5d.jpg
-6d.jpg
+Summary: 8 packages finished [1min 22s]

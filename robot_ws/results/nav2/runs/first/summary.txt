@@ -1,4 +1,4 @@
 批量结果：10/10 成功（100.0%）
-平均导航耗时：9.35s
+平均导航耗时：9.97s
 碰撞次数：0（/bumper_states 去抖计数）
 CSV：/mnt/e/practice_ros2/robot_ws/results/nav2/runs/first/batch_results.csv

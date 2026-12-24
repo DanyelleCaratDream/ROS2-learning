@@ -34,25 +34,30 @@ CLIENT_LOG="$RUN_DIR/batch_client.log"
 
 LAUNCH_PID=""
 cleanup() {
-  if [[ -n "$LAUNCH_PID" ]] && kill -0 "$LAUNCH_PID" 2>/dev/null; then
-    kill -INT -- "-$LAUNCH_PID" 2>/dev/null || kill -INT "$LAUNCH_PID" 2>/dev/null || true
-    for _ in $(seq 1 20); do
-      kill -0 "$LAUNCH_PID" 2>/dev/null || break
+  if [[ -z "$LAUNCH_PID" ]]; then
+    return
+  fi
+  # setsid 启动后 LAUNCH_PID 即本脚本独占的进程组号，只清理该进程组，
+  # 不影响同机其他 ROS/Gazebo 进程。
+  local pgid="$LAUNCH_PID"
+  if kill -0 -- "-$pgid" 2>/dev/null; then
+    kill -INT -- "-$pgid" 2>/dev/null || true
+    for _ in $(seq 1 40); do
+      kill -0 -- "-$pgid" 2>/dev/null || break
       sleep 0.25
     done
-    if kill -0 "$LAUNCH_PID" 2>/dev/null; then
-      kill -TERM -- "-$LAUNCH_PID" 2>/dev/null || kill -TERM "$LAUNCH_PID" 2>/dev/null || true
-      sleep 1
-      kill -KILL -- "-$LAUNCH_PID" 2>/dev/null || kill -KILL "$LAUNCH_PID" 2>/dev/null || true
+    if kill -0 -- "-$pgid" 2>/dev/null; then
+      kill -TERM -- "-$pgid" 2>/dev/null || true
+      for _ in $(seq 1 20); do
+        kill -0 -- "-$pgid" 2>/dev/null || break
+        sleep 0.25
+      done
+    fi
+    if kill -0 -- "-$pgid" 2>/dev/null; then
+      kill -KILL -- "-$pgid" 2>/dev/null || true
     fi
   fi
-  if [[ -n "$LAUNCH_PID" ]]; then
-    wait "$LAUNCH_PID" 2>/dev/null || true
-  fi
-  pkill -9 gzserver 2>/dev/null || true
-  pkill -9 robot_state_publisher 2>/dev/null || true
-  pkill -9 patrol_nav2_server 2>/dev/null || true
-  pkill -9 face_detect_node 2>/dev/null || true
+  wait "$LAUNCH_PID" 2>/dev/null || true
 }
 trap cleanup EXIT
 
@@ -82,8 +87,11 @@ if (( ! ready )); then
   exit 1
 fi
 
-# 等待相机/视觉服务完成初始化
-sleep 5
+# 逐项确认话题、TF、服务与 Action 均已就绪（含相机图像）
+if ! ros2 run fishbot_navigation wait_nav2_ready.py --ros-args -p use_sim_time:=true -- --timeout 90; then
+  echo "Nav2 接口就绪检查失败，查看日志：$LAUNCH_LOG" >&2
+  exit 1
+fi
 
 set +e
 ros2 run fishbot_navigation batch_patrol_nav2.py --output-dir "$RUN_DIR" 2>&1 | tee "$CLIENT_LOG"

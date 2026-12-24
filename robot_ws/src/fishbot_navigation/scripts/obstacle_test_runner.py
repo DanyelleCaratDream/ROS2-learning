@@ -46,8 +46,11 @@ class ObstacleTestRunner(Node):
         self.create_subscription(
             BehaviorTreeLog, "/behavior_tree_log", self.on_bt_log, 10)
 
-        self.plans = []          # (time, min_dist_to_obstacle)
+        self.plans = []          # (time, min_dist_to_obstacle, fingerprint)
+        self.last_plan_fingerprint = None
         self.obstacle_xy = None
+        self.costmap_marked_time = None
+        self.pre_obstacle_fingerprint = None
         self.recovery_events = []  # (time, node_name, status)
         self.last_feedback = None
         self.feedback_cb = None
@@ -64,8 +67,20 @@ class ObstacleTestRunner(Node):
 
     def on_costmap(self, msg):
         self.costmap = msg
+        if self.obstacle_xy is not None and self.costmap_marked_time is None:
+            if self.costmap_marked_at(*self.obstacle_xy):
+                self.costmap_marked_time = now_s()
+
+    @staticmethod
+    def plan_fingerprint(msg):
+        return tuple(
+            (round(p.pose.position.x, 2), round(p.pose.position.y, 2))
+            for p in msg.poses
+        )
 
     def on_plan(self, msg):
+        fingerprint = self.plan_fingerprint(msg)
+        self.last_plan_fingerprint = fingerprint
         if self.obstacle_xy is None:
             return
         ox, oy = self.obstacle_xy
@@ -74,7 +89,7 @@ class ObstacleTestRunner(Node):
              for p in msg.poses),
             default=float("inf"),
         )
-        self.plans.append((now_s(), min_d))
+        self.plans.append((now_s(), min_d, fingerprint))
 
     def on_bt_log(self, msg):
         for ev in msg.event_log:
@@ -113,8 +128,10 @@ class ObstacleTestRunner(Node):
         res = fut.result()
         if res is None or not res.success:
             raise RuntimeError(f"生成障碍失败：{None if res is None else res.status_message}")
+        self.pre_obstacle_fingerprint = self.last_plan_fingerprint
         self.obstacle_xy = (float(x), float(y))
         self.plans.clear()
+        self.costmap_marked_time = None
         self.get_logger().info(f"已生成障碍 at ({x:.2f}, {y:.2f})")
 
     def delete_obstacle(self):
@@ -217,15 +234,36 @@ def run_scenario_a(node):
             node.get_logger().error(f"兜底 spawn 失败：{exc}")
     node.spin_for(1.0)
     costmap_marked = node.costmap_marked_at(*obstacle)
-    replan = any(d > 0.44 for _, d in node.plans)
-    min_dists = [round(d, 2) for _, d in node.plans[::max(1, len(node.plans) // 5)]]
+    # 重规划证据：障碍进入代价地图后，收到与障碍出现前指纹不同的新路径。
+    mark_time = node.costmap_marked_time
+    pre_fp = node.pre_obstacle_fingerprint
+    post_plans = [
+        p for p in node.plans
+        if mark_time is not None and p[0] >= mark_time
+    ] if costmap_marked else []
+    changed_plans = [
+        p for p in post_plans
+        if pre_fp is not None and p[2] != pre_fp
+    ]
+    replan = bool(changed_plans)
+    replan_min_dist = min(p[1] for p in changed_plans) if changed_plans else None
+    replan_delay = (
+        round(changed_plans[0][0] - mark_time, 3)
+        if changed_plans and mark_time is not None else None
+    )
+    min_dists = [round(p[1], 2) for p in node.plans[::max(1, len(node.plans) // 5)]]
     node.get_logger().info(
         f"场景A：result={res['result_code']} 障碍已标记={costmap_marked} "
-        f"重规划={replan} 路径到障碍最小距离样本={min_dists}")
+        f"障碍前路径指纹有效={pre_fp is not None} 代价地图更新后路径数={len(post_plans)} "
+        f"不同路径数={len(changed_plans)} 新路径到障碍最小距离={replan_min_dist} "
+        f"新路径相对标记延迟={replan_delay}s 历史最小距离样本={min_dists}")
     row = {
         "scenario": "A_replan", "obstacle_x": obstacle[0], "obstacle_y": obstacle[1],
         "first_attempt_result": res["result_code"],
+        "first_attempt_completed": int(res["result_code"] == 1),
         "recovery_triggered": 0, "replan_observed": int(replan),
+        "replan_min_dist": "" if replan_min_dist is None else round(replan_min_dist, 3),
+        "replan_time_after_mark": "" if replan_delay is None else replan_delay,
         "retry_result": "", "success": 1 if res["result_code"] == 1 and costmap_marked else 0,
         "elapsed_time": round(res["elapsed"], 3),
         "collisions": node.collision_count() - collisions_before,
@@ -262,8 +300,11 @@ def run_scenario_b_trial(node, trial):
         "scenario": f"B_block_trial{trial}",
         "obstacle_x": doorway[0], "obstacle_y": doorway[1],
         "first_attempt_result": first["result_code"],
+        "first_attempt_completed": int(first["result_code"] == 1),
         "recovery_triggered": int(recovery_triggered),
         "replan_observed": 0,
+        "replan_min_dist": "",
+        "replan_time_after_mark": "",
         "retry_result": retry["result_code"],
         "success": 1 if retry["result_code"] == 1 else 0,
         "elapsed_time": round(first["elapsed"] + retry["elapsed"], 3),
@@ -320,7 +361,8 @@ def main():
     csv_path = os.path.join(args.output_dir, "results.csv")
     columns = [
         "scenario", "obstacle_x", "obstacle_y", "first_attempt_result",
-        "recovery_triggered", "replan_observed", "retry_result", "success",
+        "first_attempt_completed", "recovery_triggered", "replan_observed",
+        "replan_min_dist", "replan_time_after_mark", "retry_result", "success",
         "elapsed_time", "collisions", "costmap_marked",
     ]
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
@@ -330,13 +372,20 @@ def main():
             writer.writerow({k: row.get(k, "") for k in columns})
 
     b_rows = [r for r in rows if r["scenario"].startswith("B_")]
-    b_ok = sum(r["success"] for r in b_rows)
+    b_first_ok = sum(r.get("first_attempt_completed", 0) for r in b_rows)
     b_rec = sum(r["recovery_triggered"] for r in b_rows)
+    b_ok = sum(r["success"] for r in b_rows)
     a_rows = [r for r in rows if r["scenario"].startswith("A_")]
+    a_marked = sum(r["costmap_marked"] for r in a_rows)
+    a_replan = sum(r["replan_observed"] for r in a_rows)
+    a_done = sum(r["success"] for r in a_rows)
     summary = (
-        f"场景A 重规划+代价地图成功：{sum(r['success'] for r in a_rows)}/{len(a_rows)}\n"
-        f"场景B 移障重试成功率：{b_ok}/{len(b_rows)}\n"
-        f"场景B 检测到恢复行为次数：{b_rec}/{len(b_rows)}\n"
+        f"场景A 障碍进入代价地图且到达成功：{a_done}/{len(a_rows)}\n"
+        f"场景A 代价地图标记障碍：{a_marked}/{len(a_rows)}\n"
+        f"场景A 可证明重规划（代价地图更新后出现不同路径）：{a_replan}/{len(a_rows)}\n"
+        f"场景B 首次完全阻塞任务完成：{b_first_ok}/{len(b_rows)}（预期 0，未移障前应 TIMEOUT）\n"
+        f"场景B 恢复行为触发：{b_rec}/{len(b_rows)}\n"
+        f"场景B 移障后重新发目标成功：{b_ok}/{len(b_rows)}\n"
         f"总碰撞次数：{sum(r['collisions'] for r in rows)}\n"
         f"CSV：{csv_path}\n"
     )

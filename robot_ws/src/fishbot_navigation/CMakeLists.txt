@@ -38,7 +38,7 @@ install(TARGETS patrol_nav2_server
 install(DIRECTORY launch config maps models
   DESTINATION share/${PROJECT_NAME}
 )
-install(PROGRAMS scripts/mapping_drive.py scripts/batch_patrol_nav2.py scripts/obstacle_test_runner.py
+install(PROGRAMS scripts/mapping_drive.py scripts/batch_patrol_nav2.py scripts/obstacle_test_runner.py scripts/wait_nav2_ready.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

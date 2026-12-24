@@ -32,11 +32,12 @@ class FaceDetectorNode(Node):
         return SetParametersResult(successful=True)
 
     def detect_face_callback(self,request,response):
-        if request.image.data:
-            cv_image=self.bridge.imgmsg_to_cv2(request.image)
-        else:
-            self.get_logger().info("没有图像，我自己搞默认图像了哈")
-            cv_image=cv2.imread(self.default_path)
+        if not request.image.data:
+            self.get_logger().warn("请求图像为空，拒绝识别（不回退测试图）")
+            response.number=-1
+            response.use_time=0.0
+            return response
+        cv_image=self.bridge.imgmsg_to_cv2(request.image)
 
         start_time=time.time()
         self.get_logger().info("正在识别……")

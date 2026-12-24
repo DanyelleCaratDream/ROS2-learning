@@ -13,7 +13,9 @@
 #include <atomic>
 #include <chrono>
 #include <cmath>
+#include <condition_variable>
 #include <cstdio>
+#include <deque>
 #include <future>
 #include <memory>
 #include <mutex>
@@ -24,6 +26,7 @@ using namespace std;
 using Patrol = chapt4_interfaces::action::Patrol;
 using GoalHandlePatrol = rclcpp_action::ServerGoalHandle<Patrol>;
 using NavigateToPose = nav2_msgs::action::NavigateToPose;
+using GoalHandleNavigate = rclcpp_action::ClientGoalHandle<NavigateToPose>;
 using FaceDetector = chapt4_interfaces::srv::FaceDetector;
 
 class PatrolNav2Server : public rclcpp::Node
@@ -41,6 +44,17 @@ private:
 
     mutex data_mutex_;
     sensor_msgs::msg::Image::ConstSharedPtr last_image_;
+    bool has_image_{false};
+    chrono::steady_clock::time_point last_image_time_{};
+
+    // 固定单工作线程串行执行目标，避免 detached 线程在节点退出时仍然访问 this。
+    mutex queue_mutex_;
+    condition_variable queue_cv_;
+    deque<shared_ptr<GoalHandlePatrol>> goal_queue_;
+    bool stop_worker_{false};
+    thread worker_;
+
+    // handle_goal 中通过原子交换占用，防止 Reentrant 回调组下两个目标同时通过检查。
     atomic<bool> active_goal_{false};
 
     double goal_tolerance_{0.2};
@@ -50,6 +64,7 @@ private:
     double face_board_x_{1.25};
     double face_board_y_{0.0};
     double nav_ready_timeout_{10.0};
+    double image_fresh_timeout_{1.0};
 
 public:
     explicit PatrolNav2Server(const string & nodename) : Node(nodename)
@@ -61,6 +76,7 @@ public:
         this->declare_parameter("face_board_x", 1.25);
         this->declare_parameter("face_board_y", 0.0);
         this->declare_parameter("nav_ready_timeout", 10.0);
+        this->declare_parameter("image_fresh_timeout", 1.0);
         this->get_parameter("goal_tolerance", goal_tolerance_);
         this->get_parameter("nav_xy_tolerance", nav_xy_tolerance_);
         this->get_parameter("timeout", timeout_);
@@ -68,6 +84,7 @@ public:
         this->get_parameter("face_board_x", face_board_x_);
         this->get_parameter("face_board_y", face_board_y_);
         this->get_parameter("nav_ready_timeout", nav_ready_timeout_);
+        this->get_parameter("image_fresh_timeout", image_fresh_timeout_);
 
         callback_group_ = this->create_callback_group(rclcpp::CallbackGroupType::Reentrant);
 
@@ -96,8 +113,43 @@ public:
             rcl_action_server_get_default_options(),
             callback_group_);
 
+        worker_ = thread([this]() { this->worker_loop(); });
+
         publish_robot_state("IDLE 等待目标点");
         RCLCPP_INFO(this->get_logger(), "Nav2 巡逻调度服务端启动，等待目标点");
+    }
+
+    ~PatrolNav2Server() override
+    {
+        {
+            lock_guard<mutex> lock(queue_mutex_);
+            stop_worker_ = true;
+        }
+        queue_cv_.notify_all();
+        if (worker_.joinable()) {
+            worker_.join();
+        }
+    }
+
+    void worker_loop()
+    {
+        while (true) {
+            shared_ptr<GoalHandlePatrol> goal_handle;
+            {
+                unique_lock<mutex> lock(queue_mutex_);
+                queue_cv_.wait(lock, [this]() {
+                    return stop_worker_ || !goal_queue_.empty();
+                });
+                if (stop_worker_) {
+                    return;
+                }
+                goal_handle = goal_queue_.front();
+                goal_queue_.pop_front();
+            }
+            execute(goal_handle);
+            // execute 内部所有返回路径（包括取消/超时等待 Nav2 终态）结束后才释放占用。
+            active_goal_ = false;
+        }
     }
 
     rclcpp_action::GoalResponse handle_goal(
@@ -105,7 +157,7 @@ public:
         shared_ptr<const Patrol::Goal> goal)
     {
         (void)uuid;
-        if (active_goal_) {
+        if (active_goal_.exchange(true)) {
             RCLCPP_WARN(this->get_logger(), "当前还有任务未结束，拒绝新目标");
             return rclcpp_action::GoalResponse::REJECT;
         }
@@ -124,14 +176,19 @@ public:
 
     void handle_accepted(const shared_ptr<GoalHandlePatrol> goal_handle)
     {
-        active_goal_ = true;
-        thread([this, goal_handle]() { this->execute(goal_handle); }).detach();
+        {
+            lock_guard<mutex> lock(queue_mutex_);
+            goal_queue_.push_back(goal_handle);
+        }
+        queue_cv_.notify_one();
     }
 
     void on_image_received(const sensor_msgs::msg::Image::SharedPtr image)
     {
         lock_guard<mutex> lock(data_mutex_);
         last_image_ = image;
+        last_image_time_ = chrono::steady_clock::now();
+        has_image_ = true;
     }
 
     void publish_robot_state(const string & state)
@@ -160,12 +217,45 @@ public:
         }
     }
 
-    void run_face_detection(const sensor_msgs::msg::Image::ConstSharedPtr & image,
+    void run_face_detection(
+        const chrono::steady_clock::time_point & arrival_time,
         Patrol::Result::SharedPtr result)
     {
         result->detect_number = 0;
         result->detect_use_time = 0.0;
         result->message = "成功到达目标点";
+
+        // 只接受到达之后收到且仍在新鲜度窗口内的图像，避免相机停更时复用旧帧。
+        sensor_msgs::msg::Image::ConstSharedPtr image;
+        auto fresh_duration = chrono::duration_cast<chrono::steady_clock::duration>(
+            chrono::duration<double>(image_fresh_timeout_));
+        auto wait_deadline = arrival_time + fresh_duration;
+        while (rclcpp::ok()) {
+            {
+                lock_guard<mutex> lock(data_mutex_);
+                auto now = chrono::steady_clock::now();
+                if (has_image_ && last_image_time_ >= arrival_time &&
+                    now - last_image_time_ <= fresh_duration &&
+                    now <= wait_deadline)
+                {
+                    image = last_image_;
+                    break;
+                }
+            }
+            if (chrono::steady_clock::now() >= wait_deadline) {
+                break;
+            }
+            this_thread::sleep_for(chrono::milliseconds(20));
+        }
+        if (!image) {
+            RCLCPP_WARN(
+                this->get_logger(),
+                "到达后 %.2fs 内未收到新鲜相机图像，跳过视觉检测",
+                image_fresh_timeout_);
+            result->detect_number = -1;
+            result->message = "成功到达目标点，但未获取到新鲜相机图像";
+            return;
+        }
 
         if (!face_client_->wait_for_service(chrono::seconds(2))) {
             RCLCPP_WARN(this->get_logger(), "视觉检测服务未上线，跳过检测");
@@ -175,12 +265,7 @@ public:
         }
 
         auto request = std::make_shared<FaceDetector::Request>();
-        if (image) {
-            request->image = *image;
-        }
-        if (request->image.data.empty()) {
-            RCLCPP_WARN(this->get_logger(), "没有收到相机图像，使用服务内置测试图");
-        }
+        request->image = *image;
         auto future = face_client_->async_send_request(request);
         if (future.wait_for(chrono::seconds(10)) == future_status::ready) {
             auto response = future.get();
@@ -216,7 +301,7 @@ public:
         auto finish_with = [&](const string & message,
             rclcpp_action::ResultCode action_code)
         {
-            active_goal_ = false;
+            // 占用状态由 worker_loop 在 execute 完全返回后统一释放。
             publish_robot_state(message);
             RCLCPP_INFO(this->get_logger(), "%s", message.c_str());
             if (action_code == rclcpp_action::ResultCode::SUCCEEDED) {
@@ -335,15 +420,42 @@ public:
         auto send_goal_options = rclcpp_action::Client<NavigateToPose>::SendGoalOptions();
         auto send_future = nav_client_->async_send_goal(nav_goal, send_goal_options);
 
-        // 取消或超时发生在“等待 Nav2 接受目标”阶段时，有界等待接受结果，
-        // 若已被接受立即取消内部 NavigateToPose，避免机器人在 Patrol 结束后继续移动。
-        auto cancel_if_accepted = [&](auto & fut) {
-                if (fut.wait_for(chrono::seconds(2)) == future_status::ready) {
-                    auto handle = fut.get();
-                    if (handle) {
-                        auto cancel_future = nav_client_->async_cancel_goal(handle);
-                        cancel_future.wait_for(chrono::seconds(2));
+        // 取消或超时发生在“等待 Nav2 接受目标”阶段时，有界等待接受结果；
+        // 若已被接受则取消内部 NavigateToPose，并等待它进入终态后再释放占用，
+        // 避免旧 Nav2 目标尚未停止时新目标与旧任务重叠。
+        auto wait_nav_terminal = [&](const shared_ptr<GoalHandleNavigate> & handle) {
+                auto result_future = nav_client_->async_get_result(handle);
+                auto end = chrono::steady_clock::now() + chrono::seconds(10);
+                while (rclcpp::ok() &&
+                    result_future.wait_for(chrono::milliseconds(100)) != future_status::ready &&
+                    chrono::steady_clock::now() < end)
+                {
+                }
+                if (result_future.wait_for(chrono::milliseconds(0)) != future_status::ready) {
+                    RCLCPP_WARN(
+                        this->get_logger(),
+                        "等待 Nav2 旧目标进入终态超时，继续等待后才释放任务占用");
+                    while (rclcpp::ok() &&
+                        result_future.wait_for(chrono::milliseconds(100)) != future_status::ready)
+                    {
                     }
+                }
+            };
+        auto cancel_if_accepted = [&](auto & fut) {
+                if (fut.wait_for(chrono::seconds(2)) != future_status::ready) {
+                    nav_client_->async_cancel_all_goals();
+                    if (fut.wait_for(chrono::seconds(2)) != future_status::ready) {
+                        RCLCPP_WARN(
+                            this->get_logger(),
+                            "无法确认 Nav2 是否已接受目标，已请求取消全部 NavigateToPose 目标");
+                        return;
+                    }
+                }
+                auto handle = fut.get();
+                if (handle) {
+                    auto cancel_future = nav_client_->async_cancel_goal(handle);
+                    cancel_future.wait_for(chrono::seconds(2));
+                    wait_nav_terminal(handle);
                 }
             };
 
@@ -393,15 +505,25 @@ public:
 
         auto result_future = nav_client_->async_get_result(nav_goal_handle);
 
-        // 取消/超时后等待 Nav2 终态（有界），避免旧目标尚未停止就释放 active_goal_。
+        // 取消/超时后等待 Nav2 终态；若 10s 内未结束则继续等待，
+        // worker 在此期间保持 active_goal_，防止新旧目标重叠。
         auto cancel_nav_and_wait = [&]() {
                 auto cancel_future = nav_client_->async_cancel_goal(nav_goal_handle);
                 cancel_future.wait_for(chrono::seconds(2));
-                auto end = chrono::steady_clock::now() + chrono::seconds(3);
+                auto end = chrono::steady_clock::now() + chrono::seconds(10);
                 while (rclcpp::ok() &&
                     result_future.wait_for(chrono::milliseconds(100)) != future_status::ready &&
                     chrono::steady_clock::now() < end)
                 {
+                }
+                if (result_future.wait_for(chrono::milliseconds(0)) != future_status::ready) {
+                    RCLCPP_WARN(
+                        this->get_logger(),
+                        "等待 Nav2 旧目标进入终态超时，继续等待后才释放任务占用");
+                    while (rclcpp::ok() &&
+                        result_future.wait_for(chrono::milliseconds(100)) != future_status::ready)
+                    {
+                    }
                 }
             };
 
@@ -489,15 +611,11 @@ public:
         }
 
         result->final_distance = static_cast<float>(distance);
+        auto arrival_time = chrono::steady_clock::now();
         publish_robot_state("DETECTING 到达目标点，正在视觉检测");
         RCLCPP_INFO(this->get_logger(), "到达目标点，开始视觉检测");
 
-        sensor_msgs::msg::Image::ConstSharedPtr image;
-        {
-            lock_guard<mutex> lock(data_mutex_);
-            image = last_image_;
-        }
-        run_face_detection(image, result);
+        run_face_detection(arrival_time, result);
 
         double final_x, final_y, final_yaw;
         if (lookup_pose(final_x, final_y, final_yaw)) {

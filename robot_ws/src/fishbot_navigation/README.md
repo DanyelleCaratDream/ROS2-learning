@@ -22,15 +22,18 @@ sudo apt install -y ros-humble-navigation2 ros-humble-nav2-bringup ros-humble-sl
 | `src/patrol_nav2_server.cpp` | C++ 任务调度节点：对外 `/patrol`，内部 `NavigateToPose` → 到点朝 face_board → `FaceDetector` |
 | `scripts/mapping_drive.py` | 无头建图 `/odom` 闭环航点行驶脚本（仅建图用） |
 | `scripts/batch_patrol_nav2.py` | 10 点批量客户端（输出 CSV / summary，订阅 `/bumper_states` 去抖计数碰撞） |
-| `scripts/obstacle_test_runner.py` | 场景 A 重规划 + 场景 B 阻塞恢复实验编排 |
+| `scripts/obstacle_test_runner.py` | 场景 A 重规划（路径指纹比对）+ 场景 B 阻塞恢复实验编排 |
+| `scripts/wait_nav2_ready.py` | 客户端启动前逐项检查话题、TF、服务与 Action 就绪（含相机新帧） |
 
 ## 节点接口
 
 - `patrol_nav2_server`：提供 `/patrol`（`chapt4_interfaces/action/Patrol`，字段不变），发布 `/robot_state`；不发布 `/cmd_vel`。
 - 内部调用 `/navigate_to_pose`（`nav2_msgs/action/NavigateToPose`）；目标朝向 `yaw=atan2(face_board_y-y, face_board_x-x)`，默认 face_board `(1.25, 0.0)`，通过 launch 参数 `face_board_x/y` 可改。
-- 参数：`goal_tolerance=0.2`、`nav_xy_tolerance=0.2`、`timeout=30.0`、`world_limit=5.0`、`face_board_x=1.25`、`face_board_y=0.0`、`nav_ready_timeout=10.0`。
+- 参数：`goal_tolerance=0.2`、`nav_xy_tolerance=0.2`、`timeout=30.0`、`world_limit=5.0`、`face_board_x=1.25`、`face_board_y=0.0`、`nav_ready_timeout=10.0`、`image_fresh_timeout=1.0`。
 - 容差语义：Nav2 goal checker 固定 `xy=0.2 m / yaw=0.3 rad`（与 `nav2_params.yaml` 的 `general_goal_checker` 一致）；`goal.tolerance` 为 0/缺省时用 `goal_tolerance=0.2`；请求容差 `< nav_xy_tolerance`（0.2 m）返回 `INVALID_TARGET` 并提示不支持；请求容差 `>= 0.2 m` 按 0.2 m 到点（满足请求）。
 - 结果映射：非法目标 → `INVALID_TARGET`/ABORTED；取消 → `CANCELED`；Nav2 超时或 ABORTED（含阻塞恢复耗尽）→ `TIMEOUT`/ABORTED；Nav2 SUCCEEDED → 调视觉服务，沿用旧成功口径（检测服务异常记 `detect_number=-1`，仍 SUCCESS）。
+- 视觉新鲜度：到达后最多等待 `image_fresh_timeout`（默认 1.0 s）内收到的新相机帧；无新帧或超时跳过检测并返回 `detect_number=-1`、`message="成功到达目标点，但未获取到新鲜相机图像"`，不发送空图像。`FaceDetector` 服务端对空图像请求返回 `number=-1`，不再回退内置测试图。
+- 并发边界：`handle_goal` 用原子交换占用，一个目标由固定单工作线程串行执行；取消/超时后先取消内部 `NavigateToPose` 并等待其进入终态，再释放占用，避免新旧目标重叠。参数 `image_fresh_timeout` 见上。
 
 ## 仿真布局
 
@@ -60,4 +63,4 @@ bash scripts/run_batch_nav2.sh
 bash scripts/run_obstacle_tests.sh
 ```
 
-脚本会等待日志出现 `lifecycle_manager_navigation: Managed nodes are active` 后再启动客户端/实验编排。
+脚本会等待日志出现 `lifecycle_manager_navigation: Managed nodes are active`，再用 `wait_nav2_ready.py` 逐项确认 `/scan`、`/odom`、`/map`、`/bumper_states`、`/camera/image_raw`、TF `map→odom→base_footprint`、`/FaceDetector`、`/navigate_to_pose`、`/patrol` 就绪后才启动客户端/实验编排；退出时只清理本次 `setsid` 启动的进程组，不终止同机其他 ROS/Gazebo 进程。
