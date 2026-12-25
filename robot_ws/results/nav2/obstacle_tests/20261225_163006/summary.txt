@@ -5,4 +5,4 @@
 场景B 恢复行为触发：3/3
 场景B 移障后重新发目标成功：3/3
 总碰撞次数：0
-CSV：/mnt/e/practice_ros2/robot_ws/results/nav2/obstacle_tests/final/results.csv
+CSV：/mnt/e/practice_ros2/robot_ws/results/nav2/obstacle_tests/20261225_163006/results.csv

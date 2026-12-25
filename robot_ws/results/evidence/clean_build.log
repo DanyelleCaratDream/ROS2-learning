@@ -1,18 +1,18 @@
 Starting >>> chapt4_interfaces
 Starting >>> status_interfaces
 Starting >>> fishbot_description
-Finished <<< fishbot_description [8.37s]
-Finished <<< status_interfaces [16.8s]
+Finished <<< fishbot_description [6.33s]
+Finished <<< status_interfaces [13.7s]
 Starting >>> status_display
 Starting >>> status_publisher
-Finished <<< status_publisher [1.73s]
-Finished <<< chapt4_interfaces [47.4s]
+Finished <<< status_publisher [1.61s]
+Finished <<< chapt4_interfaces [39.7s]
 Starting >>> demo_cpp_service
 Starting >>> demo_python_service
 Starting >>> fishbot_navigation
-Finished <<< demo_python_service [1.76s]
-Finished <<< status_display [48.8s]
-Finished <<< fishbot_navigation [32.9s]
-Finished <<< demo_cpp_service [34.2s]
+Finished <<< demo_python_service [2.06s]
+Finished <<< status_display [41.6s]
+Finished <<< fishbot_navigation [40.2s]
+Finished <<< demo_cpp_service [41.4s]
 
 Summary: 8 packages finished [1min 22s]

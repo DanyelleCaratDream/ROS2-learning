@@ -1,0 +1,777 @@
+[INFO] [launch]: All log files can be found below /home/yelle/.ros/log/2026-12-25-16-38-10-447737-localhost-1245
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [1307]
+[INFO] [gzserver-2]: process started with pid [1309]
+[INFO] [spawn_entity.py-3]: process started with pid [1311]
+[INFO] [component_container_isolated-4]: process started with pid [1313]
+[INFO] [face_detect_node-5]: process started with pid [1315]
+[INFO] [patrol_nav2_server-6]: process started with pid [1317]
+[INFO] [self_define_node-7]: process started with pid [1320]
+[component_container_isolated-4] [INFO] [1798187926.761026233] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[component_container_isolated-4] [INFO] [1798187926.840447865] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[component_container_isolated-4] [INFO] [1798187926.840503031] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[patrol_nav2_server-6] [INFO] [1798187926.853490468] [patrol_nav2_server]: Nav2 巡逻调度服务端启动，等待目标点
+[component_container_isolated-4] [INFO] [1798187926.878412565] [controller_server]: 
+[component_container_isolated-4] 	controller_server lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[robot_state_publisher-1] [INFO] [1798187927.213783775] [robot_state_publisher]: got segment back_caster_link
+[robot_state_publisher-1] [INFO] [1798187927.213914024] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-1] [INFO] [1798187927.213923037] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-1] [INFO] [1798187927.213926551] [robot_state_publisher]: got segment camera_link
+[robot_state_publisher-1] [INFO] [1798187927.213929792] [robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-1] [INFO] [1798187927.213933090] [robot_state_publisher]: got segment imu_link
+[robot_state_publisher-1] [INFO] [1798187927.213936167] [robot_state_publisher]: got segment laser_cylinder_link
+[robot_state_publisher-1] [INFO] [1798187927.213939431] [robot_state_publisher]: got segment laser_link
+[robot_state_publisher-1] [INFO] [1798187927.213942556] [robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-1] [INFO] [1798187927.213945899] [robot_state_publisher]: got segment right_wheel_link
+[component_container_isolated-4] [INFO] [1798187930.378548232] [controller_server]: Creating controller server
+[component_container_isolated-4] [INFO] [1798187930.389538277] [local_costmap.local_costmap]: 
+[component_container_isolated-4] 	local_costmap lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-4] [INFO] [1798187930.862364445] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+[component_container_isolated-4] [INFO] [1798187930.948494161] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[component_container_isolated-4] [INFO] [1798187931.091450871] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[component_container_isolated-4] [INFO] [1798187931.091535742] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[component_container_isolated-4] [INFO] [1798187931.091543991] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[component_container_isolated-4] [INFO] [1798187931.091548160] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[component_container_isolated-4] [INFO] [1798187931.104960644] [map_server]: 
+[component_container_isolated-4] 	map_server lifecycle node launched. 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-4] [INFO] [1798187931.105044584] [map_server]: Creating
+[component_container_isolated-4] [INFO] [1798187931.173243251] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[component_container_isolated-4] [INFO] [1798187931.177402579] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_isolated-4] [INFO] [1798187931.177456411] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[component_container_isolated-4] [INFO] [1798187931.196045322] [smoother_server]: 
+[component_container_isolated-4] 	smoother_server lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[spawn_entity.py-3] [INFO] [1798187931.770445411] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1798187931.770782489] [spawn_entity]: Loading entity published on topic robot_description
+[spawn_entity.py-3] [INFO] [1798187931.786798459] [spawn_entity]: Waiting for entity xml on robot_description
+[spawn_entity.py-3] [INFO] [1798187931.798160250] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1798187931.798424562] [spawn_entity]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1798187931.838845854] [spawn_entity]: Calling service /spawn_entity
+[gzserver-2] [INFO] [1798187932.029254755] [gazebo_ros_bumper_controller]: Publishing contact states to [/bumper_states]
+[component_container_isolated-4] [INFO] [1798187932.090361173] [smoother_server]: Creating smoother server
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+[component_container_isolated-4] [INFO] [1798187932.141111719] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[component_container_isolated-4] [INFO] [1798187932.155087850] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[component_container_isolated-4] [INFO] [1798187932.155161593] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[component_container_isolated-4] [INFO] [1798187932.172275490] [amcl]: 
+[component_container_isolated-4] 	amcl lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-4] [INFO] [1798187932.360575097] [amcl]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
+[component_container_isolated-4] [INFO] [1798187932.427572403] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[component_container_isolated-4] [INFO] [1798187932.428297560] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_isolated-4] [INFO] [1798187932.428320082] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[component_container_isolated-4] [INFO] [1798187932.443427967] [planner_server]: 
+[component_container_isolated-4] 	planner_server lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[gzserver-2] [INFO] [1798187932.714530192] [camera_controller]: Publishing camera info to [/camera/camera_info]
+[gzserver-2] [INFO] [1798187932.730626324] [gazebo_ros_bumper_camera]: Publishing contact states to [/bumper_states]
+[spawn_entity.py-3] [INFO] [1798187932.806992563] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [fishbot]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 1311]
+[component_container_isolated-4] [INFO] [1798187933.084334652] [planner_server]: Creating
+[component_container_isolated-4] [INFO] [1798187933.157119076] [global_costmap.global_costmap]: 
+[component_container_isolated-4] 	global_costmap lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-4] [INFO] [1798187933.289602699] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+[component_container_isolated-4] [INFO] [1798187933.330319527] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[component_container_isolated-4] [INFO] [1798187933.332448327] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-4] [INFO] [1798187933.332492257] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-4] [INFO] [1798187933.350048107] [lifecycle_manager_localization]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_localization' in container '/nav2_container'
+[component_container_isolated-4] [INFO] [1798187933.359497997] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[component_container_isolated-4] [INFO] [1798187933.364083614] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[component_container_isolated-4] [INFO] [1798187933.364142795] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187933.364351476] [map_server]: Configuring
+[component_container_isolated-4] [INFO] [1798187933.364437363] [map_io]: Loading yaml file: /mnt/e/practice_ros2/robot_ws/install/fishbot_navigation/share/fishbot_navigation/maps/nav2_room.yaml
+[component_container_isolated-4] [INFO] [1798187933.378529801] [map_io]: resolution: 0.05
+[component_container_isolated-4] [INFO] [1798187933.378574205] [map_io]: origin[0]: -1.51
+[component_container_isolated-4] [INFO] [1798187933.378578612] [map_io]: origin[1]: -2
+[component_container_isolated-4] [INFO] [1798187933.378581791] [map_io]: origin[2]: 0
+[component_container_isolated-4] [INFO] [1798187933.378585014] [map_io]: free_thresh: 0.25
+[component_container_isolated-4] [INFO] [1798187933.378588139] [map_io]: occupied_thresh: 0.65
+[component_container_isolated-4] [INFO] [1798187933.378591650] [map_io]: mode: trinary
+[component_container_isolated-4] [INFO] [1798187933.378595411] [map_io]: negate: 0
+[component_container_isolated-4] [INFO] [1798187933.378883434] [map_io]: Loading image_file: /mnt/e/practice_ros2/robot_ws/install/fishbot_navigation/share/fishbot_navigation/maps/nav2_room.pgm
+[component_container_isolated-4] [INFO] [1798187933.457351393] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[gzserver-2] [INFO] [1798187933.462438111] [fishbot_diff_drive]: Wheel pair 1 separation set to [0.200000m]
+[gzserver-2] [INFO] [1798187933.462534518] [fishbot_diff_drive]: Wheel pair 1 diameter set to [0.064000m]
+[gzserver-2] [INFO] [1798187933.464538746] [fishbot_diff_drive]: Subscribed to [/cmd_vel]
+[gzserver-2] [INFO] [1798187933.469016136] [fishbot_diff_drive]: Advertise odometry on [/odom]
+[component_container_isolated-4] [INFO] [1798187933.474163957] [map_io]: Read map /mnt/e/practice_ros2/robot_ws/install/fishbot_navigation/share/fishbot_navigation/maps/nav2_room.pgm: 101 X 81 map @ 0.05 m/cell
+[component_container_isolated-4] [INFO] [1798187933.475460543] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[component_container_isolated-4] [INFO] [1798187933.475507540] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[gzserver-2] [INFO] [1798187933.477106944] [fishbot_diff_drive]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-2] [INFO] [1798187933.477159905] [fishbot_diff_drive]: Publishing wheel transforms between [base_footprint], [left_wheel_joint] and [right_wheel_joint]
+[component_container_isolated-4] [INFO] [1798187933.482941427] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[component_container_isolated-4] [INFO] [1798187933.483250976] [amcl]: Configuring
+[component_container_isolated-4] [INFO] [1798187933.483332975] [amcl]: initTransforms
+[gzserver-2] [INFO] [1798187933.497049608] [fishbot_joint_state_publisher]: Going to publish joint [left_wheel_joint]
+[gzserver-2] [INFO] [1798187933.497145955] [fishbot_joint_state_publisher]: Going to publish joint [right_wheel_joint]
+[component_container_isolated-4] [INFO] [1798187933.509715897] [behavior_server]: 
+[component_container_isolated-4] 	behavior_server lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-4] [INFO] [1798187933.511366177] [amcl]: initPubSub
+[component_container_isolated-4] [INFO] [1798187933.516484016] [amcl]: Subscribed to map topic.
+[component_container_isolated-4] [INFO] [1798187933.586841476] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187933.587036078] [map_server]: Activating
+[component_container_isolated-4] [INFO] [1798187933.587136969] [map_server]: Creating bond (map_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798187933.587211288] [amcl]: Received a 101 X 81 map @ 0.050 m/pix
+[component_container_isolated-4] [INFO] [1798187933.694369932] [lifecycle_manager_localization]: Server map_server connected with bond.
+[component_container_isolated-4] [INFO] [1798187933.694427550] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[component_container_isolated-4] [INFO] [1798187933.694615291] [amcl]: Activating
+[component_container_isolated-4] [INFO] [1798187933.694646178] [amcl]: initialPoseReceived
+[component_container_isolated-4] [INFO] [1798187933.694665150] [amcl]: Setting pose (0.500000): 0.000 0.000 0.000
+[component_container_isolated-4] [INFO] [1798187933.694986742] [amcl]: Creating bond (amcl) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798187933.703058700] [amcl]: createLaserObject
+[component_container_isolated-4] [INFO] [1798187933.798812187] [lifecycle_manager_localization]: Server amcl connected with bond.
+[component_container_isolated-4] [INFO] [1798187933.798870480] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[component_container_isolated-4] [INFO] [1798187933.798881646] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[self_define_node-7] [INFO] [1798187933.897978036] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187933, nanosec=405454055), host_name='localhost', cpu_percent=6.6, memory_percent=11.6, memory_total=7790.140625, memory_available=6886.50390625, net_sent=33.19752311706543, net_recv=31.804369926452637, robot_state='IDLE 等待目标点')
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+[component_container_isolated-4] [INFO] [1798187934.253891800] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[component_container_isolated-4] [INFO] [1798187934.257815061] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_isolated-4] [INFO] [1798187934.258036782] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[component_container_isolated-4] [INFO] [1798187934.278139752] [bt_navigator]: 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+[component_container_isolated-4] 	bt_navigator lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-4] [INFO] [1798187934.278216442] [bt_navigator]: Creating
+[component_container_isolated-4] [INFO] [1798187934.337973343] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[component_container_isolated-4] [INFO] [1798187934.339210167] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_isolated-4] [INFO] [1798187934.339259219] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[component_container_isolated-4] [INFO] [1798187934.374237374] [waypoint_follower]: 
+[component_container_isolated-4] 	waypoint_follower lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[self_define_node-7] [INFO] [1798187934.567744995] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187934, nanosec=405766975), host_name='localhost', cpu_percent=8.0, memory_percent=13.4, memory_total=7790.140625, memory_available=6743.14453125, net_sent=33.661593437194824, net_recv=32.26456356048584, robot_state='IDLE 等待目标点')
+[component_container_isolated-4] [INFO] [1798187934.669423704] [waypoint_follower]: Creating
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+[component_container_isolated-4] [INFO] [1798187934.815101974] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[component_container_isolated-4] [INFO] [1798187934.816515559] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_isolated-4] [INFO] [1798187934.816560919] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[component_container_isolated-4] [INFO] [1798187934.843288219] [velocity_smoother]: 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+[component_container_isolated-4] 	velocity_smoother lifecycle node launched. 
+[component_container_isolated-4] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[component_container_isolated-4] [INFO] [1798187934.903444053] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-4] [INFO] [1798187934.903493878] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[component_container_isolated-4] [INFO] [1798187934.919034772] [lifecycle_manager_navigation]: Creating
+[component_container_isolated-4] [INFO] [1798187934.922944030] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+[component_container_isolated-4] [INFO] [1798187934.939332504] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[component_container_isolated-4] [INFO] [1798187934.939393068] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187934.939570534] [controller_server]: Configuring controller interface
+[component_container_isolated-4] [INFO] [1798187934.940035251] [controller_server]: getting goal checker plugins..
+[component_container_isolated-4] [INFO] [1798187934.940369237] [controller_server]: Controller frequency set to 20.0000Hz
+[component_container_isolated-4] [INFO] [1798187934.940404517] [local_costmap.local_costmap]: Configuring
+[component_container_isolated-4] [INFO] [1798187934.946314784] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[component_container_isolated-4] [INFO] [1798187935.002221961] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[component_container_isolated-4] [INFO] [1798187935.011855392] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[component_container_isolated-4] [INFO] [1798187935.011904774] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[component_container_isolated-4] [INFO] [1798187935.013929806] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[component_container_isolated-4] [INFO] [1798187935.069506954] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[component_container_isolated-4] [INFO] [1798187935.127736566] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[component_container_isolated-4] [INFO] [1798187935.128907211] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[self_define_node-7] [INFO] [1798187935.523673330] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187935, nanosec=405434634), host_name='localhost', cpu_percent=4.9, memory_percent=14.0, memory_total=7790.140625, memory_available=6700.125, net_sent=34.07257843017578, net_recv=32.666625022888184, robot_state='IDLE 等待目标点')
+[component_container_isolated-4] [INFO] [1798187935.754738053] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[component_container_isolated-4] [INFO] [1798187935.758643744] [controller_server]: Setting transform_tolerance to 0.200000
+[component_container_isolated-4] [INFO] [1798187935.883585634] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[component_container_isolated-4] [INFO] [1798187935.885222261] [controller_server]: Critic plugin initialized
+[component_container_isolated-4] [INFO] [1798187935.885573182] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[component_container_isolated-4] [INFO] [1798187935.887095805] [controller_server]: Critic plugin initialized
+[component_container_isolated-4] [INFO] [1798187935.887522442] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[component_container_isolated-4] [INFO] [1798187935.888463604] [controller_server]: Critic plugin initialized
+[component_container_isolated-4] [INFO] [1798187935.888884658] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[component_container_isolated-4] [INFO] [1798187935.890107773] [controller_server]: Critic plugin initialized
+[component_container_isolated-4] [INFO] [1798187935.890534067] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[component_container_isolated-4] [INFO] [1798187935.892106739] [controller_server]: Critic plugin initialized
+[component_container_isolated-4] [INFO] [1798187935.892767611] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[component_container_isolated-4] [INFO] [1798187935.893511904] [controller_server]: Critic plugin initialized
+[component_container_isolated-4] [INFO] [1798187935.893860365] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[component_container_isolated-4] [INFO] [1798187935.894447119] [controller_server]: Critic plugin initialized
+[component_container_isolated-4] [INFO] [1798187935.894476648] [controller_server]: Controller Server has FollowPath  controllers available.
+[component_container_isolated-4] [INFO] [1798187935.911953511] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187935.912121329] [smoother_server]: Configuring smoother server
+[component_container_isolated-4] [INFO] [1798187936.036084788] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[component_container_isolated-4] [INFO] [1798187936.038860521] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[component_container_isolated-4] [INFO] [1798187936.044958233] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187936.045117532] [planner_server]: Configuring
+[component_container_isolated-4] [INFO] [1798187936.045157953] [global_costmap.global_costmap]: Configuring
+[component_container_isolated-4] [INFO] [1798187936.050783438] [global_costmap.global_costmap]: Using plugin "static_layer"
+[component_container_isolated-4] [INFO] [1798187936.138533524] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[component_container_isolated-4] [INFO] [1798187936.139660827] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[component_container_isolated-4] [INFO] [1798187936.139700486] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[component_container_isolated-4] [INFO] [1798187936.142141376] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[component_container_isolated-4] [INFO] [1798187936.161260377] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[component_container_isolated-4] [INFO] [1798187936.161387516] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[component_container_isolated-4] [INFO] [1798187936.164179201] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[component_container_isolated-4] [INFO] [1798187936.193491627] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 101 X 81 at 0.050000 m/pix
+[component_container_isolated-4] [INFO] [1798187936.244108961] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[component_container_isolated-4] [INFO] [1798187936.244190307] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[component_container_isolated-4] [INFO] [1798187936.245819465] [planner_server]: Planner Server has GridBased  planners available.
+[component_container_isolated-4] [INFO] [1798187936.259707815] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187936.259938864] [behavior_server]: Configuring
+[component_container_isolated-4] [INFO] [1798187936.269064801] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[component_container_isolated-4] [INFO] [1798187936.317973324] [behavior_server]: Configuring spin
+[component_container_isolated-4] [INFO] [1798187936.326536391] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[component_container_isolated-4] [INFO] [1798187936.374218331] [behavior_server]: Configuring backup
+[component_container_isolated-4] [INFO] [1798187936.381282868] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[component_container_isolated-4] [INFO] [1798187936.453470939] [behavior_server]: Configuring drive_on_heading
+[component_container_isolated-4] [INFO] [1798187936.460891305] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[self_define_node-7] [INFO] [1798187936.505178490] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187936, nanosec=405502805), host_name='localhost', cpu_percent=6.4, memory_percent=14.2, memory_total=7790.140625, memory_available=6684.734375, net_sent=35.73917102813721, net_recv=34.3257360458374, robot_state='IDLE 等待目标点')
+[component_container_isolated-4] [INFO] [1798187936.537298523] [behavior_server]: Configuring assisted_teleop
+[component_container_isolated-4] [INFO] [1798187936.546075756] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[component_container_isolated-4] [INFO] [1798187936.628309872] [behavior_server]: Configuring wait
+[component_container_isolated-4] [INFO] [1798187936.635475558] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[component_container_isolated-4] [INFO] [1798187936.635678633] [bt_navigator]: Configuring
+[component_container_isolated-4] [INFO] [1798187936.996401526] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[component_container_isolated-4] [INFO] [1798187936.996632089] [waypoint_follower]: Configuring
+[component_container_isolated-4] [INFO] [1798187937.082663370] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[component_container_isolated-4] [INFO] [1798187937.084236377] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[component_container_isolated-4] [INFO] [1798187937.084399804] [velocity_smoother]: Configuring velocity smoother
+[component_container_isolated-4] [INFO] [1798187937.089894604] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187937.090027433] [controller_server]: Activating
+[component_container_isolated-4] [INFO] [1798187937.090106859] [local_costmap.local_costmap]: Activating
+[component_container_isolated-4] [INFO] [1798187937.090118674] [local_costmap.local_costmap]: Checking transform
+[component_container_isolated-4] [INFO] [1798187937.090262031] [local_costmap.local_costmap]: start
+[component_container_isolated-4] [INFO] [1798187937.341343643] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798187937.446427028] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[component_container_isolated-4] [INFO] [1798187937.446561327] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187937.446951395] [smoother_server]: Activating
+[component_container_isolated-4] [INFO] [1798187937.447033762] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[self_define_node-7] [INFO] [1798187937.511577103] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187937, nanosec=405918979), host_name='localhost', cpu_percent=4.2, memory_percent=14.3, memory_total=7790.140625, memory_available=6672.63671875, net_sent=36.16226387023926, net_recv=34.74495220184326, robot_state='IDLE 等待目标点')
+[component_container_isolated-4] [INFO] [1798187937.552060511] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[component_container_isolated-4] [INFO] [1798187937.552115548] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187937.552360255] [planner_server]: Activating
+[component_container_isolated-4] [INFO] [1798187937.552521427] [global_costmap.global_costmap]: Activating
+[component_container_isolated-4] [INFO] [1798187937.552545839] [global_costmap.global_costmap]: Checking transform
+[component_container_isolated-4] [INFO] [1798187937.552700273] [global_costmap.global_costmap]: start
+[self_define_node-7] [INFO] [1798187938.530885702] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187938, nanosec=405783839), host_name='localhost', cpu_percent=2.9, memory_percent=14.4, memory_total=7790.140625, memory_available=6671.40625, net_sent=36.23062038421631, net_recv=34.80871105194092, robot_state='IDLE 等待目标点')
+[component_container_isolated-4] [INFO] [1798187938.553723800] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[component_container_isolated-4] [INFO] [1798187938.555237591] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798187938.660231674] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[component_container_isolated-4] [INFO] [1798187938.660331385] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[component_container_isolated-4] [INFO] [1798187938.660805157] [behavior_server]: Activating
+[component_container_isolated-4] [INFO] [1798187938.660855918] [behavior_server]: Activating spin
+[component_container_isolated-4] [INFO] [1798187938.660883632] [behavior_server]: Activating backup
+[component_container_isolated-4] [INFO] [1798187938.660921853] [behavior_server]: Activating drive_on_heading
+[component_container_isolated-4] [INFO] [1798187938.661012573] [behavior_server]: Activating assisted_teleop
+[component_container_isolated-4] [INFO] [1798187938.661049075] [behavior_server]: Activating wait
+[component_container_isolated-4] [INFO] [1798187938.661069455] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798187938.766866155] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[component_container_isolated-4] [INFO] [1798187938.766978331] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[component_container_isolated-4] [INFO] [1798187938.767684552] [bt_navigator]: Activating
+[component_container_isolated-4] [INFO] [1798187938.838687365] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798187938.945263875] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[component_container_isolated-4] [INFO] [1798187938.945352564] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[component_container_isolated-4] [INFO] [1798187938.945827870] [waypoint_follower]: Activating
+[component_container_isolated-4] [INFO] [1798187938.945921262] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798187939.054457883] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[component_container_isolated-4] [INFO] [1798187939.054517894] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[component_container_isolated-4] [INFO] [1798187939.054819076] [velocity_smoother]: Activating
+[component_container_isolated-4] [INFO] [1798187939.054865406] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798187939.161903057] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[component_container_isolated-4] [INFO] [1798187939.162005047] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[component_container_isolated-4] [INFO] [1798187939.162014555] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[self_define_node-7] [INFO] [1798187939.556168234] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187939, nanosec=405766938), host_name='localhost', cpu_percent=3.6, memory_percent=14.5, memory_total=7790.140625, memory_available=6660.58984375, net_sent=36.68510818481445, net_recv=35.257880210876465, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187940.519439232] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187940, nanosec=405822704), host_name='localhost', cpu_percent=3.8, memory_percent=14.6, memory_total=7790.140625, memory_available=6656.65234375, net_sent=36.69210910797119, net_recv=35.26100444793701, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187941.545400499] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187941, nanosec=405692986), host_name='localhost', cpu_percent=2.9, memory_percent=14.6, memory_total=7790.140625, memory_available=6654.44140625, net_sent=36.70259475708008, net_recv=35.267252922058105, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187942.434790691] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187942, nanosec=405320628), host_name='localhost', cpu_percent=3.0, memory_percent=14.6, memory_total=7790.140625, memory_available=6650.53125, net_sent=36.72353458404541, net_recv=35.28287410736084, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187943.436581725] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187943, nanosec=405223637), host_name='localhost', cpu_percent=3.3, memory_percent=14.8, memory_total=7790.140625, memory_available=6638.53515625, net_sent=36.73053550720215, net_recv=35.28599834442139, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187944.471156408] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187944, nanosec=405270119), host_name='localhost', cpu_percent=2.7, memory_percent=14.9, memory_total=7790.140625, memory_available=6630.203125, net_sent=36.741021156311035, net_recv=35.29224681854248, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187945.433850411] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187945, nanosec=405215823), host_name='localhost', cpu_percent=3.9, memory_percent=15.1, memory_total=7790.140625, memory_available=6611.33984375, net_sent=36.795867919921875, net_recv=35.33853054046631, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187946.502325510] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187946, nanosec=405680796), host_name='localhost', cpu_percent=3.6, memory_percent=15.2, memory_total=7790.140625, memory_available=6607.01171875, net_sent=36.85701084136963, net_recv=35.39363384246826, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187947.502818211] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187947, nanosec=405483178), host_name='localhost', cpu_percent=3.7, memory_percent=15.2, memory_total=7790.140625, memory_available=6606.39453125, net_sent=36.978370666503906, net_recv=35.51003551483154, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187948.496242074] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187948, nanosec=405937383), host_name='localhost', cpu_percent=9.3, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.6640625, net_sent=39.906527519226074, net_recv=38.431071281433105, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187949.440186202] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187949, nanosec=405497850), host_name='localhost', cpu_percent=4.1, memory_percent=15.3, memory_total=7790.140625, memory_available=6599.9140625, net_sent=40.10783576965332, net_recv=38.62814235687256, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187950.460914143] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187950, nanosec=405735186), host_name='localhost', cpu_percent=3.9, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.29296875, net_sent=40.11901569366455, net_recv=38.635085105895996, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187951.436319024] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187951, nanosec=405400511), host_name='localhost', cpu_percent=4.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.78125, net_sent=40.14169120788574, net_recv=38.65244197845459, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187952.450551528] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187952, nanosec=405645730), host_name='localhost', cpu_percent=3.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.0, net_sent=40.15287113189697, net_recv=38.65938472747803, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187953.435158598] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187953, nanosec=405592813), host_name='localhost', cpu_percent=3.1, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.75390625, net_sent=40.1640510559082, net_recv=38.666327476501465, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187954.435647934] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187954, nanosec=405451675), host_name='localhost', cpu_percent=3.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.21875, net_sent=40.186726570129395, net_recv=38.68368434906006, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187955.435407269] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187955, nanosec=405592507), host_name='localhost', cpu_percent=3.7, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.01953125, net_sent=40.197906494140625, net_recv=38.690627098083496, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187956.441328932] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187956, nanosec=405565688), host_name='localhost', cpu_percent=3.4, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.96484375, net_sent=40.209086418151855, net_recv=38.697569847106934, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187957.442518330] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187957, nanosec=405596851), host_name='localhost', cpu_percent=3.7, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.18359375, net_sent=40.23176193237305, net_recv=38.71492671966553, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187958.434852230] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187958, nanosec=405523019), host_name='localhost', cpu_percent=2.6, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.23046875, net_sent=40.24294185638428, net_recv=38.721869468688965, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187959.531371976] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187959, nanosec=405534738), host_name='localhost', cpu_percent=3.4, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.05078125, net_sent=40.25412178039551, net_recv=38.7288122177124, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187960.445315360] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187960, nanosec=405533273), host_name='localhost', cpu_percent=4.4, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.8515625, net_sent=40.2767972946167, net_recv=38.746169090270996, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187961.459839580] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187961, nanosec=405583663), host_name='localhost', cpu_percent=4.1, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.09765625, net_sent=40.28804397583008, net_recv=38.753111839294434, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187962.438935187] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187962, nanosec=405584679), host_name='localhost', cpu_percent=4.3, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.625, net_sent=40.29922389984131, net_recv=38.76005458831787, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187963.521125426] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187963, nanosec=405680163), host_name='localhost', cpu_percent=3.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.09375, net_sent=40.3218994140625, net_recv=38.777411460876465, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187964.517262291] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187964, nanosec=405446040), host_name='localhost', cpu_percent=3.4, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.8046875, net_sent=40.33307933807373, net_recv=38.7843542098999, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187965.545815328] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187965, nanosec=405701824), host_name='localhost', cpu_percent=3.8, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.92578125, net_sent=40.34425926208496, net_recv=38.79129695892334, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187966.436696220] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187966, nanosec=405592181), host_name='localhost', cpu_percent=4.0, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.81640625, net_sent=40.36693477630615, net_recv=38.808653831481934, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187967.461517471] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187967, nanosec=405545491), host_name='localhost', cpu_percent=3.8, memory_percent=15.3, memory_total=7790.140625, memory_available=6599.8828125, net_sent=40.37811470031738, net_recv=38.81559658050537, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187968.441021478] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187968, nanosec=405503483), host_name='localhost', cpu_percent=3.0, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.39453125, net_sent=40.38929462432861, net_recv=38.82253932952881, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187969.440510644] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187969, nanosec=405622057), host_name='localhost', cpu_percent=3.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.62109375, net_sent=40.411970138549805, net_recv=38.8398962020874, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187970.438416341] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187970, nanosec=405473883), host_name='localhost', cpu_percent=3.4, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.47265625, net_sent=40.423150062561035, net_recv=38.84683895111084, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187971.438105986] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187971, nanosec=405644215), host_name='localhost', cpu_percent=2.9, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.2421875, net_sent=40.434329986572266, net_recv=38.85378170013428, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187972.479437841] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187972, nanosec=405522023), host_name='localhost', cpu_percent=3.6, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.21484375, net_sent=40.45700550079346, net_recv=38.87113857269287, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187973.441977432] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187973, nanosec=405735230), host_name='localhost', cpu_percent=2.9, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.29296875, net_sent=40.46818542480469, net_recv=38.87808132171631, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187974.438873610] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187974, nanosec=405493525), host_name='localhost', cpu_percent=3.6, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.0390625, net_sent=40.47936534881592, net_recv=38.885024070739746, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187975.438539980] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187975, nanosec=405506792), host_name='localhost', cpu_percent=3.1, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.0546875, net_sent=40.50204086303711, net_recv=38.90238094329834, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187976.575322097] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187976, nanosec=405491228), host_name='localhost', cpu_percent=4.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.109375, net_sent=40.51322078704834, net_recv=38.90932369232178, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187977.533657884] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187977, nanosec=405625804), host_name='localhost', cpu_percent=3.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.328125, net_sent=40.52440071105957, net_recv=38.916266441345215, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187978.517154906] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187978, nanosec=405491072), host_name='localhost', cpu_percent=2.6, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.0078125, net_sent=40.54707622528076, net_recv=38.93362331390381, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187979.509210379] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187979, nanosec=405546909), host_name='localhost', cpu_percent=3.3, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.28515625, net_sent=40.55825614929199, net_recv=38.940566062927246, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187980.508059113] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187980, nanosec=405579463), host_name='localhost', cpu_percent=3.5, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.12109375, net_sent=40.56943607330322, net_recv=38.947508811950684, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187981.512025467] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187981, nanosec=405576914), host_name='localhost', cpu_percent=3.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.14453125, net_sent=40.592111587524414, net_recv=38.96486568450928, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187982.492716796] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187982, nanosec=405628954), host_name='localhost', cpu_percent=2.9, memory_percent=15.3, memory_total=7790.140625, memory_available=6600.01171875, net_sent=40.603291511535645, net_recv=38.971808433532715, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187983.516667404] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187983, nanosec=405828975), host_name='localhost', cpu_percent=3.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6598.046875, net_sent=40.614471435546875, net_recv=38.97875118255615, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187984.533281619] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187984, nanosec=405659706), host_name='localhost', cpu_percent=2.9, memory_percent=15.3, memory_total=7790.140625, memory_available=6598.5078125, net_sent=40.637146949768066, net_recv=38.996108055114746, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187985.492497608] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187985, nanosec=405248268), host_name='localhost', cpu_percent=3.5, memory_percent=15.3, memory_total=7790.140625, memory_available=6599.29296875, net_sent=40.6483268737793, net_recv=39.003050804138184, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187986.469507884] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187986, nanosec=405798242), host_name='localhost', cpu_percent=3.0, memory_percent=15.3, memory_total=7790.140625, memory_available=6598.48046875, net_sent=40.65950679779053, net_recv=39.00999355316162, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187987.469240229] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187987, nanosec=405844511), host_name='localhost', cpu_percent=2.3, memory_percent=15.3, memory_total=7790.140625, memory_available=6598.35546875, net_sent=40.68218231201172, net_recv=39.027350425720215, robot_state='IDLE 等待目标点')
+[component_container_isolated-4] [INFO] [1798187987.814864460] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 54.393 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[component_container_isolated-4] [INFO] [1798187987.814864639] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 54.393 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[self_define_node-7] [INFO] [1798187988.462849111] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187988, nanosec=405251422), host_name='localhost', cpu_percent=3.3, memory_percent=14.6, memory_total=7790.140625, memory_available=6649.5546875, net_sent=40.724337577819824, net_recv=39.06547832489014, robot_state='IDLE 等待目标点')
+[component_container_isolated-4] [INFO] [1798187988.511825007] [amcl]: Message Filter dropping message: frame 'laser_link' at time 54.393 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[self_define_node-7] [INFO] [1798187989.473507487] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187989, nanosec=405282901), host_name='localhost', cpu_percent=2.6, memory_percent=14.7, memory_total=7790.140625, memory_available=6642.765625, net_sent=40.73482322692871, net_recv=39.07172679901123, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187990.475868669] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187990, nanosec=405785930), host_name='localhost', cpu_percent=3.1, memory_percent=14.8, memory_total=7790.140625, memory_available=6636.8359375, net_sent=40.75576305389404, net_recv=39.087347984313965, robot_state='IDLE 等待目标点')
+[component_container_isolated-4] [INFO] [1798187991.115345723] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 57.693 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[self_define_node-7] [INFO] [1798187991.472936048] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187991, nanosec=405339001), host_name='localhost', cpu_percent=2.4, memory_percent=14.9, memory_total=7790.140625, memory_available=6631.421875, net_sent=40.76276397705078, net_recv=39.09047222137451, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187992.466852294] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187992, nanosec=405248554), host_name='localhost', cpu_percent=2.5, memory_percent=15.1, memory_total=7790.140625, memory_available=6617.63671875, net_sent=40.77324962615967, net_recv=39.096720695495605, robot_state='IDLE 等待目标点')
+[self_define_node-7] [INFO] [1798187993.516492175] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187993, nanosec=405402349), host_name='localhost', cpu_percent=8.4, memory_percent=15.2, memory_total=7790.140625, memory_available=6604.34375, net_sent=44.10093879699707, net_recv=42.41152095794678, robot_state='IDLE 等待目标点')
+[patrol_nav2_server-6] [INFO] [1798187993.953919418] [patrol_nav2_server]: 收到目标点：(-0.80, 0.00) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798187993.954723125] [patrol_nav2_server]: 开始前往目标点：(-0.80, 0.00) 朝向=0.00 rad
+[component_container_isolated-4] [INFO] [1798187993.955443563] [bt_navigator]: Begin navigating from current location (-0.00, -0.00) to (-0.80, 0.00)
+[component_container_isolated-4] [INFO] [1798187993.976489349] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-4] [WARN] [1798187993.976621348] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[self_define_node-7] [INFO] [1798187994.513623465] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187994, nanosec=405495962), host_name='localhost', cpu_percent=4.2, memory_percent=15.3, memory_total=7790.140625, memory_available=6601.421875, net_sent=44.19718265533447, net_recv=42.50352764129639, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798187995.027149651] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798187995.510329679] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187995, nanosec=405626113), host_name='localhost', cpu_percent=3.7, memory_percent=15.4, memory_total=7790.140625, memory_available=6593.30078125, net_sent=44.21098709106445, net_recv=42.513094902038574, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798187996.077203775] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798187996.530823095] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187996, nanosec=405567106), host_name='localhost', cpu_percent=3.4, memory_percent=15.4, memory_total=7790.140625, memory_available=6593.0546875, net_sent=44.233662605285645, net_recv=42.53045177459717, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798187997.077300883] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798187997.499446839] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187997, nanosec=405249797), host_name='localhost', cpu_percent=3.5, memory_percent=15.4, memory_total=7790.140625, memory_available=6593.0546875, net_sent=44.244842529296875, net_recv=42.537394523620605, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798187998.127264038] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798187998.494343730] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187998, nanosec=405519616), host_name='localhost', cpu_percent=3.4, memory_percent=15.4, memory_total=7790.140625, memory_available=6592.80859375, net_sent=44.256022453308105, net_recv=42.54433727264404, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798187999.127174346] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798187999.478826588] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798187999, nanosec=405237658), host_name='localhost', cpu_percent=4.0, memory_percent=15.4, memory_total=7790.140625, memory_available=6592.80859375, net_sent=44.2786979675293, net_recv=42.56169414520264, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188000.177153851] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188000.519289923] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188000, nanosec=405308882), host_name='localhost', cpu_percent=3.6, memory_percent=15.4, memory_total=7790.140625, memory_available=6592.32421875, net_sent=44.28987789154053, net_recv=42.568636894226074, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188001.177237478] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188001.435254256] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188001, nanosec=405335827), host_name='localhost', cpu_percent=4.2, memory_percent=15.4, memory_total=7790.140625, memory_available=6592.32421875, net_sent=44.30105781555176, net_recv=42.57557964324951, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188002.227172929] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188002.541836976] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188002, nanosec=405585919), host_name='localhost', cpu_percent=3.9, memory_percent=15.4, memory_total=7790.140625, memory_available=6592.328125, net_sent=44.32373332977295, net_recv=42.592936515808105, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188003.227318895] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188003.523521215] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188003, nanosec=405577818), host_name='localhost', cpu_percent=4.1, memory_percent=15.4, memory_total=7790.140625, memory_available=6592.33203125, net_sent=44.33491325378418, net_recv=42.59987926483154, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188003.981935260] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188004.016560343] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188004.044967467] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[self_define_node-7] [INFO] [1798188004.523447244] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188004, nanosec=405469583), host_name='localhost', cpu_percent=3.9, memory_percent=15.4, memory_total=7790.140625, memory_available=6587.91796875, net_sent=44.34609317779541, net_recv=42.60682201385498, robot_state='DETECTING 到达目标点，正在视觉检测')
+[face_detect_node-5] [INFO] [1798188005.014409268] [FaceDetector]: 正在识别……
+[patrol_nav2_server-6] [INFO] [1798188005.156742085] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.911s
+[patrol_nav2_server-6] [INFO] [1798188005.156874075] [patrol_nav2_server]: SUCCESS 到达(-0.80,0.00) 检测数量0 耗时0.911s
+[patrol_nav2_server-6] [INFO] [1798188005.462199142] [patrol_nav2_server]: 收到目标点：(-0.80, 0.60) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188005.462622928] [patrol_nav2_server]: 开始前往目标点：(-0.80, 0.60) 朝向=-0.28 rad
+[component_container_isolated-4] [INFO] [1798188005.463037616] [bt_navigator]: Begin navigating from current location (-0.70, -0.13) to (-0.80, 0.60)
+[component_container_isolated-4] [INFO] [1798188005.483812616] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188005.504129066] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188005, nanosec=405572538), host_name='localhost', cpu_percent=3.7, memory_percent=15.6, memory_total=7790.140625, memory_available=6575.60546875, net_sent=44.3687686920166, net_recv=42.624178886413574, robot_state='SUCCESS 到达(-0.80,0.00) 检测数量0 耗时0.911s')
+[self_define_node-7] [INFO] [1798188006.509757237] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188006, nanosec=405570255), host_name='localhost', cpu_percent=4.1, memory_percent=15.6, memory_total=7790.140625, memory_available=6575.38671875, net_sent=44.37994861602783, net_recv=42.63112163543701, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188006.534278594] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188007.435580680] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188007, nanosec=405450682), host_name='localhost', cpu_percent=3.9, memory_percent=15.6, memory_total=7790.140625, memory_available=6575.38671875, net_sent=44.39112854003906, net_recv=42.63806438446045, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188007.584147250] [controller_server]: Passing new path to controller.
+[component_container_isolated-4] [INFO] [1798188008.147870906] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 74.693 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[self_define_node-7] [INFO] [1798188008.524480333] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188008, nanosec=405536359), host_name='localhost', cpu_percent=3.4, memory_percent=15.6, memory_total=7790.140625, memory_available=6574.40625, net_sent=44.413804054260254, net_recv=42.65542125701904, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188008.584222629] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188009.483925953] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188009, nanosec=405653704), host_name='localhost', cpu_percent=3.3, memory_percent=15.6, memory_total=7790.140625, memory_available=6573.421875, net_sent=44.424983978271484, net_recv=42.66236400604248, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188009.634258779] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188010.438640256] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188010, nanosec=405515852), host_name='localhost', cpu_percent=3.0, memory_percent=15.6, memory_total=7790.140625, memory_available=6573.421875, net_sent=44.436163902282715, net_recv=42.66930675506592, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188010.634174691] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188011.515987083] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188011, nanosec=405416967), host_name='localhost', cpu_percent=3.3, memory_percent=15.6, memory_total=7790.140625, memory_available=6573.4296875, net_sent=44.458839416503906, net_recv=42.68666362762451, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188011.684159311] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188012.437636015] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188012, nanosec=405492438), host_name='localhost', cpu_percent=3.0, memory_percent=15.6, memory_total=7790.140625, memory_available=6573.6953125, net_sent=44.47001934051514, net_recv=42.69360637664795, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188012.684246722] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188013.436440123] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188013, nanosec=405472440), host_name='localhost', cpu_percent=3.7, memory_percent=15.6, memory_total=7790.140625, memory_available=6573.453125, net_sent=44.48119926452637, net_recv=42.70054912567139, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188013.734147778] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188014.438497028] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188014, nanosec=405579953), host_name='localhost', cpu_percent=3.0, memory_percent=15.6, memory_total=7790.140625, memory_available=6573.453125, net_sent=44.50387477874756, net_recv=42.71790599822998, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188014.784206098] [controller_server]: Passing new path to controller.
+[component_container_isolated-4] [INFO] [1798188015.189268882] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188015.223486970] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188015.252099130] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[face_detect_node-5] [INFO] [1798188015.382986641] [FaceDetector]: 正在识别……
+[self_define_node-7] [INFO] [1798188015.450848984] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188015, nanosec=405263080), host_name='localhost', cpu_percent=3.0, memory_percent=15.7, memory_total=7790.140625, memory_available=6569.04296875, net_sent=44.51505470275879, net_recv=42.72484874725342, robot_state='DETECTING 到达目标点，正在视觉检测')
+[patrol_nav2_server-6] [INFO] [1798188015.516038745] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.159s
+[patrol_nav2_server-6] [INFO] [1798188015.516172175] [patrol_nav2_server]: SUCCESS 到达(-0.80,0.60) 检测数量0 耗时0.159s
+[patrol_nav2_server-6] [INFO] [1798188015.586313951] [patrol_nav2_server]: 收到目标点：(-0.80, -0.60) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188015.586814387] [patrol_nav2_server]: 开始前往目标点：(-0.80, -0.60) 朝向=0.28 rad
+[component_container_isolated-4] [INFO] [1798188015.587316702] [bt_navigator]: Begin navigating from current location (-0.62, 0.55) to (-0.80, -0.60)
+[component_container_isolated-4] [INFO] [1798188015.607938266] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188016.438482013] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188016, nanosec=405503211), host_name='localhost', cpu_percent=3.7, memory_percent=15.7, memory_total=7790.140625, memory_available=6567.3125, net_sent=44.52623462677002, net_recv=42.731791496276855, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188016.658207303] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188017.456545769] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188017, nanosec=405585740), host_name='localhost', cpu_percent=3.8, memory_percent=15.7, memory_total=7790.140625, memory_available=6566.84375, net_sent=44.54891014099121, net_recv=42.74914836883545, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188017.708184161] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188018.515084335] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188018, nanosec=405500248), host_name='localhost', cpu_percent=4.1, memory_percent=15.7, memory_total=7790.140625, memory_available=6566.84375, net_sent=44.56009006500244, net_recv=42.75609111785889, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188018.708220486] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188019.512774018] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188019, nanosec=405512773), host_name='localhost', cpu_percent=3.1, memory_percent=15.7, memory_total=7790.140625, memory_available=6566.84375, net_sent=44.57126998901367, net_recv=42.763033866882324, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188019.758294182] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188020.436965668] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188020, nanosec=405810686), host_name='localhost', cpu_percent=3.6, memory_percent=15.7, memory_total=7790.140625, memory_available=6566.84375, net_sent=44.59394550323486, net_recv=42.78039073944092, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188020.758258840] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188021.453115778] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188021, nanosec=405504549), host_name='localhost', cpu_percent=3.7, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.8515625, net_sent=44.605125427246094, net_recv=42.787333488464355, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188021.808198473] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188022.443051984] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188022, nanosec=405721204), host_name='localhost', cpu_percent=3.0, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.625, net_sent=44.616305351257324, net_recv=42.79427623748779, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188022.858230950] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188023.436087932] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188023, nanosec=405786546), host_name='localhost', cpu_percent=3.5, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.62890625, net_sent=44.638980865478516, net_recv=42.81163311004639, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188023.476053306] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 89.993 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[component_container_isolated-4] [INFO] [1798188023.858222179] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188024.567516011] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188024, nanosec=405604391), host_name='localhost', cpu_percent=3.5, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.40234375, net_sent=44.650160789489746, net_recv=42.818575859069824, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188024.862264019] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188024.877993236] [controller_server]: Received a goal, begin computing control effort.
+[component_container_isolated-4] [INFO] [1798188024.882586750] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188024.917799983] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188024.927098863] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[face_detect_node-5] [INFO] [1798188025.000674249] [FaceDetector]: 正在识别……
+[patrol_nav2_server-6] [INFO] [1798188025.130745552] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.161s
+[patrol_nav2_server-6] [INFO] [1798188025.130879436] [patrol_nav2_server]: SUCCESS 到达(-0.80,-0.60) 检测数量0 耗时0.161s
+[patrol_nav2_server-6] [INFO] [1798188025.237611882] [patrol_nav2_server]: 收到目标点：(-0.30, 0.80) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188025.238135304] [patrol_nav2_server]: 开始前往目标点：(-0.30, 0.80) 朝向=-0.48 rad
+[component_container_isolated-4] [INFO] [1798188025.238607664] [bt_navigator]: Begin navigating from current location (-0.65, -0.47) to (-0.30, 0.80)
+[component_container_isolated-4] [INFO] [1798188025.259145010] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188025.467193825] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188025, nanosec=405877429), host_name='localhost', cpu_percent=3.6, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.453125, net_sent=44.66134071350098, net_recv=42.82551860809326, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188026.309379313] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188026.435562931] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188026, nanosec=405601572), host_name='localhost', cpu_percent=4.1, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.453125, net_sent=44.68401622772217, net_recv=42.842875480651855, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188027.359371912] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188027.435119002] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188027, nanosec=405510421), host_name='localhost', cpu_percent=2.6, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.453125, net_sent=44.6951961517334, net_recv=42.84981822967529, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188028.359344009] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188028.568958504] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188028, nanosec=405360597), host_name='localhost', cpu_percent=3.3, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.48046875, net_sent=44.70637607574463, net_recv=42.85676097869873, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188029.409357793] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188029.437067568] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188029, nanosec=405415546), host_name='localhost', cpu_percent=2.7, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.48046875, net_sent=44.72905158996582, net_recv=42.874117851257324, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188030.409352610] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188030.435423972] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188030, nanosec=405507673), host_name='localhost', cpu_percent=2.7, memory_percent=15.7, memory_total=7790.140625, memory_available=6565.48046875, net_sent=44.74023151397705, net_recv=42.88106060028076, robot_state='NAVIGATING 正在自主导航')
+[self_define_node-7] [INFO] [1798188031.432968212] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188031, nanosec=405394419), host_name='localhost', cpu_percent=3.0, memory_percent=15.7, memory_total=7790.140625, memory_available=6564.4921875, net_sent=44.75141143798828, net_recv=42.8880033493042, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188031.459362075] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188032.439074680] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188032, nanosec=405611777), host_name='localhost', cpu_percent=3.1, memory_percent=15.7, memory_total=7790.140625, memory_available=6564.4921875, net_sent=44.77408695220947, net_recv=42.90536022186279, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188032.459343319] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188033.439875886] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188033, nanosec=405647271), host_name='localhost', cpu_percent=3.3, memory_percent=15.7, memory_total=7790.140625, memory_available=6564.49609375, net_sent=44.7852668762207, net_recv=42.91230297088623, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188033.509348657] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188034.437734734] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188034, nanosec=405498354), host_name='localhost', cpu_percent=3.0, memory_percent=15.7, memory_total=7790.140625, memory_available=6564.49609375, net_sent=44.796446800231934, net_recv=42.91924571990967, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188034.509396509] [controller_server]: Passing new path to controller.
+[component_container_isolated-4] [INFO] [1798188034.514552256] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188034.559036036] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188034.573687507] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[face_detect_node-5] [INFO] [1798188034.788000658] [FaceDetector]: 正在识别……
+[patrol_nav2_server-6] [INFO] [1798188034.919677741] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.323s
+[patrol_nav2_server-6] [INFO] [1798188034.919797097] [patrol_nav2_server]: SUCCESS 到达(-0.30,0.80) 检测数量0 耗时0.323s
+[patrol_nav2_server-6] [INFO] [1798188034.992134458] [patrol_nav2_server]: 收到目标点：(-0.30, -0.80) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188034.992668317] [patrol_nav2_server]: 开始前往目标点：(-0.30, -0.80) 朝向=0.48 rad
+[component_container_isolated-4] [INFO] [1798188034.993102209] [bt_navigator]: Begin navigating from current location (-0.23, 0.63) to (-0.30, -0.80)
+[component_container_isolated-4] [INFO] [1798188035.013675229] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188035.486936099] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188035, nanosec=405533613), host_name='localhost', cpu_percent=3.5, memory_percent=15.7, memory_total=7790.140625, memory_available=6564.25390625, net_sent=44.819122314453125, net_recv=42.93660259246826, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188036.063963018] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188036.435023877] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188036, nanosec=405476261), host_name='localhost', cpu_percent=3.5, memory_percent=15.7, memory_total=7790.140625, memory_available=6564.2578125, net_sent=44.830302238464355, net_recv=42.9435453414917, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188037.113968190] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188037.435534065] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188037, nanosec=405445472), host_name='localhost', cpu_percent=3.6, memory_percent=15.7, memory_total=7790.140625, memory_available=6564.25, net_sent=44.841482162475586, net_recv=42.95048809051514, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188038.113981021] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188038.516964610] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188038, nanosec=405449551), host_name='localhost', cpu_percent=3.8, memory_percent=15.7, memory_total=7790.140625, memory_available=6564.01171875, net_sent=44.86415767669678, net_recv=42.96784496307373, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188038.906204352] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 105.393 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[component_container_isolated-4] [INFO] [1798188039.163959884] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188039.475213301] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188039, nanosec=405626193), host_name='localhost', cpu_percent=3.3, memory_percent=15.8, memory_total=7790.140625, memory_available=6563.01953125, net_sent=44.87533760070801, net_recv=42.97478771209717, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188039.608893523] [amcl]: Message Filter dropping message: frame 'laser_link' at time 105.393 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[component_container_isolated-4] [INFO] [1798188040.163962974] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188040.436754870] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188040, nanosec=405656416), host_name='localhost', cpu_percent=3.7, memory_percent=15.8, memory_total=7790.140625, memory_available=6562.03515625, net_sent=44.88651752471924, net_recv=42.981730461120605, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188041.213944719] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188041.437375039] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188041, nanosec=405415320), host_name='localhost', cpu_percent=3.4, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.83203125, net_sent=44.90919303894043, net_recv=42.9990873336792, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188042.213919916] [controller_server]: Passing new path to controller.
+[component_container_isolated-4] [INFO] [1798188042.313364653] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 108.793 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[self_define_node-7] [INFO] [1798188042.516657153] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188042, nanosec=405463485), host_name='localhost', cpu_percent=3.0, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.5859375, net_sent=44.92037296295166, net_recv=43.00603008270264, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188043.263929652] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188043.435249390] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188043, nanosec=405356285), host_name='localhost', cpu_percent=2.7, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.59375, net_sent=44.93155288696289, net_recv=43.012972831726074, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188044.218010189] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188044.253545322] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188044.278088630] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[face_detect_node-5] [INFO] [1798188044.364490927] [FaceDetector]: 正在识别……
+[self_define_node-7] [INFO] [1798188044.446130702] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188044, nanosec=405338844), host_name='localhost', cpu_percent=3.2, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.59375, net_sent=44.95422840118408, net_recv=43.03032970428467, robot_state='DETECTING 到达目标点，正在视觉检测')
+[patrol_nav2_server-6] [INFO] [1798188044.493558444] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.162s
+[patrol_nav2_server-6] [INFO] [1798188044.493670993] [patrol_nav2_server]: SUCCESS 到达(-0.30,-0.80) 检测数量0 耗时0.162s
+[patrol_nav2_server-6] [INFO] [1798188044.567342356] [patrol_nav2_server]: 收到目标点：(0.20, 0.60) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188044.567782773] [patrol_nav2_server]: 开始前往目标点：(0.20, 0.60) 朝向=-0.52 rad
+[component_container_isolated-4] [INFO] [1798188044.568344347] [bt_navigator]: Begin navigating from current location (-0.24, -0.62) to (0.20, 0.60)
+[component_container_isolated-4] [INFO] [1798188044.588873157] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188045.437631615] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188045, nanosec=405245285), host_name='localhost', cpu_percent=3.6, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.359375, net_sent=44.96540832519531, net_recv=43.037272453308105, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188045.639100473] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188046.437306502] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188046, nanosec=405427909), host_name='localhost', cpu_percent=2.8, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.359375, net_sent=44.97658824920654, net_recv=43.04421520233154, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188046.689115877] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188047.436952922] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188047, nanosec=405641776), host_name='localhost', cpu_percent=3.6, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.140625, net_sent=44.999263763427734, net_recv=43.06157207489014, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188047.689239475] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188048.453189868] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188048, nanosec=405966672), host_name='localhost', cpu_percent=4.1, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.125, net_sent=45.010443687438965, net_recv=43.068514823913574, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188048.739125495] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188049.434599882] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188049, nanosec=405506952), host_name='localhost', cpu_percent=3.7, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.37109375, net_sent=45.021623611450195, net_recv=43.07545757293701, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188049.739118267] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188050.440302005] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188050, nanosec=405594247), host_name='localhost', cpu_percent=3.6, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.37109375, net_sent=45.04429912567139, net_recv=43.092814445495605, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188050.789121190] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188051.590461396] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188051, nanosec=405667331), host_name='localhost', cpu_percent=4.6, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.36328125, net_sent=45.05547904968262, net_recv=43.09975719451904, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188051.839133146] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188052.436267362] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188052, nanosec=405460346), host_name='localhost', cpu_percent=3.9, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.1171875, net_sent=45.06665897369385, net_recv=43.10669994354248, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188052.839179313] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188053.439042791] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188053, nanosec=405451050), host_name='localhost', cpu_percent=4.3, memory_percent=15.8, memory_total=7790.140625, memory_available=6560.87890625, net_sent=45.08933448791504, net_recv=43.124056816101074, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188053.694405565] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188053.728889647] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188053.754695630] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[face_detect_node-5] [INFO] [1798188053.880998599] [FaceDetector]: 正在识别……
+[patrol_nav2_server-6] [INFO] [1798188054.012456846] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.164s
+[patrol_nav2_server-6] [INFO] [1798188054.012607477] [patrol_nav2_server]: SUCCESS 到达(0.20,0.60) 检测数量0 耗时0.164s
+[patrol_nav2_server-6] [INFO] [1798188054.086672162] [patrol_nav2_server]: 收到目标点：(0.20, -0.60) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188054.087076603] [patrol_nav2_server]: 开始前往目标点：(0.20, -0.60) 朝向=0.52 rad
+[component_container_isolated-4] [INFO] [1798188054.087565785] [bt_navigator]: Begin navigating from current location (0.25, 0.42) to (0.20, -0.60)
+[component_container_isolated-4] [INFO] [1798188054.108214742] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188054.439916495] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188054, nanosec=405452798), host_name='localhost', cpu_percent=4.3, memory_percent=15.8, memory_total=7790.140625, memory_available=6560.87109375, net_sent=45.10051441192627, net_recv=43.13099956512451, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188055.158486905] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188055.486933224] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188055, nanosec=405418210), host_name='localhost', cpu_percent=4.5, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.7890625, net_sent=45.1116943359375, net_recv=43.13794231414795, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188056.158449785] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188056.437719249] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188056, nanosec=405587004), host_name='localhost', cpu_percent=4.3, memory_percent=15.8, memory_total=7790.140625, memory_available=6562.03125, net_sent=45.13436985015869, net_recv=43.15529918670654, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188057.208475149] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188057.439379455] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188057, nanosec=405539987), host_name='localhost', cpu_percent=2.9, memory_percent=15.8, memory_total=7790.140625, memory_available=6562.0390625, net_sent=45.14554977416992, net_recv=43.16224193572998, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188058.258476121] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188058.439779769] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188058, nanosec=405694525), host_name='localhost', cpu_percent=4.0, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.79296875, net_sent=45.15672969818115, net_recv=43.16918468475342, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188059.258523176] [controller_server]: Passing new path to controller.
+[component_container_isolated-4] [INFO] [1798188059.347644262] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 125.793 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[self_define_node-7] [INFO] [1798188059.448738865] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188059, nanosec=405604890), host_name='localhost', cpu_percent=3.9, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.80078125, net_sent=45.179405212402344, net_recv=43.18654155731201, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188060.308459427] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188060.475843689] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188060, nanosec=405580259), host_name='localhost', cpu_percent=4.7, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.5546875, net_sent=45.190585136413574, net_recv=43.19348430633545, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188061.308480449] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188061.472645959] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188061, nanosec=405638762), host_name='localhost', cpu_percent=3.5, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.30859375, net_sent=45.201765060424805, net_recv=43.20042705535889, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188062.358425347] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188062.465047412] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188062, nanosec=405679069), host_name='localhost', cpu_percent=4.0, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.30859375, net_sent=45.224440574645996, net_recv=43.21778392791748, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188063.062160169] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188063.098047561] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188063.124477914] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[face_detect_node-5] [INFO] [1798188063.185259183] [FaceDetector]: 正在识别……
+[patrol_nav2_server-6] [INFO] [1798188063.314271009] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.157s
+[patrol_nav2_server-6] [INFO] [1798188063.314401572] [patrol_nav2_server]: SUCCESS 到达(0.20,-0.60) 检测数量0 耗时0.157s
+[patrol_nav2_server-6] [INFO] [1798188063.390284728] [patrol_nav2_server]: 收到目标点：(-0.40, 0.00) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188063.390706556] [patrol_nav2_server]: 开始前往目标点：(-0.40, 0.00) 朝向=0.00 rad
+[component_container_isolated-4] [INFO] [1798188063.391177645] [bt_navigator]: Begin navigating from current location (0.31, -0.47) to (-0.40, 0.00)
+[component_container_isolated-4] [INFO] [1798188063.411620603] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188063.431724285] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188063, nanosec=405160712), host_name='localhost', cpu_percent=4.0, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.3125, net_sent=45.23562049865723, net_recv=43.22472667694092, robot_state='NAVIGATING 正在自主导航')
+[self_define_node-7] [INFO] [1798188064.441548376] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188064, nanosec=405541504), host_name='localhost', cpu_percent=3.2, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.3359375, net_sent=45.24680042266846, net_recv=43.231669425964355, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188064.461843889] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188065.457274053] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188065, nanosec=405529196), host_name='localhost', cpu_percent=3.2, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.3359375, net_sent=45.26947593688965, net_recv=43.24902629852295, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188065.461860573] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188066.437681086] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188066, nanosec=405529060), host_name='localhost', cpu_percent=3.4, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.1171875, net_sent=45.28065586090088, net_recv=43.25596904754639, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188066.511875403] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188067.437374294] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188067, nanosec=405499575), host_name='localhost', cpu_percent=3.1, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.36328125, net_sent=45.29183578491211, net_recv=43.262911796569824, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188067.561855857] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188068.451909022] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188068, nanosec=405464123), host_name='localhost', cpu_percent=2.9, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.13671875, net_sent=45.3145112991333, net_recv=43.28026866912842, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188068.561859569] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188069.465417061] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188069, nanosec=405466715), host_name='localhost', cpu_percent=3.6, memory_percent=15.8, memory_total=7790.140625, memory_available=6560.890625, net_sent=45.32569122314453, net_recv=43.287211418151855, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188069.611880167] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188070.559500895] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188070, nanosec=405723648), host_name='localhost', cpu_percent=2.8, memory_percent=15.8, memory_total=7790.140625, memory_available=6560.89453125, net_sent=45.33687114715576, net_recv=43.29415416717529, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188070.611948815] [controller_server]: Passing new path to controller.
+[component_container_isolated-4] [INFO] [1798188071.268405215] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 137.693 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[self_define_node-7] [INFO] [1798188071.464300690] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188071, nanosec=405516219), host_name='localhost', cpu_percent=3.4, memory_percent=15.8, memory_total=7790.140625, memory_available=6560.89453125, net_sent=45.35954666137695, net_recv=43.31151103973389, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188071.661897716] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188072.440401366] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188072, nanosec=405639404), host_name='localhost', cpu_percent=3.2, memory_percent=15.8, memory_total=7790.140625, memory_available=6560.89453125, net_sent=45.370726585388184, net_recv=43.318453788757324, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188072.661870849] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188073.459027754] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188073, nanosec=405453557), host_name='localhost', cpu_percent=3.6, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.20703125, net_sent=45.381906509399414, net_recv=43.32539653778076, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188073.711884926] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188074.486049862] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188074, nanosec=405498278), host_name='localhost', cpu_percent=2.6, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.2109375, net_sent=45.404582023620605, net_recv=43.342753410339355, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188074.761860718] [controller_server]: Passing new path to controller.
+[component_container_isolated-4] [INFO] [1798188075.365066789] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188075.401636735] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188075.437467573] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[self_define_node-7] [INFO] [1798188075.443371463] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188075, nanosec=405432629), host_name='localhost', cpu_percent=3.9, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.203125, net_sent=45.415761947631836, net_recv=43.34969615936279, robot_state='NAVIGATING 正在自主导航')
+[face_detect_node-5] [INFO] [1798188075.534598770] [FaceDetector]: 正在识别……
+[patrol_nav2_server-6] [INFO] [1798188075.665117689] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.174s
+[patrol_nav2_server-6] [INFO] [1798188075.665258656] [patrol_nav2_server]: SUCCESS 到达(-0.40,0.00) 检测数量0 耗时0.174s
+[patrol_nav2_server-6] [INFO] [1798188075.772555922] [patrol_nav2_server]: 收到目标点：(0.40, 0.30) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188075.773009779] [patrol_nav2_server]: 开始前往目标点：(0.40, 0.30) 朝向=-0.34 rad
+[component_container_isolated-4] [INFO] [1798188075.773553689] [bt_navigator]: Begin navigating from current location (-0.23, 0.01) to (0.40, 0.30)
+[component_container_isolated-4] [INFO] [1798188075.794077122] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188076.562499359] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188076, nanosec=405497347), host_name='localhost', cpu_percent=3.5, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.99609375, net_sent=45.426941871643066, net_recv=43.35663890838623, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188076.844361619] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188077.459682254] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188077, nanosec=405444441), host_name='localhost', cpu_percent=3.8, memory_percent=15.8, memory_total=7790.140625, memory_available=6562.2109375, net_sent=45.44961738586426, net_recv=43.373995780944824, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188077.894320310] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188078.448370996] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188078, nanosec=405603817), host_name='localhost', cpu_percent=4.3, memory_percent=15.8, memory_total=7790.140625, memory_available=6562.20703125, net_sent=45.46079730987549, net_recv=43.38093852996826, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188078.894308450] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188079.433633045] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188079, nanosec=405476011), host_name='localhost', cpu_percent=3.9, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.734375, net_sent=45.47197723388672, net_recv=43.3878812789917, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188079.944440909] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188080.441298236] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188080, nanosec=405591553), host_name='localhost', cpu_percent=3.3, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.71875, net_sent=45.49465274810791, net_recv=43.40523815155029, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188080.944328909] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188081.452150493] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188081, nanosec=405391993), host_name='localhost', cpu_percent=3.6, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.9609375, net_sent=45.50583267211914, net_recv=43.41218090057373, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188081.599423411] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188081.634024254] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188081.645692064] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[face_detect_node-5] [INFO] [1798188081.732131778] [FaceDetector]: 正在识别……
+[patrol_nav2_server-6] [INFO] [1798188081.862236474] [patrol_nav2_server]: 视觉检测完成：数量=0 耗时=0.163s
+[patrol_nav2_server-6] [INFO] [1798188081.862391940] [patrol_nav2_server]: SUCCESS 到达(0.40,0.30) 检测数量0 耗时0.163s
+[patrol_nav2_server-6] [INFO] [1798188081.935350908] [patrol_nav2_server]: 收到目标点：(0.40, -0.30) 容差=0.20 超时=30.0
+[patrol_nav2_server-6] [INFO] [1798188081.935800003] [patrol_nav2_server]: 开始前往目标点：(0.40, -0.30) 朝向=0.34 rad
+[component_container_isolated-4] [INFO] [1798188081.936278698] [bt_navigator]: Begin navigating from current location (0.33, 0.14) to (0.40, -0.30)
+[component_container_isolated-4] [INFO] [1798188081.956777389] [controller_server]: Received a goal, begin computing control effort.
+[self_define_node-7] [INFO] [1798188082.432404166] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188082, nanosec=405695074), host_name='localhost', cpu_percent=4.0, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.71484375, net_sent=45.51701259613037, net_recv=43.41912364959717, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188083.007043794] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188083.470681043] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188083, nanosec=405595842), host_name='localhost', cpu_percent=4.4, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.48828125, net_sent=45.53968811035156, net_recv=43.43648052215576, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188084.006989161] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188084.441003414] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188084, nanosec=405519464), host_name='localhost', cpu_percent=4.1, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.48828125, net_sent=45.55086803436279, net_recv=43.4434232711792, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188085.057034959] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188085.438299353] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188085, nanosec=405738010), host_name='localhost', cpu_percent=3.7, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.25390625, net_sent=45.56204795837402, net_recv=43.45036602020264, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188086.107027663] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188086.447931612] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188086, nanosec=405606955), host_name='localhost', cpu_percent=4.2, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.0, net_sent=45.584723472595215, net_recv=43.46772289276123, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188087.107051861] [controller_server]: Passing new path to controller.
+[self_define_node-7] [INFO] [1798188087.434173037] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188087, nanosec=405505773), host_name='localhost', cpu_percent=3.9, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.0, net_sent=45.595903396606445, net_recv=43.47466564178467, robot_state='NAVIGATING 正在自主导航')
+[component_container_isolated-4] [INFO] [1798188088.157032835] [controller_server]: Passing new path to controller.
+[component_container_isolated-4] [INFO] [1798188088.361217215] [controller_server]: Reached the goal!
+[component_container_isolated-4] [INFO] [1798188088.396763417] [bt_navigator]: Goal succeeded
+[patrol_nav2_server-6] [INFO] [1798188088.412961133] [patrol_nav2_server]: 到达目标点，开始视觉检测
+[self_define_node-7] [INFO] [1798188088.439099412] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188088, nanosec=405472733), host_name='localhost', cpu_percent=4.0, memory_percent=15.8, memory_total=7790.140625, memory_available=6561.2578125, net_sent=45.607083320617676, net_recv=43.481608390808105, robot_state='NAVIGATING 正在自主导航')
+[face_detect_node-5] [INFO] [1798188088.542398859] [FaceDetector]: 正在识别……
+[patrol_nav2_server-6] [INFO] [1798188088.676503833] [patrol_nav2_server]: 视觉检测完成：数量=1 耗时=0.179s
+[patrol_nav2_server-6] [INFO] [1798188088.676645648] [patrol_nav2_server]: SUCCESS 到达(0.40,-0.30) 检测数量1 耗时0.179s
+[self_define_node-7] [INFO] [1798188089.483345207] [self_define_node]: 正在发布：status_interfaces.msg.SystemStatus(stamp=builtin_interfaces.msg.Time(sec=1798188089, nanosec=405227522), host_name='localhost', cpu_percent=4.2, memory_percent=15.2, memory_total=7790.140625, memory_available=6606.234375, net_sent=45.65201950073242, net_recv=43.52107524871826, robot_state='SUCCESS 到达(0.40,-0.30) 检测数量1 耗时0.179s')
+[patrol_nav2_server-6] [INFO] [1798188089.932429957] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_isolated-4] [INFO] [1798188089.932553645] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_isolated-4] [INFO] [1798188089.932674755] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[robot_state_publisher-1] [INFO] [1798188089.932579539] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[component_container_isolated-4] [INFO] [1798188089.932865576] [waypoint_follower]: Deactivating
+[component_container_isolated-4] [INFO] [1798188089.932919362] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[face_detect_node-5] 人脸识别启动！
+[component_container_isolated-4] [INFO] [1798188089.943824226] [waypoint_follower]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188089.962088551] [lifecycle_manager_navigation]: [34m[1mHave not received a heartbeat from waypoint_follower.[0m[0m
+[component_container_isolated-4] [ERROR] [1798188089.962168350] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER waypoint_follower IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[component_container_isolated-4] [INFO] [1798188089.962211945] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[component_container_isolated-4] [INFO] [1798188089.962219792] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[component_container_isolated-4] [INFO] [1798188089.962228140] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[component_container_isolated-4] [INFO] [1798188089.962516159] [velocity_smoother]: Deactivating
+[component_container_isolated-4] [INFO] [1798188089.962565808] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188089.970413476] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188089.970458660] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[component_container_isolated-4] [INFO] [1798188089.970497335] [behavior_server]: Deactivating
+[component_container_isolated-4] [INFO] [1798188089.970526661] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188089.980917404] [behavior_server]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188089.987019404] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188089.987080333] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[component_container_isolated-4] [INFO] [1798188089.987105744] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[component_container_isolated-4] [INFO] [1798188090.016234826] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[component_container_isolated-4] [INFO] [1798188090.016320856] [planner_server]: Deactivating
+[component_container_isolated-4] [INFO] [1798188090.016352226] [global_costmap.global_costmap]: Deactivating
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 1307]
+[INFO] [patrol_nav2_server-6]: process has finished cleanly [pid 1317]
+[component_container_isolated-4] [INFO] [1798188090.075887947] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[component_container_isolated-4] [WARN] [1798188090.076499605] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-4] [WARN] [1798188090.076535330] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-4] [ERROR] [1798188090.076551140] [waypoint_follower]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-4] [ERROR] [1798188090.077085093] [lifecycle_manager_navigation]: Failed to change state for node: waypoint_follower
+[component_container_isolated-4] [INFO] [1798188090.077146765] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[component_container_isolated-4] [INFO] [1798188090.077431201] [bt_navigator]: Deactivating
+[component_container_isolated-4] [INFO] [1798188090.077501640] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.192382576] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[component_container_isolated-4] [WARN] [1798188090.192899681] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-4] [WARN] [1798188090.192931478] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[component_container_isolated-4] [ERROR] [1798188090.192939990] [behavior_server]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-4] [ERROR] [1798188090.193489426] [lifecycle_manager_navigation]: Failed to change state for node: behavior_server
+[component_container_isolated-4] [INFO] [1798188090.193511427] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[component_container_isolated-4] [WARN] [1798188090.193691320] [rcl_lifecycle]: No transition matching 4 found for current state deactivating
+[component_container_isolated-4] [WARN] [1798188090.193705818] [rcl_lifecycle]: No transition matching 4 found for current state deactivating
+[component_container_isolated-4] [ERROR] [1798188090.193710256] [planner_server]: Unable to start transition 4 from current state deactivating: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-4] [ERROR] [1798188090.194086671] [lifecycle_manager_navigation]: Failed to change state for node: planner_server
+[component_container_isolated-4] [INFO] [1798188090.194108804] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[component_container_isolated-4] [INFO] [1798188090.194263243] [smoother_server]: Deactivating
+[component_container_isolated-4] [INFO] [1798188090.194376575] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[self_define_node-7] Traceback (most recent call last):
+[self_define_node-7]   File "/mnt/e/practice_ros2/robot_ws/install/status_publisher/lib/status_publisher/self_define_node", line 33, in <module>
+[self_define_node-7]     sys.exit(load_entry_point('status-publisher', 'console_scripts', 'self_define_node')())
+[self_define_node-7]   File "/mnt/e/practice_ros2/robot_ws/build/status_publisher/status_publisher/sys_status_pub.py", line 51, in main
+[component_container_isolated-4] [INFO] [1798188090.308374881] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[component_container_isolated-4] [INFO] [1798188090.309021898] [controller_server]: Deactivating
+[component_container_isolated-4] [INFO] [1798188090.309132845] [local_costmap.local_costmap]: Deactivating
+[self_define_node-7]     rclpy.spin(node)
+[self_define_node-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[self_define_node-7]     executor.spin_once()
+[self_define_node-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[self_define_node-7]     self._spin_once_impl(timeout_sec)
+[self_define_node-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[self_define_node-7]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[self_define_node-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[self_define_node-7]     return next(self._cb_iter)
+[self_define_node-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[self_define_node-7]     raise ExternalShutdownException()
+[self_define_node-7] rclpy.executors.ExternalShutdownException
+[face_detect_node-5] Traceback (most recent call last):
+[face_detect_node-5]   File "/mnt/e/practice_ros2/robot_ws/install/demo_python_service/lib/demo_python_service/face_detect_node", line 33, in <module>
+[face_detect_node-5]     sys.exit(load_entry_point('demo-python-service==0.0.0', 'console_scripts', 'face_detect_node')())
+[face_detect_node-5]   File "/mnt/e/practice_ros2/robot_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service/face_detect_node.py", line 59, in main
+[face_detect_node-5]     rclpy.spin(node)
+[face_detect_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[face_detect_node-5]     executor.spin_once()
+[face_detect_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[face_detect_node-5]     self._spin_once_impl(timeout_sec)
+[face_detect_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[face_detect_node-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[face_detect_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[face_detect_node-5]     return next(self._cb_iter)
+[face_detect_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[face_detect_node-5]     raise ExternalShutdownException()
+[face_detect_node-5] rclpy.executors.ExternalShutdownException
+[ERROR] [self_define_node-7]: process has died [pid 1320, exit code 1, cmd '/mnt/e/practice_ros2/robot_ws/install/status_publisher/lib/status_publisher/self_define_node --ros-args'].
+[component_container_isolated-4] [INFO] [1798188090.490806442] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.553016815] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[component_container_isolated-4] [INFO] [1798188090.553080006] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.563488825] [planner_server]: Cleaning up
+[ERROR] [face_detect_node-5]: process has died [pid 1315, exit code 1, cmd '/mnt/e/practice_ros2/robot_ws/install/demo_python_service/lib/demo_python_service/face_detect_node --ros-args'].
+[component_container_isolated-4] [INFO] [1798188090.576822112] [global_costmap.global_costmap]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.581827485] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[component_container_isolated-4] [INFO] [1798188090.582011269] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[component_container_isolated-4] [INFO] [1798188090.596052964] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.596106042] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[component_container_isolated-4] [INFO] [1798188090.596126800] [bt_navigator]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.605026241] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[component_container_isolated-4] [INFO] [1798188090.605277350] [velocity_smoother]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.608569401] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[component_container_isolated-4] [WARN] [1798188090.608742515] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-4] [WARN] [1798188090.608755381] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-4] [ERROR] [1798188090.608759656] [waypoint_follower]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-4] [INFO] [1798188090.608961917] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[component_container_isolated-4] [WARN] [1798188090.623392104] [rcl_lifecycle]: No transition matching 2 found for current state cleaningup
+[component_container_isolated-4] [WARN] [1798188090.623425337] [rcl_lifecycle]: No transition matching 2 found for current state cleaningup
+[component_container_isolated-4] [ERROR] [1798188090.623430525] [bt_navigator]: Unable to start transition 2 from current state cleaningup: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-4] [ERROR] [1798188090.623748640] [lifecycle_manager_navigation]: Failed to change state for node: bt_navigator
+[component_container_isolated-4] [INFO] [1798188090.623778745] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[component_container_isolated-4] [WARN] [1798188090.623899118] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-4] [WARN] [1798188090.623914074] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-4] [ERROR] [1798188090.623918327] [behavior_server]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-4] [INFO] [1798188090.624116772] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[component_container_isolated-4] [WARN] [1798188090.629872814] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-4] [WARN] [1798188090.629889023] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[component_container_isolated-4] [ERROR] [1798188090.629893813] [planner_server]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[component_container_isolated-4] [INFO] [1798188090.630177940] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[component_container_isolated-4] [INFO] [1798188090.630310473] [smoother_server]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.655475915] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[component_container_isolated-4] [INFO] [1798188090.655697170] [controller_server]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.666851858] [local_costmap.local_costmap]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.716038481] [lifecycle_manager_navigation]: [34m[1mManaged nodes have been reset[0m[0m
+[component_container_isolated-4] [INFO] [1798188090.737202838] [bt_navigator]: Completed Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.737258384] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.737267174] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[component_container_isolated-4] [INFO] [1798188090.737298523] [amcl]: Deactivating
+[component_container_isolated-4] [INFO] [1798188090.737316927] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.747468353] [amcl]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.754503527] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.754549576] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[component_container_isolated-4] [INFO] [1798188090.754568775] [map_server]: Deactivating
+[component_container_isolated-4] [INFO] [1798188090.754621391] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.764702318] [map_server]: Cleaning up
+[component_container_isolated-4] [INFO] [1798188090.764762374] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.764771222] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[component_container_isolated-4] [INFO] [1798188090.764779071] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.764784035] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[component_container_isolated-4] [INFO] [1798188090.764789531] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[component_container_isolated-4] [INFO] [1798188090.764796091] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[component_container_isolated-4] [INFO] [1798188090.791581112] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[component_container_isolated-4] [INFO] [1798188090.791632846] [controller_server]: Destroying bond (controller_server) to lifecycle manager.

@@ -1,6 +1,6 @@
 # ROS 2 移动机器人巡逻与视觉检测
 
-基于 **ROS 2 Humble + Gazebo Classic 11** 的差速移动机器人项目：自定义 `Patrol` Action 实现目标点闭环移动、超时与取消处理；到达目标后抓取相机图像并调用人脸检测服务；运行状态通过 Qt 界面实时显示。分支 `nav2-patrol` 在保留旧版不动的前提下新增 **slam_toolbox 建图 + AMCL 定位 + Nav2 全局/局部规划 + 自定义 Action 任务编排**地图导航巡逻链路。
+基于 **ROS 2 Humble + Gazebo Classic 11** 的差速移动机器人项目：自定义 `Patrol` Action 实现目标点闭环移动、超时与取消处理；到达目标后抓取相机图像并调用人脸检测服务；运行状态通过 Qt 界面实时显示。默认 `master` 已包含 **slam_toolbox 建图 + AMCL 定位 + Nav2 全局/局部规划 + 自定义 Action 任务编排**地图导航巡逻链路（`nav2-patrol` 分支已同步到最新，保留原分支名）。
 
 `ROS 2 Humble` · `Gazebo 11` · `C++ / Python` · `WSL2 Ubuntu 22.04`
 
@@ -13,7 +13,7 @@
 - **可观测**：`status_publisher` 发布 CPU、内存、网络与机器人状态到 `/sys_status`，Qt/C++ 界面实时显示。
 - **可复现**：`scripts/run_batch.sh` 一条命令完成无界面启动、10 组批量任务、日志与 CSV 保存；干净工作区重新构建验证通过。
 - **实测证据齐全**：批量 10/10 成功，三类失败场景均有终端记录，节点/话题列表与干净构建日志可查（演示视频与 Qt/节点截图待补录）。
-- **Nav2 地图导航升级（`nav2-patrol` 分支）**：新世界 + 可开关雷达/碰撞传感器；`patrol_nav2_server` 把 `/patrol` 变成任务调度层（内部 `NavigateToPose` → 到点调 `FaceDetector`，不直接发 `/cmd_vel`）；Nav2 批量 10/10；场景 A 障碍进入代价地图后出现指纹不同的新路径（最小距离 0.488 m）；场景 B 首次完全阻塞 0/3 完成（TIMEOUT，符合预期）、恢复行为触发 3/3、移障后重新发目标 3/3；旧版回归仍 10/10。
+- **Nav2 地图导航升级（`master` 默认交付，`nav2-patrol` 已同步）**：新世界 + 可开关雷达/碰撞传感器；`patrol_nav2_server` 把 `/patrol` 变成任务调度层（内部 `NavigateToPose` → 到点调 `FaceDetector`，不直接发 `/cmd_vel`）；Nav2 批量 10/10；场景 A 障碍进入代价地图后出现指纹不同的新路径（最小距离 0.463 m）；场景 B 首次完全阻塞 0/3 完成（TIMEOUT，符合预期）、恢复行为触发 3/3、移障后重新发目标 3/3；旧版回归仍 10/10。
 
 ## 系统架构
 
@@ -23,20 +23,20 @@
 
 | 验收项 | 结果 | 证据 |
 |---|---|---|
-| 干净工作区构建 | 2026-12-24 重跑：8/8 包构建通过（含 `fishbot_navigation`，约 1 分 22 秒），安装内容含 `launch urdf world models config` | [clean_build.log](robot_ws/results/evidence/clean_build.log) |
+| 干净工作区构建 | 2026-12-25 重跑：8/8 包构建通过（含 `fishbot_navigation`，约 1 分 22 秒），安装内容含 `launch urdf world models config` | [clean_build.log](robot_ws/results/evidence/clean_build.log) |
 | 干净构建单点冒烟 | `SUCCESS`，误差 0.190 m，耗时 2.73 s，检测 1 张人脸 | [clean_clone_smoke.txt](robot_ws/results/evidence/clean_clone_smoke.txt) |
 | 批量 10 组目标 | 10/10 成功；平均误差 0.1930 m，最大 0.1990 m；平均耗时 5.32 s | [batch_results.csv](robot_ws/results/batch_results.csv) · [运行日志](robot_ws/results/runs/20261221_205903/batch_client.log) |
 | 异常分支 | `INVALID_TARGET`、`TIMEOUT`（2.00 s）、`CANCELED`（result=3）均符合预期 | [failure_cases.txt](robot_ws/results/evidence/failure_cases.txt) |
 | 状态与节点 | `/patrol`、`/FaceDetector`、`/odom`、`/camera/image_raw`、`/sys_status` 等正常；状态发布日志正常，Qt 界面截图待补录 | [runtime_nodes.txt](robot_ws/results/evidence/runtime_nodes.txt) · [failure_server.log](robot_ws/results/evidence/failure_server.log) |
 
-## Nav2 自主导航实测（2026-12-23，分支 `nav2-patrol`）
+## Nav2 自主导航实测（2026-12-23，2026-12-25 用当前代码重跑）
 
 | 验收项 | 结果 | 证据 |
 |---|---|---|
 | SLAM 建图 | slam_toolbox 保存地图 101×81 @0.05 m，外墙/隔断/门洞/face_board 完整 | [nav2_room.yaml](robot_ws/src/fishbot_navigation/maps/nav2_room.yaml) · [建图日志](robot_ws/results/nav2/day1_mapping.log) |
 | Nav2 最小链路 | AMCL/planner/controller/bt_navigator active，`map→base_footprint` TF 连续，单目标 SUCCEEDED | [day1_nav2.log](robot_ws/results/nav2/day1_nav2.log) |
-| 批量完成率 | 10/10 成功；平均纯导航耗时 9.97 s（5.86–14.15 s）；平均最终误差 0.181 m（最大 0.204 m）；碰撞 0（接触传感器已实测可触发） | [batch_results.csv](robot_ws/results/nav2/runs/first/batch_results.csv) |
-| 障碍重规划 / 恢复 | 场景 A：代价地图标记障碍后出现指纹不同的新路径（最小距离 0.488 m，延迟 0.073 s），SUCCESS；场景 B：首次完全阻塞 0/3 完成（TIMEOUT，符合预期）、恢复行为触发 3/3、移障后重发目标成功 3/3 | [results/nav2/README.md](robot_ws/results/nav2/README.md) · [障碍实验说明](robot_ws/results/nav2/obstacle_tests/README.md) |
+| 批量完成率 | 10/10 成功；平均任务耗时（扣除视觉推理）9.12 s（5.93–12.10 s）；平均最终误差 0.180 m（最大 0.194 m）；碰撞 0（接触传感器已实测可触发） | [batch_results.csv](robot_ws/results/nav2/runs/20261225_163755/batch_results.csv) |
+| 障碍重规划 / 恢复 | 场景 A：代价地图标记障碍后出现指纹不同的新路径（11 条，最小距离 0.463 m，延迟 0.262 s），SUCCESS；场景 B：首次完全阻塞 0/3 完成（TIMEOUT，符合预期）、恢复行为触发 3/3、移障后重发目标成功 3/3 | [results/nav2/README.md](robot_ws/results/nav2/README.md) · [障碍实验说明](robot_ws/results/nav2/obstacle_tests/README.md) |
 | 旧版回归 | 旧 launch/旧 `run_batch.sh` 仍 10/10，旧场景不加载导航传感器 | [old_regression_batch_results.csv](robot_ws/results/nav2/old_regression_batch_results.csv) |
 
 详细架构、节点接口与复现命令见 [robot_ws/README.md](robot_ws/README.md) 的 Nav2 章节和 [fishbot_navigation/README.md](robot_ws/src/fishbot_navigation/README.md)。

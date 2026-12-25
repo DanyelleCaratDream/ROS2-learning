@@ -55,7 +55,7 @@ colcon build --symlink-install
 source install/setup.bash
 ```
 
-工作区包含 8 个包：`fishbot_description`、`chapt4_interfaces`、`demo_cpp_service`、`demo_python_service`、`status_interfaces`、`status_publisher`、`status_display`、`fishbot_navigation`（Nav2 升级，分支 `nav2-patrol` 新增）。
+工作区包含 8 个包：`fishbot_description`、`chapt4_interfaces`、`demo_cpp_service`、`demo_python_service`、`status_interfaces`、`status_publisher`、`status_display`、`fishbot_navigation`（Nav2 升级，已并入 `master`，`nav2-patrol` 已同步）。
 
 ### 3. 启动仿真与节点
 
@@ -94,7 +94,7 @@ bash scripts/run_batch.sh
 
 脚本只有在 10/10 成功时返回 0；若已有 `/patrol` 在运行会直接报错退出。
 
-## Nav2 自主导航与地图巡逻（2026-12-23 新增，分支 `nav2-patrol`）
+## Nav2 自主导航与地图巡逻（2026-12-23 新增，已并入 `master`，`nav2-patrol` 已同步）
 
 在保留原 odom 直控版本不动的前提下，新增基于 **slam_toolbox + AMCL + Nav2 + 自定义 Patrol Action 调度**的地图导航链路。旧 `robot_demo.launch.py`、旧 `patrol_action_server`、旧 `run_batch.sh` 继续可用且回归 10/10。
 
@@ -133,19 +133,19 @@ bash scripts/run_batch.sh
 
 建图/参数/节点接口详见 [fishbot_navigation/README.md](src/fishbot_navigation/README.md)；证据索引见 [results/nav2/README.md](results/nav2/README.md)。
 
-### Nav2 实测结果（2026-12-23，2026-12-24 用加固后代码重跑）
+### Nav2 实测结果（2026-12-23，2026-12-25 用当前代码重跑）
 
 | 验收项 | 实测结果 | 证据 |
 |---|---|---|
 | 建图 | slam_toolbox 生成并保存地图：101×81 @0.05 m，origin `[-1.51, -2, 0]`，外墙/隔断/门洞/face_board 完整 | [nav2_room.yaml](src/fishbot_navigation/maps/nav2_room.yaml)、[day1_mapping.log](results/nav2/day1_mapping.log) |
 | 最小导航链路 | `amcl/planner_server/controller_server/bt_navigator` 全 active；`map→base_footprint` TF 连续；单目标 `NavigateToPose` SUCCEEDED（4.1 s） | [day1_nav2.log](results/nav2/day1_nav2.log) |
-| 批量完成率 | 10/10 SUCCESS；平均纯导航耗时 9.97 s（5.86–14.15 s），平均最终误差 0.181 m（最大 0.204 m）；碰撞次数 0（接触传感器已实测可触发） | [batch_results.csv](results/nav2/runs/first/batch_results.csv)、[summary.txt](results/nav2/runs/first/summary.txt) |
+| 批量完成率 | 10/10 SUCCESS；平均任务耗时（扣除视觉推理）9.12 s（5.93–12.10 s），平均最终误差 0.180 m（最大 0.194 m）；碰撞次数 0（接触传感器已实测可触发） | [batch_results.csv](results/nav2/runs/20261225_163755/batch_results.csv)、[summary.txt](results/nav2/runs/20261225_163755/summary.txt) |
 | 异常分支 | 非法目标 `INVALID_TARGET`(0)；取消 `CANCELED`(3) 且内部 NavigateToPose 取消（含等待 Nav2 阶段）；无 Nav2 时 4 s 内 `TIMEOUT`(2)；视觉服务缺失仍 SUCCESS 且 `detect_number=-1`；请求容差 <0.2 m 明确拒绝 | [day2_error_branches.txt](results/nav2/day2_error_branches.txt)、[fix_cancel_while_waiting.log](results/nav2/fix_cancel_while_waiting.log)、[fix_tolerance.log](results/nav2/fix_tolerance.log) |
-| 障碍部分阻塞（A） | 代价地图标记障碍；代价地图更新后出现与障碍前路径指纹不同的新路径（12 条不同路径，新路径到障碍最小距离 0.488 m，相对标记延迟 0.073 s）；SUCCESS，15.33 s | [obstacle_tests/final/results.csv](results/nav2/obstacle_tests/final/results.csv)、[runner.log](results/nav2/obstacle_tests/final/runner.log) |
-| 障碍完全堵塞（B） | 首次完全阻塞任务 0/3 完成（3/3 TIMEOUT，符合预期）；恢复行为触发 3/3（NavigateRecovery/Spin/Wait/ClearingActions）；移障后重新发同一目标 3/3 SUCCESS；总碰撞 0 | [obstacle_tests/README.md](results/nav2/obstacle_tests/README.md)、[results.csv](results/nav2/obstacle_tests/final/results.csv) |
+| 障碍部分阻塞（A） | 代价地图标记障碍；代价地图更新后出现与障碍前路径指纹不同的新路径（11 条不同路径，新路径到障碍最小距离 0.463 m，相对标记延迟 0.262 s）；SUCCESS，15.03 s | [obstacle_tests/20261225_163006/results.csv](results/nav2/obstacle_tests/20261225_163006/results.csv)、[runner.log](results/nav2/obstacle_tests/20261225_163006/runner.log) |
+| 障碍完全堵塞（B） | 首次完全阻塞任务 0/3 完成（3/3 TIMEOUT，符合预期）；恢复行为触发 3/3（NavigateRecovery/Spin/Wait/ClearingActions）；移障后重新发同一目标 3/3 SUCCESS；总碰撞 0 | [obstacle_tests/README.md](results/nav2/obstacle_tests/README.md)、[results.csv](results/nav2/obstacle_tests/20261225_163006/results.csv) |
 | 旧版本回归 | 旧 launch 不加载导航传感器；旧 `run_batch.sh` 10/10 成功（平均耗时 5.63 s） | [old_regression_batch_results.csv](results/nav2/old_regression_batch_results.csv)、[day1_old_demo_check.log](results/nav2/day1_old_demo_check.log) |
 
-> 指标口径：碰撞次数由 `/bumper_states` 接触消息按 1 s 去抖计数（`enable_nav_sensors=true` 时为底盘+相机接触传感器；已通过顶撞展板测试断言 states 非空，见 [fix_collision_sensor.log](results/nav2/fix_collision_sensor.log)）；纯导航耗时 = `elapsed_time - detect_use_time`。场景 A 重规划判定 = 障碍进入代价地图后收到与障碍出现前路径指纹不同的新路径，并记录新路径到障碍最小距离与相对标记延迟；场景 B 区分“首次完全阻塞完成 0/3（TIMEOUT）”“恢复行为触发 3/3”“移障后重试成功 3/3”，不再使用含糊的“阻塞恢复成功率”。视觉检测在本轮批量中目标较远时 `detect_number` 多为 0（靠近展板的目标出现 1），成功判定沿用旧口径不依赖检测数量。
+> 指标口径：碰撞次数由 `/bumper_states` 接触消息按 1 s 去抖计数（`enable_nav_sensors=true` 时为底盘+相机接触传感器；已通过顶撞展板测试断言 states 非空，见 [fix_collision_sensor.log](results/nav2/fix_collision_sensor.log)）；任务耗时（扣除视觉推理）= `elapsed_time - detect_use_time`，只扣除视觉模型推理时间，仍包含到达后等待新相机帧与视觉服务通信时间，不等同于 Nav2 纯导航阶段耗时。场景 A 重规划判定 = 障碍进入代价地图后收到与障碍出现前路径指纹不同的新路径，并记录新路径到障碍最小距离与相对标记延迟；场景 B 区分“首次完全阻塞完成 0/3（TIMEOUT）”“恢复行为触发 3/3”“移障后重试成功 3/3”，不再使用含糊的“阻塞恢复成功率”。视觉检测在本轮批量中目标较远时 `detect_number` 多为 0（靠近展板的目标出现 1），成功判定沿用旧口径不依赖检测数量。
 
 ## 失败场景验证
 
@@ -163,7 +163,7 @@ bash scripts/run_batch.sh
 
 | 验收项 | 实测结果 | 证据 |
 |---|---|---|
-| 干净工作区构建 | 2026-12-24 重跑（仅复制 `src/`、`scripts/` 到空目录，无 `build/install/log`）：8 个包全部构建通过（含 `fishbot_navigation`，约 1 分 22 秒）；安装目录包含 `launch urdf world models config`、`resource/5d.jpg` 以及 `wait_nav2_ready.py` | [clean_build.log](results/evidence/clean_build.log) |
+| 干净工作区构建 | 2026-12-25 重跑（仅复制 `src/`、`scripts/` 到空目录，无 `build/install/log`）：8 个包全部构建通过（含 `fishbot_navigation`，约 1 分 22 秒）；安装目录包含 `launch urdf world models config`、`resource/5d.jpg` 以及 `wait_nav2_ready.py` | [clean_build.log](results/evidence/clean_build.log) |
 | 干净构建冒烟 | 目标 (1.5, 0)：`SUCCESS`，最终距离 0.190 m，耗时 2.73 s，检测到 1 张人脸，检测耗时 0.158 s | [clean_clone_smoke.txt](results/evidence/clean_clone_smoke.txt) |
 | 一键批量 | 10/10 成功；平均最终误差 0.1930 m，最大 0.1990 m；平均单任务耗时 5.32 s，总耗时 53.19 s | [batch_results.csv](results/batch_results.csv)、[运行日志](results/runs/20261221_205903/batch_client.log) |
 | 三类异常分支 | `INVALID_TARGET` / `TIMEOUT` / `CANCELED` 均按预期返回并停车 | [failure_cases.txt](results/evidence/failure_cases.txt) |

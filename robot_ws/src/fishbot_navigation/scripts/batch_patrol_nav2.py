@@ -55,7 +55,7 @@ class BatchPatrolClient(Node):
             return {
                 "index": index, "target_x": x, "target_y": y,
                 "result_code": -1, "success": 0, "final_distance": 0.0,
-                "elapsed_time": 0.0, "nav_time": 0.0, "detect_number": 0,
+                "elapsed_time": 0.0, "task_time_excl_detect": 0.0, "detect_number": 0,
                 "detect_use_time": 0.0, "message": "目标被拒绝",
             }
 
@@ -65,14 +65,15 @@ class BatchPatrolClient(Node):
         r = wrapped.result
         elapsed = float(r.elapsed_time)
         detect_use = float(r.detect_use_time)
-        nav_time = max(elapsed - detect_use, 0.0) if detect_use >= 0 else elapsed
+        # 只扣除视觉模型推理耗时；到达后等待新帧与视觉服务通信仍计入其中。
+        excl_detect = max(elapsed - detect_use, 0.0) if detect_use >= 0 else elapsed
         return {
             "index": index, "target_x": x, "target_y": y,
             "result_code": int(r.result),
             "success": 1 if int(r.result) == 1 else 0,
             "final_distance": round(float(r.final_distance), 3),
             "elapsed_time": round(elapsed, 3),
-            "nav_time": round(nav_time, 3),
+            "task_time_excl_detect": round(excl_detect, 3),
             "detect_number": int(r.detect_number),
             "detect_use_time": round(detect_use, 3),
             "message": r.message,
@@ -114,20 +115,20 @@ def main():
     csv_path = os.path.join(args.output_dir, "batch_results.csv")
     columns = [
         "index", "target_x", "target_y", "result_code", "success",
-        "final_distance", "elapsed_time", "nav_time", "detect_number",
-        "detect_use_time", "message",
+        "final_distance", "elapsed_time", "task_time_excl_detect",
+        "detect_number", "detect_use_time", "message",
     ]
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=columns)
         writer.writeheader()
         writer.writerows(records)
 
-    nav_times = [r["nav_time"] for r in records if r["success"]]
-    avg_nav = sum(nav_times) / len(nav_times) if nav_times else 0.0
+    excl_times = [r["task_time_excl_detect"] for r in records if r["success"]]
+    avg_excl = sum(excl_times) / len(excl_times) if excl_times else 0.0
     rate = 100.0 * ok / len(records) if records else 0.0
     summary = (
         f"批量结果：{ok}/{len(records)} 成功（{rate:.1f}%）\n"
-        f"平均导航耗时：{avg_nav:.2f}s\n"
+        f"平均任务耗时（扣除视觉推理）：{avg_excl:.2f}s\n"
         f"碰撞次数：{collisions}（/bumper_states 去抖计数）\n"
         f"CSV：{csv_path}\n"
     )

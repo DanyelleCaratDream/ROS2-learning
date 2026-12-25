@@ -1,0 +1,33 @@
+[INFO] [1798187502.814511166] [obstacle_test_runner]: ===== 场景 A：部分阻塞 -> 代价地图更新 + 重规划 =====
+[INFO] [1798187504.919094911] [obstacle_test_runner]: 已生成障碍 at (2.50, 1.05)
+[INFO] [1798187518.981612869] [obstacle_test_runner]: 场景A：result=1 障碍已标记=True 障碍前路径指纹有效=True 代价地图更新后路径数=11 不同路径数=11 新路径到障碍最小距离=0.46324942555729715 新路径相对标记延迟=0.262s 历史最小距离样本=[0.34, 0.53, 0.55, 0.51, 0.49, 0.48]
+[INFO] [1798187519.457172694] [obstacle_test_runner]: 已删除障碍
+[INFO] [1798187521.638031453] [obstacle_test_runner]: 返回起点 (-0.5, 0.0)
+[INFO] [1798187536.553278444] [obstacle_test_runner]: 返回起点结果：1 elapsed=14.80
+[INFO] [1798187536.637551257] [obstacle_test_runner]: ===== 场景 B 第 1 次：完全阻塞 -> 恢复行为 -> 移障重试 =====
+[INFO] [1798187536.838648350] [obstacle_test_runner]: 已生成障碍 at (1.60, 0.80)
+[INFO] [1798187559.114243582] [obstacle_test_runner]: 场景B首次：result=2 恢复行为=True ['ClearingActions', 'NavigateRecovery', 'RecoveryActions', 'RecoveryFallback', 'Spin', 'Wait']
+[INFO] [1798187559.513466694] [obstacle_test_runner]: 已删除障碍
+[INFO] [1798187576.670954955] [obstacle_test_runner]: 场景B移障重试：result=1
+[INFO] [1798187576.816756330] [obstacle_test_runner]: 返回起点 (-0.5, 0.0)
+[INFO] [1798187591.383259490] [obstacle_test_runner]: 返回起点结果：1 elapsed=14.48
+[INFO] [1798187591.492722120] [obstacle_test_runner]: ===== 场景 B 第 2 次：完全阻塞 -> 恢复行为 -> 移障重试 =====
+[INFO] [1798187591.767416944] [obstacle_test_runner]: 已生成障碍 at (1.60, 0.80)
+[INFO] [1798187614.010265242] [obstacle_test_runner]: 场景B首次：result=2 恢复行为=True ['ClearingActions', 'NavigateRecovery', 'RecoveryActions', 'RecoveryFallback', 'Spin', 'Wait']
+[INFO] [1798187614.462235124] [obstacle_test_runner]: 已删除障碍
+[INFO] [1798187631.125626128] [obstacle_test_runner]: 场景B移障重试：result=1
+[INFO] [1798187631.233001993] [obstacle_test_runner]: 返回起点 (-0.5, 0.0)
+[INFO] [1798187645.110774397] [obstacle_test_runner]: 返回起点结果：1 elapsed=13.74
+[INFO] [1798187645.205466061] [obstacle_test_runner]: ===== 场景 B 第 3 次：完全阻塞 -> 恢复行为 -> 移障重试 =====
+[INFO] [1798187645.352744372] [obstacle_test_runner]: 已生成障碍 at (1.60, 0.80)
+[INFO] [1798187667.628170136] [obstacle_test_runner]: 场景B首次：result=2 恢复行为=True ['ClearingActions', 'NavigateRecovery', 'RecoveryActions', 'RecoveryFallback', 'Spin', 'Wait']
+[INFO] [1798187667.991532111] [obstacle_test_runner]: 已删除障碍
+[INFO] [1798187685.422570804] [obstacle_test_runner]: 场景B移障重试：result=1
+场景A 障碍进入代价地图且到达成功：1/1
+场景A 代价地图标记障碍：1/1
+场景A 可证明重规划（代价地图更新后出现不同路径）：1/1
+场景B 首次完全阻塞任务完成：0/3（预期 0，未移障前应 TIMEOUT）
+场景B 恢复行为触发：3/3
+场景B 移障后重新发目标成功：3/3
+总碰撞次数：0
+CSV：/mnt/e/practice_ros2/robot_ws/results/nav2/obstacle_tests/20261225_163006/results.csv

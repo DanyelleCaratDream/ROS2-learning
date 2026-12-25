@@ -1,0 +1,4 @@
+批量结果：10/10 成功（100.0%）
+平均任务耗时（扣除视觉推理）：9.12s
+碰撞次数：0（/bumper_states 去抖计数）
+CSV：/mnt/e/practice_ros2/robot_ws/results/nav2/runs/20261225_163755/batch_results.csv
